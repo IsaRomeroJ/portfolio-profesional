@@ -67,7 +67,25 @@ Centro de control de inclusión laboral y mejora continua, con cinco empleadores
 
 Para consultar los dashboards sin conexión, descargar el repositorio (Code → Download ZIP), descomprimir y abrir `index.html` en el navegador. Las aplicaciones HTML funcionan sin servidor ni credenciales. Los proyectos contienen instrucciones para regenerar resultados y preparar sus modelos BI; los dashboards web no son archivos Power BI PBIX. El PMO incorpora además un PBIX nativo validado en Desktop y fuente PBIP editable.
 
-La formación profesional se presenta en el [índice](index.html). Este portafolio se concentra exclusivamente en los cuatro casos de estudio ficticios. No incluye datos personales reales de terceros ni información confidencial.
+Este portafolio se concentra exclusivamente en los cuatro casos de estudio ficticios. No incluye datos personales reales de terceros ni información confidencial.
+
+## Formación y certificaciones
+
+Los documentos corresponden a credenciales de formación personal, independientes de los casos de estudio ficticios. Se enlazan los certificados originales, sin alojar copias en este repositorio.
+
+| Formación | Institución y alcance | Evidencia |
+|---|---|---|
+| Diplomado en Control de Gestión | Pontificia Universidad Católica de Chile · Aprobado, 2026 · 300 h | [Certificado original](https://drive.google.com/file/d/12yagSiTLmrQBMzlmlG-EJpzyKcFxGnAm/view?usp=sharing) |
+| Lean Six Sigma Green Belt Professional (LSSGBPC™) | CertiProf · 2026 | [Certificado original](https://drive.google.com/file/d/1TW_oMuv6WW2MOmEVICLnJJk655oJwjxo/view?usp=sharing) · [Credly](https://www.credly.com/badges/75db227f-f739-4777-8ce8-756d5bc894d3/public_url) |
+| Gestora de Inclusión Laboral | ChileValora · Competente, 2026 | [Certificado original](https://drive.google.com/file/d/1bjFvZF3qgLjQqiYcOCw2Xa-ulfZYSXvO/view?usp=sharing) |
+| Ciencia de Datos (Data Science) | Desafío Latam · Data Scientist con Python · 420 h | [Certificado original](https://drive.google.com/file/d/1Up5FNxUrSUv1tTIJD9tHvzID_CfLKpHP/view?usp=sharing) |
+| Analista de Datos | Desafío Latam · Data Analyst con Python · 258 h | [Certificado original](https://drive.google.com/file/d/18MT7-DgaETqUWxIy5DK4kbZllnTUo-wv/view?usp=sharing) |
+| Desarrollo Full Stack JavaScript | Desafío Latam · 440 h | [Certificado original](https://drive.google.com/file/d/1kNxteVe6QnDpViOZQLgkel6wCBNpy8iV/view?usp=sharing) |
+| Contabilidad Financiera | Universidad SEK · 248 h | [Certificado original](https://drive.google.com/file/d/1ye56vjs3dX-JVPgbAcTFwgPNVRbfclHn/view?usp=sharing) |
+| Diseño de Bases de Datos | Instituto Praxis / SENCE · 240 h | [Certificado original](https://drive.google.com/file/d/1QV3T-DrNvFJhQ3dYFiivSRZ_v3YaShtw/view?usp=sharing) |
+| Liderazgo Efectivo para el Trabajo en Equipo | Pontificia Universidad Católica de Chile · 30 h | [Certificado original](https://drive.google.com/file/d/1AThNK4z4br_omKBRUX-KV9yMq4w798XL/view?usp=sharing) |
+
+Ingeniería Civil Industrial, Business Intelligence y Formación en Inteligencia Artificial y Productividad Digital se consignan como formación en curso. Consulta la [sección de formación del portafolio](index.html#formacion) para ver la formación académica completa.
 
 ## Derechos de autor
 
