@@ -77,7 +77,7 @@ Credenciales originales de formación profesional. Los certificados están enlaz
 
 | Formación | Institución y alcance | Evidencia |
 |---|---|---|
-| Diplomado en Control de Gestión | Pontificia Universidad Católica de Chile · Aprobado, 2026 · 300 h | [Certificado original](https://drive.google.com/file/d/12yagSiTLmrQBMzlmlG-EJpzyKcFxGnAm/view?usp=sharing) |
+| Diplomado en Control de Gestión | Pontificia Universidad Católica de Chile · Aprobado, 2026 · 300 h | [Certificado original](https://drive.google.com/file/d/12yagSiTLmrQBMzlmlG-EJpzyKcFxGnAm/view?usp=sharing) · [Insignia digital UC](https://www.credential.net/b3c202c2-add6-41c1-97c9-f791c2331637#acc.9b0C82os) |
 | Ingeniería Civil Industrial | Universidad Mayor · En curso | — |
 | Ingeniería de Ejecución en Minas | Universidad de Atacama | — |
 | Tecnólogo en Metalurgia | Universidad de Atacama | — |
@@ -89,7 +89,7 @@ Credenciales originales de formación profesional. Los certificados están enlaz
 |---|---|---|
 | Lean Six Sigma Green Belt Professional (LSSGBPC™) | CertiProf · 2026 | [Certificado original](https://drive.google.com/file/d/1TW_oMuv6WW2MOmEVICLnJJk655oJwjxo/view?usp=sharing) · [Credencial Credly](https://www.credly.com/badges/75db227f-f739-4777-8ce8-756d5bc894d3/public_url) |
 | Gestora de Inclusión Laboral | ChileValora · Competente, 2026 | [Certificado original](https://drive.google.com/file/d/1bjFvZF3qgLjQqiYcOCw2Xa-ulfZYSXvO/view?usp=sharing) |
-| Liderazgo Efectivo para el Trabajo en Equipo | Pontificia Universidad Católica de Chile · 2026 · 30 h | [Certificado original](https://drive.google.com/file/d/1AThNK4z4br_omKBRUX-KV9yMq4w798XL/view?usp=sharing) |
+| Liderazgo Efectivo para el Trabajo en Equipo | Pontificia Universidad Católica de Chile · 2026 · 30 h | [Certificado original](https://drive.google.com/file/d/1AThNK4z4br_omKBRUX-KV9yMq4w798XL/view?usp=sharing) · [Insignia digital UC](https://www.credential.net/2f1cd940-c6de-4297-839c-54bba574b028#acc.fWnQDZwL) |
 | Contabilidad Financiera | Universidad SEK · 2022 · 248 h | [Certificado original](https://drive.google.com/file/d/1ye56vjs3dX-JVPgbAcTFwgPNVRbfclHn/view?usp=sharing) |
 
 ### Analítica de datos y tecnología
