@@ -15,6 +15,21 @@ Cuatro líneas de proyecto emblemático, con énfasis en decisiones, evidencia y
 | 03 · Workforce Intelligence | People Analytics, control de dotación, R&S, costos, acreditación y predicción de demanda | Desarrollado |
 | 04 · Inclusion Intelligence | Gestión de inclusión laboral, accesibilidad, DMAIC, gestión de brechas, SQL y BI | Desarrollado |
 
+## Competencias profesionales y técnicas
+
+Experiencia, formación y competencias demostradas en casos de estudio ficticios. Los resultados de los proyectos no representan intervenciones laborales reales.
+
+| Área | Competencias | Evidencia disponible |
+|---|---|---|
+| Control de gestión y estrategia | KPI, Balanced Scorecard (BSC), control presupuestario, análisis de desviaciones, costos, evaluación económica, gestión de recursos y reportabilidad ejecutiva. | [Ver control ejecutivo](proyectos/02-pmo-control-gestion/index.html) |
+| PMO y planificación de proyectos | EDT/WBS, Gantt, ruta crítica (CPM), valor ganado (EVM), CPI, SPI, EAC, curva S, gestión de riesgos, hitos y cambios. | [Ver planificación y control](proyectos/02-pmo-control-gestion/planificacion.html) |
+| Ingeniería y excelencia operacional | Lean Six Sigma Green Belt, DMAIC, AMEF, SIPOC, Pareto, control estadístico de procesos (SPC), productividad, OEE y mejora continua. | [Ver inteligencia de calidad](proyectos/01-dmaic-laboratorio-minero/quality-bi/index.html) |
+| Business Intelligence | Power BI Desktop, Power Query, DAX, modelamiento dimensional, Excel avanzado, dashboards interactivos y visualización ejecutiva. | [Ver modelo Power BI nativo](proyectos/02-pmo-control-gestion/POWER_BI.md) |
+| Ciencia y análisis de datos | Python, SQL, análisis estadístico, preparación y transformación de datos, modelos predictivos, forecasting y validación de resultados. R (competencia complementaria). | [Ver analítica y pronóstico](proyectos/03-people-analytics/index.html) |
+| Gestión de personas e inclusión laboral | People Analytics, planificación de dotación, reclutamiento y selección, indicadores de RR. HH., control documental, inclusión laboral y accesibilidad. | [Ver inclusión y mejora continua](proyectos/04-inclusion-intelligence/index.html) |
+| Automatización e inteligencia artificial | Automatización de reportes y optimización de procesos digitales. Inteligencia artificial aplicada a la productividad digital (formación en curso). | Formación en curso: IA y productividad digital |
+| Desarrollo Full Stack | HTML, CSS, JavaScript, React, Node.js, Express, PostgreSQL y control de versiones con Git/GitHub. | Formación complementaria y desarrollo del sitio |
+
 ## 01 · Optimización de un laboratorio minero
 
 Caso integral con 7.176 lotes sintéticos. [Dashboard de gestión](proyectos/01-dmaic-laboratorio-minero/index.html) · [Dashboard avanzado de calidad Six Sigma](proyectos/01-dmaic-laboratorio-minero/quality-bi/index.html) · [Repositorio del proyecto](proyectos/01-dmaic-laboratorio-minero/README.md) · [Informe técnico](proyectos/01-dmaic-laboratorio-minero/docs/Informe_Tecnico_DMAIC.html) · [Notebook](proyectos/01-dmaic-laboratorio-minero/notebooks/Analisis_DMAIC.ipynb).
