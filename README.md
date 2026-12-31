@@ -71,34 +71,26 @@ Este portafolio se concentra exclusivamente en los cuatro casos de estudio ficti
 
 ## Formación y certificaciones
 
-Credenciales de formación profesional independientes de los casos de estudio ficticios. Los certificados originales están enlazados en modo de consulta; el repositorio no contiene copias de estos documentos.
+Credenciales originales de formación profesional. Los certificados están enlazados para consulta; las copias no se alojan en el repositorio.
 
-### Formación ejecutiva y académica
+### Formación académica y diplomado
 
 | Formación | Institución y alcance | Evidencia |
 |---|---|---|
 | Diplomado en Control de Gestión | Pontificia Universidad Católica de Chile · Aprobado, 2026 · 300 h | [Certificado original](https://drive.google.com/file/d/12yagSiTLmrQBMzlmlG-EJpzyKcFxGnAm/view?usp=sharing) |
+| Ingeniería Civil Industrial | Universidad Mayor · En curso | — |
 | Ingeniería de Ejecución en Minas | Universidad de Atacama | — |
 | Tecnólogo en Metalurgia | Universidad de Atacama | — |
 | Bachiller en Tecnologías | Universidad de Atacama | — |
-| Diplomado en Marketing Digital y Gestión Estratégica | AIEP / SENCE / Fundación Telefónica Movistar · 2022 · 90 h | [Certificado original](https://drive.google.com/file/d/11YQ6OJLe6GmNkM3N5zgKkKbnlGznFUaM/view?usp=sharing) |
-| Diplomado en Diseño y Programación Web | AIEP / SENCE / Fundación Telefónica Movistar · 2022 · 100 h | [Certificado original](https://drive.google.com/file/d/1JeG6Sr38vJa7IgIvLk1UB1fEml6LekUo/view?usp=sharing) |
 
-### Certificaciones profesionales y gestión
+### Certificaciones y gestión
 
 | Formación | Institución y alcance | Evidencia |
 |---|---|---|
 | Lean Six Sigma Green Belt Professional (LSSGBPC™) | CertiProf · 2026 | [Certificado original](https://drive.google.com/file/d/1TW_oMuv6WW2MOmEVICLnJJk655oJwjxo/view?usp=sharing) · [Credencial Credly](https://www.credly.com/badges/75db227f-f739-4777-8ce8-756d5bc894d3/public_url) |
 | Gestora de Inclusión Laboral | ChileValora · Competente, 2026 | [Certificado original](https://drive.google.com/file/d/1bjFvZF3qgLjQqiYcOCw2Xa-ulfZYSXvO/view?usp=sharing) |
-| Contabilidad Financiera | Universidad SEK · 2022 · 248 h | [Certificado original](https://drive.google.com/file/d/1ye56vjs3dX-JVPgbAcTFwgPNVRbfclHn/view?usp=sharing) |
 | Liderazgo Efectivo para el Trabajo en Equipo | Pontificia Universidad Católica de Chile · 2026 · 30 h | [Certificado original](https://drive.google.com/file/d/1AThNK4z4br_omKBRUX-KV9yMq4w798XL/view?usp=sharing) |
-
-### Ingeniería y operaciones
-
-| Formación | Institución y alcance | Evidencia |
-|---|---|---|
-| Cátedra CAP: Gestión Ambiental Minera | CAP Minería / INACAP · 2018 · 64 horas pedagógicas | [Certificado original](https://drive.google.com/file/d/1Auo2m6zCPZGjxDKPudbbtE1SQ0IOhWH6/view?usp=sharing) |
-| Técnicas de Operaciones Logísticas | Fundación Chilena para el Desarrollo de Competencias / SENCE · 2022 · 100 h | [Certificado original](https://drive.google.com/file/d/1HGtHAIwhB-nk445NV_23aNnoHi00laK0/view?usp=sharing) |
+| Contabilidad Financiera | Universidad SEK · 2022 · 248 h | [Certificado original](https://drive.google.com/file/d/1ye56vjs3dX-JVPgbAcTFwgPNVRbfclHn/view?usp=sharing) |
 
 ### Analítica de datos y tecnología
 
@@ -107,18 +99,31 @@ Credenciales de formación profesional independientes de los casos de estudio fi
 | Data Scientist con Python | Desafío Latam · 2026 · 420 h | [Certificado original](https://drive.google.com/file/d/1Up5FNxUrSUv1tTIJD9tHvzID_CfLKpHP/view?usp=sharing) |
 | Data Analyst con Python | Desafío Latam · 2025 · 258 h | [Certificado original](https://drive.google.com/file/d/18MT7-DgaETqUWxIy5DK4kbZllnTUo-wv/view?usp=sharing) |
 | Desarrollador Full Stack JavaScript | Desafío Latam · 2025 · 440 h | [Certificado original](https://drive.google.com/file/d/1kNxteVe6QnDpViOZQLgkel6wCBNpy8iV/view?usp=sharing) |
+| Power BI Esencial | LinkedIn Learning · 2022 · 4 h 34 min | [Certificado original](https://drive.google.com/file/d/1z8I4eJVZOVM7-ETded4DTOmJAlcOkn33/view?usp=sharing) |
 | Diseño de Bases de Datos | Instituto Praxis / SENCE · 2025 · 240 h | [Certificado original](https://drive.google.com/file/d/1QV3T-DrNvFJhQ3dYFiivSRZ_v3YaShtw/view?usp=sharing) |
 | Fundamentos de Python 1 (Python Essentials 1) | AIEP / Cisco Networking Academy · 2026 | [Certificado original](https://drive.google.com/file/d/10W4edeTZ1b1rGmh1q81--4Z8sOoAc-eC/view?usp=sharing) · [Credencial Credly](https://www.credly.com/badges/2fefbcca-59f9-4393-a681-03101264e01e) |
 | Python y Pandas para Ciencia de Datos | A2 Capacitación · 2024 · 14 h + 7 h | [Certificado Python](https://drive.google.com/file/d/1EOpCoTX0yUBeTt9chmLc1gbA4BOe7_HM/view?usp=sharing) · [Certificado Pandas](https://drive.google.com/file/d/1v-9ZxSB0upLihzCkqTZuEU3bzTA1R3ws/view?usp=sharing) |
 | SQL desde Cero a Experto | A2 Capacitación · 2024 · 15 h | [Certificado original](https://drive.google.com/file/d/1Mz6xVZ6qXj61ghAwurP3M5EwYLpbMZpn/view?usp=sharing) |
-| Power BI Esencial | LinkedIn Learning · 2022 · 4 h 34 min | [Certificado original](https://drive.google.com/file/d/1z8I4eJVZOVM7-ETded4DTOmJAlcOkn33/view?usp=sharing) |
 | Excel Completo: de Principiante a Avanzado | Udemy · 2022 · 15,5 h | [Certificado original](https://drive.google.com/file/d/1CG2S_UdosLsJRSJgObDBSHVRNcaJVZNb/view?usp=sharing) |
+
+### Ingeniería y operaciones
+
+| Formación | Institución y alcance | Evidencia |
+|---|---|---|
+| Cátedra CAP: Gestión Ambiental Minera | CAP Minería / INACAP · 2018 · 64 horas pedagógicas | [Certificado original](https://drive.google.com/file/d/1Auo2m6zCPZGjxDKPudbbtE1SQ0IOhWH6/view?usp=sharing) |
+| Técnicas de Operaciones Logísticas | Fundación Chilena para el Desarrollo de Competencias / SENCE · 2022 · 100 h | [Certificado original](https://drive.google.com/file/d/1HGtHAIwhB-nk445NV_23aNnoHi00laK0/view?usp=sharing) |
+
+### Diplomados complementarios
+
+| Formación | Institución y alcance | Evidencia |
+|---|---|---|
+| Diplomado en Marketing Digital y Gestión Estratégica | AIEP / SENCE / Fundación Telefónica Movistar · 2022 · 90 h | [Certificado original](https://drive.google.com/file/d/11YQ6OJLe6GmNkM3N5zgKkKbnlGznFUaM/view?usp=sharing) |
+| Diplomado en Diseño y Programación Web | AIEP / SENCE / Fundación Telefónica Movistar · 2022 · 100 h | [Certificado original](https://drive.google.com/file/d/1JeG6Sr38vJa7IgIvLk1UB1fEml6LekUo/view?usp=sharing) |
 
 ### Formación en curso
 
 | Formación | Institución y alcance | Evidencia |
 |---|---|---|
-| Ingeniería Civil Industrial | Universidad Mayor · En curso | — |
 | Business Intelligence | eClass Academy · En curso | — |
 | Formación en Inteligencia Artificial y Productividad Digital | Desafío Latam · En curso | — |
 
