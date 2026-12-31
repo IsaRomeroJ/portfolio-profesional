@@ -1,0 +1,47 @@
+{
+  "synthetic": true,
+  "seed": 20261230,
+  "months": 36,
+  "employers": 5,
+  "headcount_records": 250,
+  "annual_basis_records": 15,
+  "monthly_records": 180,
+  "request_records": 1601,
+  "latest": {
+    "employers": 5,
+    "headcount": 2198,
+    "obligated": 4,
+    "quota": 18,
+    "direct_eligible": 22,
+    "gap": 1,
+    "scenario_gap": 16,
+    "covered_employers": 3,
+    "closed": 44,
+    "late": 8,
+    "backlog": 14,
+    "overdue": 1,
+    "sla": 0.8181818181818182,
+    "mean_days": 8.113636363636363,
+    "audit_rate": 0.8040540540540541,
+    "training_rate": 0.9444444444444444
+  },
+  "comparison": {
+    "2025": {
+      "closed": 528,
+      "late": 245,
+      "sla": 0.5359848484848485,
+      "mean_days": 11.844696969696969,
+      "audit_rate": 0.6766138855054811,
+      "training_rate": 0.6985871271585558
+    },
+    "2026": {
+      "closed": 534,
+      "late": 107,
+      "sla": 0.799625468164794,
+      "mean_days": 7.876404494382022,
+      "audit_rate": 0.8694864048338369,
+      "training_rate": 0.9191290824261276
+    }
+  },
+  "checks": "Python invariants passed"
+}

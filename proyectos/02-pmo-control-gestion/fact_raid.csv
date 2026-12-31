@@ -1,0 +1,17 @@
+item_id,project_id,type,description,priority,owner_role,due,action,status
+RAID-069,PR-069,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Jefatura de mantenimiento,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-071,PR-071,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Jefatura de ingeniería,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-072,PR-072,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Jefatura de operaciones,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-075,PR-075,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Jefatura de calidad,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-078,PR-078,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Líder de transformación,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-079,PR-079,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Jefatura de mantenimiento,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-080,PR-080,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Jefatura de calidad,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-081,PR-081,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Jefatura de ingeniería,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-082,PR-082,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Jefatura de operaciones,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-083,PR-083,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Líder de transformación,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-085,PR-085,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Jefatura de calidad,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-086,PR-086,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Jefatura de ingeniería,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-087,PR-087,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Jefatura de operaciones,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-093,PR-093,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Líder de transformación,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-095,PR-095,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Jefatura de calidad,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto
+RAID-096,PR-096,Riesgo de plazo,Revisión de ruta crítica y restricciones del proyecto,Alta,Jefatura de ingeniería,2027-01-15,"Validar dependencias, fechas y plan de recuperación",Abierto

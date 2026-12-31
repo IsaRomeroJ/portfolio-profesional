@@ -1,0 +1,1602 @@
+request_id,employer,opened,due,closed,category,owner
+AJ-00001,E01,2024-01-19,2024-01-29,2024-01-29,Proveedores y compras,Abastecimiento
+AJ-00002,E01,2024-01-07,2024-01-17,2024-01-11,Coordinación y responsables,Gestión de personas
+AJ-00003,E01,2024-01-06,2024-01-16,2024-01-10,Información/documentación,Gestoría de inclusión
+AJ-00004,E01,2024-01-28,2024-02-07,2024-03-04,Proveedores y compras,Abastecimiento
+AJ-00005,E01,2024-01-21,2024-01-31,2024-02-04,Accesibilidad digital,Tecnología
+AJ-00006,E01,2024-01-31,2024-02-10,2024-02-11,Accesibilidad digital,Tecnología
+AJ-00007,E01,2024-01-18,2024-01-28,2024-01-30,Accesibilidad física,Infraestructura
+AJ-00008,E01,2024-01-28,2024-02-07,2024-02-12,Proveedores y compras,Abastecimiento
+AJ-00009,E01,2024-01-02,2024-01-12,2024-01-06,Información/documentación,Gestoría de inclusión
+AJ-00010,E01,2024-01-20,2024-01-30,2024-01-30,Coordinación y responsables,Gestión de personas
+AJ-00011,E01,2024-01-09,2024-01-19,2024-01-16,Accesibilidad digital,Tecnología
+AJ-00012,E01,2024-01-11,2024-01-21,2024-01-29,Coordinación y responsables,Gestión de personas
+AJ-00013,E01,2024-01-25,2024-02-04,2024-02-10,Proveedores y compras,Abastecimiento
+AJ-00014,E01,2024-01-30,2024-02-09,2024-02-11,Información/documentación,Gestoría de inclusión
+AJ-00015,E01,2024-02-19,2024-02-29,2024-03-12,Información/documentación,Gestoría de inclusión
+AJ-00016,E01,2024-02-09,2024-02-19,2024-02-23,Coordinación y responsables,Gestión de personas
+AJ-00017,E01,2024-02-08,2024-02-18,2024-02-11,Coordinación y responsables,Gestión de personas
+AJ-00018,E01,2024-02-17,2024-02-27,2024-03-14,Información/documentación,Gestoría de inclusión
+AJ-00019,E01,2024-02-03,2024-02-13,2024-02-20,Proveedores y compras,Abastecimiento
+AJ-00020,E01,2024-02-10,2024-02-20,2024-02-19,Proveedores y compras,Abastecimiento
+AJ-00021,E01,2024-02-02,2024-02-12,2024-02-06,Coordinación y responsables,Gestión de personas
+AJ-00022,E01,2024-02-18,2024-02-28,2024-03-04,Información/documentación,Gestoría de inclusión
+AJ-00023,E01,2024-02-23,2024-03-04,2024-03-05,Información/documentación,Gestoría de inclusión
+AJ-00024,E01,2024-02-25,2024-03-06,2024-03-06,Accesibilidad física,Infraestructura
+AJ-00025,E01,2024-02-21,2024-03-02,2024-02-27,Coordinación y responsables,Gestión de personas
+AJ-00026,E01,2024-02-11,2024-02-21,2024-03-03,Coordinación y responsables,Gestión de personas
+AJ-00027,E01,2024-02-29,2024-03-10,2024-03-08,Información/documentación,Gestoría de inclusión
+AJ-00028,E01,2024-03-31,2024-04-10,2024-04-04,Coordinación y responsables,Gestión de personas
+AJ-00029,E01,2024-03-09,2024-03-19,2024-03-14,Coordinación y responsables,Gestión de personas
+AJ-00030,E01,2024-03-25,2024-04-04,2024-04-10,Proveedores y compras,Abastecimiento
+AJ-00031,E01,2024-03-04,2024-03-14,2024-03-08,Coordinación y responsables,Gestión de personas
+AJ-00032,E01,2024-03-04,2024-03-14,2024-03-25,Información/documentación,Gestoría de inclusión
+AJ-00033,E01,2024-03-31,2024-04-10,2024-04-04,Información/documentación,Gestoría de inclusión
+AJ-00034,E01,2024-03-07,2024-03-17,2024-03-13,Coordinación y responsables,Gestión de personas
+AJ-00035,E01,2024-03-03,2024-03-13,2024-03-27,Accesibilidad física,Infraestructura
+AJ-00036,E01,2024-03-01,2024-03-11,2024-03-06,Coordinación y responsables,Gestión de personas
+AJ-00037,E01,2024-03-03,2024-03-13,2024-03-06,Coordinación y responsables,Gestión de personas
+AJ-00038,E01,2024-03-30,2024-04-09,2024-04-04,Coordinación y responsables,Gestión de personas
+AJ-00039,E01,2024-03-07,2024-03-17,2024-03-18,Información/documentación,Gestoría de inclusión
+AJ-00040,E01,2024-03-16,2024-03-26,2024-03-22,Accesibilidad física,Infraestructura
+AJ-00041,E01,2024-04-11,2024-04-21,2024-04-18,Proveedores y compras,Abastecimiento
+AJ-00042,E01,2024-04-03,2024-04-13,2024-04-05,Coordinación y responsables,Gestión de personas
+AJ-00043,E01,2024-04-27,2024-05-07,2024-05-28,Coordinación y responsables,Gestión de personas
+AJ-00044,E01,2024-04-24,2024-05-04,2024-04-27,Información/documentación,Gestoría de inclusión
+AJ-00045,E01,2024-04-18,2024-04-28,2024-04-23,Coordinación y responsables,Gestión de personas
+AJ-00046,E01,2024-04-20,2024-04-30,2024-04-27,Información/documentación,Gestoría de inclusión
+AJ-00047,E01,2024-04-09,2024-04-19,2024-05-11,Accesibilidad digital,Tecnología
+AJ-00048,E01,2024-04-08,2024-04-18,2024-04-13,Información/documentación,Gestoría de inclusión
+AJ-00049,E01,2024-04-14,2024-04-24,2024-04-19,Accesibilidad digital,Tecnología
+AJ-00050,E01,2024-04-17,2024-04-27,2024-05-09,Coordinación y responsables,Gestión de personas
+AJ-00051,E01,2024-04-05,2024-04-15,2024-04-13,Coordinación y responsables,Gestión de personas
+AJ-00052,E01,2024-04-11,2024-04-21,2024-04-17,Información/documentación,Gestoría de inclusión
+AJ-00053,E01,2024-04-10,2024-04-20,2024-04-28,Proveedores y compras,Abastecimiento
+AJ-00054,E01,2024-05-08,2024-05-18,2024-05-16,Proveedores y compras,Abastecimiento
+AJ-00055,E01,2024-05-15,2024-05-25,2024-06-09,Accesibilidad digital,Tecnología
+AJ-00056,E01,2024-05-26,2024-06-05,2024-06-06,Información/documentación,Gestoría de inclusión
+AJ-00057,E01,2024-05-27,2024-06-06,2024-06-02,Información/documentación,Gestoría de inclusión
+AJ-00058,E01,2024-05-27,2024-06-06,2024-05-30,Información/documentación,Gestoría de inclusión
+AJ-00059,E01,2024-05-07,2024-05-17,2024-05-12,Coordinación y responsables,Gestión de personas
+AJ-00060,E01,2024-05-24,2024-06-03,2024-06-02,Coordinación y responsables,Gestión de personas
+AJ-00061,E01,2024-05-14,2024-05-24,2024-05-25,Proveedores y compras,Abastecimiento
+AJ-00062,E01,2024-05-13,2024-05-23,2024-06-02,Proveedores y compras,Abastecimiento
+AJ-00063,E01,2024-05-28,2024-06-07,2024-06-16,Accesibilidad digital,Tecnología
+AJ-00064,E01,2024-05-14,2024-05-24,2024-05-16,Accesibilidad digital,Tecnología
+AJ-00065,E01,2024-05-27,2024-06-06,2024-06-11,Información/documentación,Gestoría de inclusión
+AJ-00066,E01,2024-05-28,2024-06-07,2024-06-02,Coordinación y responsables,Gestión de personas
+AJ-00067,E01,2024-05-01,2024-05-11,2024-05-19,Coordinación y responsables,Gestión de personas
+AJ-00068,E01,2024-05-22,2024-06-01,2024-05-25,Coordinación y responsables,Gestión de personas
+AJ-00069,E01,2024-05-11,2024-05-21,2024-05-21,Accesibilidad digital,Tecnología
+AJ-00070,E01,2024-06-17,2024-06-27,2024-06-23,Coordinación y responsables,Gestión de personas
+AJ-00071,E01,2024-06-02,2024-06-12,2024-06-20,Coordinación y responsables,Gestión de personas
+AJ-00072,E01,2024-06-01,2024-06-11,2024-06-23,Información/documentación,Gestoría de inclusión
+AJ-00073,E01,2024-06-22,2024-07-02,2024-06-29,Accesibilidad digital,Tecnología
+AJ-00074,E01,2024-06-19,2024-06-29,2024-06-29,Proveedores y compras,Abastecimiento
+AJ-00075,E01,2024-06-28,2024-07-08,2024-07-08,Proveedores y compras,Abastecimiento
+AJ-00076,E01,2024-06-24,2024-07-04,2024-07-04,Información/documentación,Gestoría de inclusión
+AJ-00077,E01,2024-06-30,2024-07-10,2024-07-03,Información/documentación,Gestoría de inclusión
+AJ-00078,E01,2024-06-23,2024-07-03,2024-06-28,Proveedores y compras,Abastecimiento
+AJ-00079,E01,2024-06-23,2024-07-03,2024-07-03,Coordinación y responsables,Gestión de personas
+AJ-00080,E01,2024-06-27,2024-07-07,2024-07-03,Coordinación y responsables,Gestión de personas
+AJ-00081,E01,2024-06-19,2024-06-29,2024-06-24,Accesibilidad física,Infraestructura
+AJ-00082,E01,2024-06-30,2024-07-10,2024-07-19,Coordinación y responsables,Gestión de personas
+AJ-00083,E01,2024-06-10,2024-06-20,2024-06-15,Coordinación y responsables,Gestión de personas
+AJ-00084,E01,2024-06-24,2024-07-04,2024-07-04,Accesibilidad física,Infraestructura
+AJ-00085,E01,2024-06-08,2024-06-18,2024-06-18,Información/documentación,Gestoría de inclusión
+AJ-00086,E01,2024-07-01,2024-07-11,2024-07-21,Coordinación y responsables,Gestión de personas
+AJ-00087,E01,2024-07-19,2024-07-29,2024-08-08,Proveedores y compras,Abastecimiento
+AJ-00088,E01,2024-07-22,2024-08-01,2024-08-19,Proveedores y compras,Abastecimiento
+AJ-00089,E01,2024-07-15,2024-07-25,2024-07-25,Accesibilidad física,Infraestructura
+AJ-00090,E01,2024-07-06,2024-07-16,2024-07-15,Coordinación y responsables,Gestión de personas
+AJ-00091,E01,2024-07-11,2024-07-21,2024-07-19,Coordinación y responsables,Gestión de personas
+AJ-00092,E01,2024-07-19,2024-07-29,2024-08-10,Coordinación y responsables,Gestión de personas
+AJ-00093,E01,2024-07-12,2024-07-22,2024-07-21,Información/documentación,Gestoría de inclusión
+AJ-00094,E01,2024-07-06,2024-07-16,2024-07-19,Coordinación y responsables,Gestión de personas
+AJ-00095,E01,2024-07-28,2024-08-07,2024-08-03,Accesibilidad digital,Tecnología
+AJ-00096,E01,2024-07-06,2024-07-16,2024-07-19,Proveedores y compras,Abastecimiento
+AJ-00097,E01,2024-08-27,2024-09-06,2024-09-11,Proveedores y compras,Abastecimiento
+AJ-00098,E01,2024-08-04,2024-08-14,2024-08-12,Accesibilidad digital,Tecnología
+AJ-00099,E01,2024-08-13,2024-08-23,2024-08-25,Información/documentación,Gestoría de inclusión
+AJ-00100,E01,2024-08-06,2024-08-16,2024-08-11,Coordinación y responsables,Gestión de personas
+AJ-00101,E01,2024-08-25,2024-09-04,2024-09-19,Accesibilidad digital,Tecnología
+AJ-00102,E01,2024-08-07,2024-08-17,2024-08-20,Información/documentación,Gestoría de inclusión
+AJ-00103,E01,2024-08-12,2024-08-22,2024-08-15,Proveedores y compras,Abastecimiento
+AJ-00104,E01,2024-08-11,2024-08-21,2024-08-22,Información/documentación,Gestoría de inclusión
+AJ-00105,E01,2024-08-17,2024-08-27,2024-09-03,Información/documentación,Gestoría de inclusión
+AJ-00106,E01,2024-08-14,2024-08-24,2024-08-26,Accesibilidad física,Infraestructura
+AJ-00107,E01,2024-08-17,2024-08-27,2024-08-31,Proveedores y compras,Abastecimiento
+AJ-00108,E01,2024-08-13,2024-08-23,2024-09-06,Proveedores y compras,Abastecimiento
+AJ-00109,E01,2024-09-13,2024-09-23,2024-09-25,Accesibilidad física,Infraestructura
+AJ-00110,E01,2024-09-07,2024-09-17,2024-10-04,Coordinación y responsables,Gestión de personas
+AJ-00111,E01,2024-09-23,2024-10-03,2024-10-05,Proveedores y compras,Abastecimiento
+AJ-00112,E01,2024-09-30,2024-10-10,2024-10-07,Accesibilidad física,Infraestructura
+AJ-00113,E01,2024-09-25,2024-10-05,2024-10-04,Información/documentación,Gestoría de inclusión
+AJ-00114,E01,2024-09-07,2024-09-17,2024-09-29,Accesibilidad física,Infraestructura
+AJ-00115,E01,2024-09-28,2024-10-08,2024-10-04,Accesibilidad física,Infraestructura
+AJ-00116,E01,2024-09-17,2024-09-27,2024-10-02,Proveedores y compras,Abastecimiento
+AJ-00117,E01,2024-09-25,2024-10-05,2024-10-03,Coordinación y responsables,Gestión de personas
+AJ-00118,E01,2024-09-26,2024-10-06,2024-10-13,Proveedores y compras,Abastecimiento
+AJ-00119,E01,2024-09-05,2024-09-15,2024-09-20,Información/documentación,Gestoría de inclusión
+AJ-00120,E01,2024-09-08,2024-09-18,2024-10-07,Proveedores y compras,Abastecimiento
+AJ-00121,E01,2024-10-27,2024-11-06,2024-10-30,Información/documentación,Gestoría de inclusión
+AJ-00122,E01,2024-10-14,2024-10-24,2024-10-24,Información/documentación,Gestoría de inclusión
+AJ-00123,E01,2024-10-01,2024-10-11,2024-10-08,Coordinación y responsables,Gestión de personas
+AJ-00124,E01,2024-10-02,2024-10-12,2024-10-08,Coordinación y responsables,Gestión de personas
+AJ-00125,E01,2024-10-01,2024-10-11,2024-10-09,Accesibilidad física,Infraestructura
+AJ-00126,E01,2024-10-09,2024-10-19,2024-10-12,Accesibilidad digital,Tecnología
+AJ-00127,E01,2024-10-16,2024-10-26,2024-10-30,Información/documentación,Gestoría de inclusión
+AJ-00128,E01,2024-10-11,2024-10-21,2024-11-03,Proveedores y compras,Abastecimiento
+AJ-00129,E01,2024-10-27,2024-11-06,2024-11-03,Información/documentación,Gestoría de inclusión
+AJ-00130,E01,2024-10-24,2024-11-03,2024-11-01,Coordinación y responsables,Gestión de personas
+AJ-00131,E01,2024-10-01,2024-10-11,2024-10-08,Proveedores y compras,Abastecimiento
+AJ-00132,E01,2024-10-31,2024-11-10,2024-11-10,Accesibilidad física,Infraestructura
+AJ-00133,E01,2024-10-20,2024-10-30,2024-10-22,Coordinación y responsables,Gestión de personas
+AJ-00134,E01,2024-10-22,2024-11-01,2024-11-07,Accesibilidad digital,Tecnología
+AJ-00135,E01,2024-10-30,2024-11-09,2024-11-04,Proveedores y compras,Abastecimiento
+AJ-00136,E01,2024-10-12,2024-10-22,2024-11-01,Información/documentación,Gestoría de inclusión
+AJ-00137,E01,2024-10-18,2024-10-28,2024-10-26,Proveedores y compras,Abastecimiento
+AJ-00138,E01,2024-10-09,2024-10-19,2024-10-21,Información/documentación,Gestoría de inclusión
+AJ-00139,E01,2024-11-27,2024-12-07,2024-12-04,Accesibilidad digital,Tecnología
+AJ-00140,E01,2024-11-28,2024-12-08,2024-12-05,Coordinación y responsables,Gestión de personas
+AJ-00141,E01,2024-11-27,2024-12-07,2024-12-09,Accesibilidad física,Infraestructura
+AJ-00142,E01,2024-11-30,2024-12-10,2024-12-07,Proveedores y compras,Abastecimiento
+AJ-00143,E01,2024-11-14,2024-11-24,2024-11-26,Información/documentación,Gestoría de inclusión
+AJ-00144,E01,2024-11-15,2024-11-25,2024-11-30,Accesibilidad física,Infraestructura
+AJ-00145,E01,2024-11-10,2024-11-20,2024-11-18,Accesibilidad física,Infraestructura
+AJ-00146,E01,2024-11-18,2024-11-28,2024-11-24,Información/documentación,Gestoría de inclusión
+AJ-00147,E01,2024-11-01,2024-11-11,2024-11-27,Accesibilidad física,Infraestructura
+AJ-00148,E01,2024-11-07,2024-11-17,2024-11-10,Coordinación y responsables,Gestión de personas
+AJ-00149,E01,2024-11-15,2024-11-25,2024-12-02,Accesibilidad digital,Tecnología
+AJ-00150,E01,2024-11-19,2024-11-29,2024-12-11,Coordinación y responsables,Gestión de personas
+AJ-00151,E01,2024-11-09,2024-11-19,2024-11-14,Información/documentación,Gestoría de inclusión
+AJ-00152,E01,2024-12-29,2025-01-08,2024-12-31,Coordinación y responsables,Gestión de personas
+AJ-00153,E01,2024-12-16,2024-12-26,2024-12-19,Coordinación y responsables,Gestión de personas
+AJ-00154,E01,2024-12-06,2024-12-16,2024-12-12,Accesibilidad física,Infraestructura
+AJ-00155,E01,2024-12-02,2024-12-12,2024-12-11,Coordinación y responsables,Gestión de personas
+AJ-00156,E01,2024-12-19,2024-12-29,2024-12-24,Información/documentación,Gestoría de inclusión
+AJ-00157,E01,2024-12-19,2024-12-29,2024-12-27,Coordinación y responsables,Gestión de personas
+AJ-00158,E01,2024-12-26,2025-01-05,2025-01-09,Proveedores y compras,Abastecimiento
+AJ-00159,E01,2024-12-05,2024-12-15,2024-12-09,Coordinación y responsables,Gestión de personas
+AJ-00160,E01,2024-12-15,2024-12-25,2024-12-29,Proveedores y compras,Abastecimiento
+AJ-00161,E01,2024-12-24,2025-01-03,2025-01-07,Accesibilidad digital,Tecnología
+AJ-00162,E01,2024-12-16,2024-12-26,2024-12-23,Proveedores y compras,Abastecimiento
+AJ-00163,E01,2025-01-07,2025-01-17,2025-01-16,Coordinación y responsables,Gestión de personas
+AJ-00164,E01,2025-01-18,2025-01-28,2025-02-12,Proveedores y compras,Abastecimiento
+AJ-00165,E01,2025-01-02,2025-01-12,2025-02-05,Coordinación y responsables,Gestión de personas
+AJ-00166,E01,2025-01-22,2025-02-01,2025-02-05,Proveedores y compras,Abastecimiento
+AJ-00167,E01,2025-01-19,2025-01-29,2025-01-23,Coordinación y responsables,Gestión de personas
+AJ-00168,E01,2025-01-08,2025-01-18,2025-01-20,Información/documentación,Gestoría de inclusión
+AJ-00169,E01,2025-01-31,2025-02-10,2025-02-13,Proveedores y compras,Abastecimiento
+AJ-00170,E01,2025-01-16,2025-01-26,2025-01-26,Accesibilidad digital,Tecnología
+AJ-00171,E01,2025-01-05,2025-01-15,2025-01-29,Proveedores y compras,Abastecimiento
+AJ-00172,E01,2025-01-04,2025-01-14,2025-01-11,Coordinación y responsables,Gestión de personas
+AJ-00173,E01,2025-01-24,2025-02-03,2025-02-02,Coordinación y responsables,Gestión de personas
+AJ-00174,E01,2025-01-19,2025-01-29,2025-01-25,Accesibilidad digital,Tecnología
+AJ-00175,E01,2025-01-12,2025-01-22,2025-02-21,Proveedores y compras,Abastecimiento
+AJ-00176,E01,2025-02-10,2025-02-20,2025-02-23,Proveedores y compras,Abastecimiento
+AJ-00177,E01,2025-02-28,2025-03-10,2025-03-05,Información/documentación,Gestoría de inclusión
+AJ-00178,E01,2025-02-13,2025-02-23,2025-02-28,Información/documentación,Gestoría de inclusión
+AJ-00179,E01,2025-02-18,2025-02-28,2025-03-16,Coordinación y responsables,Gestión de personas
+AJ-00180,E01,2025-02-04,2025-02-14,2025-02-16,Coordinación y responsables,Gestión de personas
+AJ-00181,E01,2025-02-22,2025-03-04,2025-02-28,Accesibilidad digital,Tecnología
+AJ-00182,E01,2025-02-19,2025-03-01,2025-02-22,Información/documentación,Gestoría de inclusión
+AJ-00183,E01,2025-02-26,2025-03-08,2025-03-16,Coordinación y responsables,Gestión de personas
+AJ-00184,E01,2025-02-02,2025-02-12,2025-02-11,Proveedores y compras,Abastecimiento
+AJ-00185,E01,2025-02-14,2025-02-24,2025-03-02,Coordinación y responsables,Gestión de personas
+AJ-00186,E01,2025-02-27,2025-03-09,2025-03-10,Información/documentación,Gestoría de inclusión
+AJ-00187,E01,2025-02-05,2025-02-15,2025-02-13,Coordinación y responsables,Gestión de personas
+AJ-00188,E01,2025-02-10,2025-02-20,2025-02-24,Accesibilidad física,Infraestructura
+AJ-00189,E01,2025-03-25,2025-04-04,2025-04-12,Accesibilidad física,Infraestructura
+AJ-00190,E01,2025-03-21,2025-03-31,2025-04-01,Información/documentación,Gestoría de inclusión
+AJ-00191,E01,2025-03-31,2025-04-10,2025-04-03,Información/documentación,Gestoría de inclusión
+AJ-00192,E01,2025-03-10,2025-03-20,2025-03-14,Coordinación y responsables,Gestión de personas
+AJ-00193,E01,2025-03-19,2025-03-29,2025-04-01,Accesibilidad digital,Tecnología
+AJ-00194,E01,2025-03-25,2025-04-04,2025-04-02,Proveedores y compras,Abastecimiento
+AJ-00195,E01,2025-03-23,2025-04-02,2025-03-29,Accesibilidad física,Infraestructura
+AJ-00196,E01,2025-03-21,2025-03-31,2025-03-28,Proveedores y compras,Abastecimiento
+AJ-00197,E01,2025-03-02,2025-03-12,2025-03-13,Coordinación y responsables,Gestión de personas
+AJ-00198,E01,2025-03-02,2025-03-12,2025-03-12,Accesibilidad física,Infraestructura
+AJ-00199,E01,2025-03-04,2025-03-14,2025-03-13,Información/documentación,Gestoría de inclusión
+AJ-00200,E01,2025-03-01,2025-03-11,2025-03-17,Información/documentación,Gestoría de inclusión
+AJ-00201,E01,2025-04-24,2025-05-04,2025-05-02,Proveedores y compras,Abastecimiento
+AJ-00202,E01,2025-04-30,2025-05-10,2025-05-10,Coordinación y responsables,Gestión de personas
+AJ-00203,E01,2025-04-20,2025-04-30,2025-05-18,Coordinación y responsables,Gestión de personas
+AJ-00204,E01,2025-04-06,2025-04-16,2025-04-21,Accesibilidad digital,Tecnología
+AJ-00205,E01,2025-04-07,2025-04-17,2025-04-21,Accesibilidad física,Infraestructura
+AJ-00206,E01,2025-04-30,2025-05-10,2025-05-12,Proveedores y compras,Abastecimiento
+AJ-00207,E01,2025-04-06,2025-04-16,2025-04-14,Coordinación y responsables,Gestión de personas
+AJ-00208,E01,2025-04-14,2025-04-24,2025-04-26,Proveedores y compras,Abastecimiento
+AJ-00209,E01,2025-04-03,2025-04-13,2025-04-14,Coordinación y responsables,Gestión de personas
+AJ-00210,E01,2025-04-15,2025-04-25,2025-04-20,Información/documentación,Gestoría de inclusión
+AJ-00211,E01,2025-04-07,2025-04-17,2025-04-12,Información/documentación,Gestoría de inclusión
+AJ-00212,E01,2025-04-18,2025-04-28,2025-04-23,Información/documentación,Gestoría de inclusión
+AJ-00213,E01,2025-04-16,2025-04-26,2025-05-12,Coordinación y responsables,Gestión de personas
+AJ-00214,E01,2025-05-21,2025-05-31,2025-06-06,Accesibilidad física,Infraestructura
+AJ-00215,E01,2025-05-06,2025-05-16,2025-05-11,Información/documentación,Gestoría de inclusión
+AJ-00216,E01,2025-05-26,2025-06-05,2025-05-30,Información/documentación,Gestoría de inclusión
+AJ-00217,E01,2025-05-25,2025-06-04,2025-05-28,Coordinación y responsables,Gestión de personas
+AJ-00218,E01,2025-05-02,2025-05-12,2025-05-11,Información/documentación,Gestoría de inclusión
+AJ-00219,E01,2025-05-13,2025-05-23,2025-05-17,Coordinación y responsables,Gestión de personas
+AJ-00220,E01,2025-05-10,2025-05-20,2025-05-15,Información/documentación,Gestoría de inclusión
+AJ-00221,E01,2025-05-18,2025-05-28,2025-05-22,Accesibilidad digital,Tecnología
+AJ-00222,E01,2025-05-18,2025-05-28,2025-05-27,Coordinación y responsables,Gestión de personas
+AJ-00223,E01,2025-05-12,2025-05-22,2025-05-14,Información/documentación,Gestoría de inclusión
+AJ-00224,E01,2025-05-13,2025-05-23,2025-05-22,Coordinación y responsables,Gestión de personas
+AJ-00225,E01,2025-05-13,2025-05-23,2025-05-25,Proveedores y compras,Abastecimiento
+AJ-00226,E01,2025-05-25,2025-06-04,2025-06-07,Coordinación y responsables,Gestión de personas
+AJ-00227,E01,2025-05-20,2025-05-30,2025-05-25,Accesibilidad digital,Tecnología
+AJ-00228,E01,2025-05-06,2025-05-16,2025-05-11,Información/documentación,Gestoría de inclusión
+AJ-00229,E01,2025-05-07,2025-05-17,2025-05-16,Accesibilidad física,Infraestructura
+AJ-00230,E01,2025-06-07,2025-06-17,2025-06-28,Información/documentación,Gestoría de inclusión
+AJ-00231,E01,2025-06-26,2025-07-06,2025-08-04,Accesibilidad digital,Tecnología
+AJ-00232,E01,2025-06-15,2025-06-25,2025-06-22,Información/documentación,Gestoría de inclusión
+AJ-00233,E01,2025-06-30,2025-07-10,2025-07-07,Coordinación y responsables,Gestión de personas
+AJ-00234,E01,2025-06-15,2025-06-25,2025-06-20,Accesibilidad digital,Tecnología
+AJ-00235,E01,2025-06-09,2025-06-19,2025-06-20,Proveedores y compras,Abastecimiento
+AJ-00236,E01,2025-06-17,2025-06-27,2025-07-01,Proveedores y compras,Abastecimiento
+AJ-00237,E01,2025-06-01,2025-06-11,2025-06-22,Accesibilidad digital,Tecnología
+AJ-00238,E01,2025-06-01,2025-06-11,2025-06-20,Proveedores y compras,Abastecimiento
+AJ-00239,E01,2025-06-03,2025-06-13,2025-06-05,Coordinación y responsables,Gestión de personas
+AJ-00240,E01,2025-06-30,2025-07-10,2025-07-24,Accesibilidad física,Infraestructura
+AJ-00241,E01,2025-06-22,2025-07-02,2025-07-14,Accesibilidad física,Infraestructura
+AJ-00242,E01,2025-06-07,2025-06-17,2025-07-03,Proveedores y compras,Abastecimiento
+AJ-00243,E01,2025-07-31,2025-08-10,2025-08-08,Coordinación y responsables,Gestión de personas
+AJ-00244,E01,2025-07-04,2025-07-14,2025-07-14,Información/documentación,Gestoría de inclusión
+AJ-00245,E01,2025-07-11,2025-07-21,2025-07-21,Coordinación y responsables,Gestión de personas
+AJ-00246,E01,2025-07-05,2025-07-15,2025-07-08,Coordinación y responsables,Gestión de personas
+AJ-00247,E01,2025-07-22,2025-08-01,2025-07-29,Información/documentación,Gestoría de inclusión
+AJ-00248,E01,2025-07-23,2025-08-02,2025-07-27,Información/documentación,Gestoría de inclusión
+AJ-00249,E01,2025-07-26,2025-08-05,2025-08-10,Accesibilidad física,Infraestructura
+AJ-00250,E01,2025-07-31,2025-08-10,2025-08-14,Coordinación y responsables,Gestión de personas
+AJ-00251,E01,2025-07-28,2025-08-07,2025-08-06,Accesibilidad física,Infraestructura
+AJ-00252,E01,2025-07-29,2025-08-08,2025-08-23,Proveedores y compras,Abastecimiento
+AJ-00253,E01,2025-07-24,2025-08-03,2025-08-06,Accesibilidad digital,Tecnología
+AJ-00254,E01,2025-07-23,2025-08-02,2025-08-01,Proveedores y compras,Abastecimiento
+AJ-00255,E01,2025-07-01,2025-07-11,2025-07-04,Información/documentación,Gestoría de inclusión
+AJ-00256,E01,2025-08-14,2025-08-24,2025-09-03,Coordinación y responsables,Gestión de personas
+AJ-00257,E01,2025-08-06,2025-08-16,2025-08-12,Accesibilidad digital,Tecnología
+AJ-00258,E01,2025-08-03,2025-08-13,2025-08-05,Coordinación y responsables,Gestión de personas
+AJ-00259,E01,2025-08-04,2025-08-14,2025-08-10,Información/documentación,Gestoría de inclusión
+AJ-00260,E01,2025-08-09,2025-08-19,2025-08-16,Coordinación y responsables,Gestión de personas
+AJ-00261,E01,2025-08-28,2025-09-07,2025-09-22,Información/documentación,Gestoría de inclusión
+AJ-00262,E01,2025-08-29,2025-09-08,2025-09-17,Coordinación y responsables,Gestión de personas
+AJ-00263,E01,2025-08-03,2025-08-13,2025-08-14,Coordinación y responsables,Gestión de personas
+AJ-00264,E01,2025-08-28,2025-09-07,2025-09-17,Información/documentación,Gestoría de inclusión
+AJ-00265,E01,2025-08-16,2025-08-26,2025-09-29,Proveedores y compras,Abastecimiento
+AJ-00266,E01,2025-08-19,2025-08-29,2025-08-26,Información/documentación,Gestoría de inclusión
+AJ-00267,E01,2025-08-08,2025-08-18,2025-08-13,Coordinación y responsables,Gestión de personas
+AJ-00268,E01,2025-09-09,2025-09-19,2025-09-25,Accesibilidad digital,Tecnología
+AJ-00269,E01,2025-09-15,2025-09-25,2025-09-29,Coordinación y responsables,Gestión de personas
+AJ-00270,E01,2025-09-18,2025-09-28,2025-09-29,Proveedores y compras,Abastecimiento
+AJ-00271,E01,2025-09-18,2025-09-28,2025-10-03,Accesibilidad física,Infraestructura
+AJ-00272,E01,2025-09-22,2025-10-02,2025-09-28,Coordinación y responsables,Gestión de personas
+AJ-00273,E01,2025-09-05,2025-09-15,2025-09-09,Coordinación y responsables,Gestión de personas
+AJ-00274,E01,2025-09-15,2025-09-25,2025-09-24,Accesibilidad física,Infraestructura
+AJ-00275,E01,2025-09-27,2025-10-07,2025-10-02,Coordinación y responsables,Gestión de personas
+AJ-00276,E01,2025-09-10,2025-09-20,2025-09-15,Proveedores y compras,Abastecimiento
+AJ-00277,E01,2025-09-03,2025-09-13,2025-09-24,Accesibilidad digital,Tecnología
+AJ-00278,E01,2025-09-20,2025-09-30,2025-09-29,Proveedores y compras,Abastecimiento
+AJ-00279,E01,2025-09-04,2025-09-14,2025-09-28,Información/documentación,Gestoría de inclusión
+AJ-00280,E01,2025-10-30,2025-11-09,2025-11-05,Accesibilidad digital,Tecnología
+AJ-00281,E01,2025-10-27,2025-11-06,2025-11-02,Información/documentación,Gestoría de inclusión
+AJ-00282,E01,2025-10-28,2025-11-07,2025-11-06,Información/documentación,Gestoría de inclusión
+AJ-00283,E01,2025-10-01,2025-10-11,2025-10-11,Coordinación y responsables,Gestión de personas
+AJ-00284,E01,2025-10-08,2025-10-18,2025-10-21,Coordinación y responsables,Gestión de personas
+AJ-00285,E01,2025-10-28,2025-11-07,2025-11-10,Proveedores y compras,Abastecimiento
+AJ-00286,E01,2025-10-05,2025-10-15,2025-10-17,Coordinación y responsables,Gestión de personas
+AJ-00287,E01,2025-10-08,2025-10-18,2025-10-22,Proveedores y compras,Abastecimiento
+AJ-00288,E01,2025-10-30,2025-11-09,2025-11-17,Proveedores y compras,Abastecimiento
+AJ-00289,E01,2025-10-11,2025-10-21,2025-10-31,Coordinación y responsables,Gestión de personas
+AJ-00290,E01,2025-10-11,2025-10-21,2025-10-25,Coordinación y responsables,Gestión de personas
+AJ-00291,E01,2025-10-27,2025-11-06,2025-11-10,Coordinación y responsables,Gestión de personas
+AJ-00292,E01,2025-10-20,2025-10-30,2025-10-29,Accesibilidad física,Infraestructura
+AJ-00293,E01,2025-10-28,2025-11-07,2025-11-10,Accesibilidad digital,Tecnología
+AJ-00294,E01,2025-11-11,2025-11-21,2025-12-20,Accesibilidad física,Infraestructura
+AJ-00295,E01,2025-11-21,2025-12-01,2025-12-17,Accesibilidad física,Infraestructura
+AJ-00296,E01,2025-11-24,2025-12-04,2025-12-01,Coordinación y responsables,Gestión de personas
+AJ-00297,E01,2025-11-15,2025-11-25,2025-11-19,Coordinación y responsables,Gestión de personas
+AJ-00298,E01,2025-11-28,2025-12-08,2025-12-04,Información/documentación,Gestoría de inclusión
+AJ-00299,E01,2025-11-13,2025-11-23,2025-11-23,Coordinación y responsables,Gestión de personas
+AJ-00300,E01,2025-11-19,2025-11-29,2025-12-05,Coordinación y responsables,Gestión de personas
+AJ-00301,E01,2025-11-19,2025-11-29,2025-11-27,Información/documentación,Gestoría de inclusión
+AJ-00302,E01,2025-11-14,2025-11-24,2025-11-24,Proveedores y compras,Abastecimiento
+AJ-00303,E01,2025-11-26,2025-12-06,2025-12-01,Coordinación y responsables,Gestión de personas
+AJ-00304,E01,2025-11-09,2025-11-19,2025-11-17,Coordinación y responsables,Gestión de personas
+AJ-00305,E01,2025-11-25,2025-12-05,2025-11-27,Información/documentación,Gestoría de inclusión
+AJ-00306,E01,2025-11-22,2025-12-02,2025-12-04,Coordinación y responsables,Gestión de personas
+AJ-00307,E01,2025-11-07,2025-11-17,2025-11-22,Información/documentación,Gestoría de inclusión
+AJ-00308,E01,2025-11-16,2025-11-26,2025-11-27,Información/documentación,Gestoría de inclusión
+AJ-00309,E01,2025-11-25,2025-12-05,2025-12-03,Coordinación y responsables,Gestión de personas
+AJ-00310,E01,2025-11-17,2025-11-27,2025-11-24,Proveedores y compras,Abastecimiento
+AJ-00311,E01,2025-12-14,2025-12-24,2026-01-01,Coordinación y responsables,Gestión de personas
+AJ-00312,E01,2025-12-24,2026-01-03,2026-01-10,Información/documentación,Gestoría de inclusión
+AJ-00313,E01,2025-12-24,2026-01-03,2025-12-30,Información/documentación,Gestoría de inclusión
+AJ-00314,E01,2025-12-27,2026-01-06,2026-01-06,Información/documentación,Gestoría de inclusión
+AJ-00315,E01,2025-12-23,2026-01-02,2025-12-31,Información/documentación,Gestoría de inclusión
+AJ-00316,E01,2025-12-19,2025-12-29,2025-12-26,Accesibilidad física,Infraestructura
+AJ-00317,E01,2025-12-05,2025-12-15,2025-12-09,Coordinación y responsables,Gestión de personas
+AJ-00318,E01,2025-12-01,2025-12-11,2025-12-13,Información/documentación,Gestoría de inclusión
+AJ-00319,E01,2025-12-31,2026-01-10,2026-01-04,Coordinación y responsables,Gestión de personas
+AJ-00320,E01,2025-12-07,2025-12-17,2025-12-12,Información/documentación,Gestoría de inclusión
+AJ-00321,E01,2025-12-05,2025-12-15,2025-12-08,Accesibilidad digital,Tecnología
+AJ-00322,E01,2025-12-25,2026-01-04,2026-01-01,Información/documentación,Gestoría de inclusión
+AJ-00323,E01,2025-12-05,2025-12-15,2025-12-24,Proveedores y compras,Abastecimiento
+AJ-00324,E01,2026-01-01,2026-01-11,2026-01-10,Accesibilidad digital,Tecnología
+AJ-00325,E01,2026-01-06,2026-01-16,2026-01-18,Accesibilidad física,Infraestructura
+AJ-00326,E01,2026-01-22,2026-02-01,2026-01-26,Coordinación y responsables,Gestión de personas
+AJ-00327,E01,2026-01-16,2026-01-26,2026-01-19,Accesibilidad digital,Tecnología
+AJ-00328,E01,2026-01-12,2026-01-22,2026-01-20,Proveedores y compras,Abastecimiento
+AJ-00329,E01,2026-01-31,2026-02-10,2026-02-17,Accesibilidad digital,Tecnología
+AJ-00330,E01,2026-01-02,2026-01-12,2026-01-15,Accesibilidad digital,Tecnología
+AJ-00331,E01,2026-01-26,2026-02-05,2026-02-01,Accesibilidad física,Infraestructura
+AJ-00332,E01,2026-01-23,2026-02-02,2026-01-30,Accesibilidad física,Infraestructura
+AJ-00333,E01,2026-01-19,2026-01-29,2026-02-06,Información/documentación,Gestoría de inclusión
+AJ-00334,E01,2026-01-16,2026-01-26,2026-01-29,Accesibilidad física,Infraestructura
+AJ-00335,E01,2026-01-03,2026-01-13,2026-01-07,Accesibilidad digital,Tecnología
+AJ-00336,E01,2026-01-10,2026-01-20,2026-01-16,Accesibilidad digital,Tecnología
+AJ-00337,E01,2026-02-03,2026-02-13,2026-02-21,Proveedores y compras,Abastecimiento
+AJ-00338,E01,2026-02-21,2026-03-03,2026-03-03,Accesibilidad física,Infraestructura
+AJ-00339,E01,2026-02-25,2026-03-07,2026-03-08,Accesibilidad física,Infraestructura
+AJ-00340,E01,2026-02-09,2026-02-19,2026-02-15,Proveedores y compras,Abastecimiento
+AJ-00341,E01,2026-02-19,2026-03-01,2026-02-25,Accesibilidad física,Infraestructura
+AJ-00342,E01,2026-02-11,2026-02-21,2026-02-16,Información/documentación,Gestoría de inclusión
+AJ-00343,E01,2026-02-10,2026-02-20,2026-02-17,Información/documentación,Gestoría de inclusión
+AJ-00344,E01,2026-02-24,2026-03-06,2026-03-01,Proveedores y compras,Abastecimiento
+AJ-00345,E01,2026-02-13,2026-02-23,2026-02-15,Accesibilidad digital,Tecnología
+AJ-00346,E01,2026-02-04,2026-02-14,2026-02-09,Accesibilidad física,Infraestructura
+AJ-00347,E01,2026-02-28,2026-03-10,2026-03-02,Coordinación y responsables,Gestión de personas
+AJ-00348,E01,2026-02-02,2026-02-12,2026-02-05,Accesibilidad digital,Tecnología
+AJ-00349,E01,2026-02-28,2026-03-10,2026-03-05,Accesibilidad digital,Tecnología
+AJ-00350,E01,2026-02-09,2026-02-19,2026-02-16,Coordinación y responsables,Gestión de personas
+AJ-00351,E01,2026-02-09,2026-02-19,2026-02-13,Coordinación y responsables,Gestión de personas
+AJ-00352,E01,2026-02-23,2026-03-05,2026-02-27,Proveedores y compras,Abastecimiento
+AJ-00353,E01,2026-03-06,2026-03-16,2026-03-13,Coordinación y responsables,Gestión de personas
+AJ-00354,E01,2026-03-09,2026-03-19,2026-03-13,Proveedores y compras,Abastecimiento
+AJ-00355,E01,2026-03-08,2026-03-18,2026-03-18,Accesibilidad física,Infraestructura
+AJ-00356,E01,2026-03-13,2026-03-23,2026-03-19,Accesibilidad digital,Tecnología
+AJ-00357,E01,2026-03-12,2026-03-22,2026-04-05,Información/documentación,Gestoría de inclusión
+AJ-00358,E01,2026-03-31,2026-04-10,2026-04-05,Accesibilidad digital,Tecnología
+AJ-00359,E01,2026-03-05,2026-03-15,2026-03-11,Accesibilidad digital,Tecnología
+AJ-00360,E01,2026-03-03,2026-03-13,2026-03-08,Accesibilidad física,Infraestructura
+AJ-00361,E01,2026-03-21,2026-03-31,2026-03-28,Accesibilidad física,Infraestructura
+AJ-00362,E01,2026-03-21,2026-03-31,2026-03-22,Coordinación y responsables,Gestión de personas
+AJ-00363,E01,2026-03-12,2026-03-22,2026-03-15,Información/documentación,Gestoría de inclusión
+AJ-00364,E01,2026-03-28,2026-04-07,2026-04-04,Accesibilidad digital,Tecnología
+AJ-00365,E01,2026-03-26,2026-04-05,2026-04-17,Coordinación y responsables,Gestión de personas
+AJ-00366,E01,2026-04-16,2026-04-26,2026-04-24,Proveedores y compras,Abastecimiento
+AJ-00367,E01,2026-04-21,2026-05-01,2026-04-27,Coordinación y responsables,Gestión de personas
+AJ-00368,E01,2026-04-27,2026-05-07,2026-05-03,Proveedores y compras,Abastecimiento
+AJ-00369,E01,2026-04-02,2026-04-12,2026-04-07,Coordinación y responsables,Gestión de personas
+AJ-00370,E01,2026-04-22,2026-05-02,2026-05-06,Accesibilidad digital,Tecnología
+AJ-00371,E01,2026-04-14,2026-04-24,2026-04-22,Accesibilidad digital,Tecnología
+AJ-00372,E01,2026-04-12,2026-04-22,2026-04-16,Coordinación y responsables,Gestión de personas
+AJ-00373,E01,2026-04-02,2026-04-12,2026-04-04,Coordinación y responsables,Gestión de personas
+AJ-00374,E01,2026-04-06,2026-04-16,2026-04-11,Accesibilidad digital,Tecnología
+AJ-00375,E01,2026-04-03,2026-04-13,2026-04-10,Accesibilidad física,Infraestructura
+AJ-00376,E01,2026-04-03,2026-04-13,2026-04-11,Información/documentación,Gestoría de inclusión
+AJ-00377,E01,2026-04-27,2026-05-07,2026-05-02,Proveedores y compras,Abastecimiento
+AJ-00378,E01,2026-05-23,2026-06-02,2026-06-11,Coordinación y responsables,Gestión de personas
+AJ-00379,E01,2026-05-24,2026-06-03,2026-05-30,Proveedores y compras,Abastecimiento
+AJ-00380,E01,2026-05-23,2026-06-02,2026-05-31,Accesibilidad digital,Tecnología
+AJ-00381,E01,2026-05-10,2026-05-20,2026-05-21,Accesibilidad física,Infraestructura
+AJ-00382,E01,2026-05-05,2026-05-15,2026-05-11,Accesibilidad física,Infraestructura
+AJ-00383,E01,2026-05-20,2026-05-30,2026-06-10,Accesibilidad digital,Tecnología
+AJ-00384,E01,2026-05-26,2026-06-05,2026-06-02,Accesibilidad digital,Tecnología
+AJ-00385,E01,2026-05-13,2026-05-23,2026-05-19,Coordinación y responsables,Gestión de personas
+AJ-00386,E01,2026-05-22,2026-06-01,2026-05-28,Accesibilidad física,Infraestructura
+AJ-00387,E01,2026-05-04,2026-05-14,2026-05-07,Coordinación y responsables,Gestión de personas
+AJ-00388,E01,2026-05-07,2026-05-17,2026-05-13,Accesibilidad física,Infraestructura
+AJ-00389,E01,2026-05-13,2026-05-23,2026-05-21,Accesibilidad física,Infraestructura
+AJ-00390,E01,2026-05-02,2026-05-12,2026-05-13,Coordinación y responsables,Gestión de personas
+AJ-00391,E01,2026-05-05,2026-05-15,2026-06-11,Accesibilidad física,Infraestructura
+AJ-00392,E01,2026-06-13,2026-06-23,2026-06-21,Proveedores y compras,Abastecimiento
+AJ-00393,E01,2026-06-12,2026-06-22,2026-06-18,Accesibilidad física,Infraestructura
+AJ-00394,E01,2026-06-10,2026-06-20,2026-06-12,Coordinación y responsables,Gestión de personas
+AJ-00395,E01,2026-06-12,2026-06-22,2026-06-24,Accesibilidad física,Infraestructura
+AJ-00396,E01,2026-06-27,2026-07-07,2026-07-01,Proveedores y compras,Abastecimiento
+AJ-00397,E01,2026-06-02,2026-06-12,2026-06-18,Información/documentación,Gestoría de inclusión
+AJ-00398,E01,2026-06-05,2026-06-15,2026-06-09,Información/documentación,Gestoría de inclusión
+AJ-00399,E01,2026-06-25,2026-07-05,2026-07-03,Información/documentación,Gestoría de inclusión
+AJ-00400,E01,2026-06-12,2026-06-22,2026-06-16,Información/documentación,Gestoría de inclusión
+AJ-00401,E01,2026-06-02,2026-06-12,2026-06-21,Proveedores y compras,Abastecimiento
+AJ-00402,E01,2026-06-06,2026-06-16,2026-06-23,Proveedores y compras,Abastecimiento
+AJ-00403,E01,2026-06-21,2026-07-01,2026-07-03,Proveedores y compras,Abastecimiento
+AJ-00404,E01,2026-06-20,2026-06-30,2026-06-27,Accesibilidad física,Infraestructura
+AJ-00405,E01,2026-06-26,2026-07-06,2026-07-12,Accesibilidad física,Infraestructura
+AJ-00406,E01,2026-07-06,2026-07-16,2026-07-13,Accesibilidad física,Infraestructura
+AJ-00407,E01,2026-07-27,2026-08-06,2026-08-02,Información/documentación,Gestoría de inclusión
+AJ-00408,E01,2026-07-24,2026-08-03,2026-07-28,Coordinación y responsables,Gestión de personas
+AJ-00409,E01,2026-07-07,2026-07-17,2026-07-14,Accesibilidad digital,Tecnología
+AJ-00410,E01,2026-07-23,2026-08-02,2026-08-02,Accesibilidad digital,Tecnología
+AJ-00411,E01,2026-07-30,2026-08-09,2026-08-07,Proveedores y compras,Abastecimiento
+AJ-00412,E01,2026-07-30,2026-08-09,2026-08-05,Accesibilidad digital,Tecnología
+AJ-00413,E01,2026-07-05,2026-07-15,2026-07-07,Información/documentación,Gestoría de inclusión
+AJ-00414,E01,2026-07-07,2026-07-17,2026-07-09,Coordinación y responsables,Gestión de personas
+AJ-00415,E01,2026-07-01,2026-07-11,2026-07-04,Información/documentación,Gestoría de inclusión
+AJ-00416,E01,2026-07-18,2026-07-28,2026-07-23,Accesibilidad física,Infraestructura
+AJ-00417,E01,2026-07-14,2026-07-24,2026-07-18,Información/documentación,Gestoría de inclusión
+AJ-00418,E01,2026-07-19,2026-07-29,2026-07-26,Accesibilidad física,Infraestructura
+AJ-00419,E01,2026-07-11,2026-07-21,2026-07-15,Información/documentación,Gestoría de inclusión
+AJ-00420,E01,2026-07-30,2026-08-09,2026-08-07,Proveedores y compras,Abastecimiento
+AJ-00421,E01,2026-08-10,2026-08-20,2026-08-15,Información/documentación,Gestoría de inclusión
+AJ-00422,E01,2026-08-08,2026-08-18,2026-08-15,Proveedores y compras,Abastecimiento
+AJ-00423,E01,2026-08-08,2026-08-18,2026-08-12,Información/documentación,Gestoría de inclusión
+AJ-00424,E01,2026-08-26,2026-09-05,2026-09-03,Proveedores y compras,Abastecimiento
+AJ-00425,E01,2026-08-03,2026-08-13,2026-08-18,Accesibilidad digital,Tecnología
+AJ-00426,E01,2026-08-17,2026-08-27,2026-08-26,Accesibilidad física,Infraestructura
+AJ-00427,E01,2026-08-14,2026-08-24,2026-08-19,Información/documentación,Gestoría de inclusión
+AJ-00428,E01,2026-08-05,2026-08-15,2026-08-14,Proveedores y compras,Abastecimiento
+AJ-00429,E01,2026-08-26,2026-09-05,2026-09-01,Accesibilidad digital,Tecnología
+AJ-00430,E01,2026-08-29,2026-09-08,2026-09-10,Accesibilidad digital,Tecnología
+AJ-00431,E01,2026-08-26,2026-09-05,2026-08-30,Accesibilidad digital,Tecnología
+AJ-00432,E01,2026-08-27,2026-09-06,2026-09-02,Coordinación y responsables,Gestión de personas
+AJ-00433,E01,2026-08-31,2026-09-10,2026-09-08,Proveedores y compras,Abastecimiento
+AJ-00434,E01,2026-08-09,2026-08-19,2026-08-16,Coordinación y responsables,Gestión de personas
+AJ-00435,E01,2026-09-24,2026-10-04,2026-10-13,Coordinación y responsables,Gestión de personas
+AJ-00436,E01,2026-09-27,2026-10-07,2026-09-29,Accesibilidad digital,Tecnología
+AJ-00437,E01,2026-09-08,2026-09-18,2026-09-14,Accesibilidad física,Infraestructura
+AJ-00438,E01,2026-09-30,2026-10-10,2026-10-06,Coordinación y responsables,Gestión de personas
+AJ-00439,E01,2026-09-16,2026-09-26,2026-09-22,Coordinación y responsables,Gestión de personas
+AJ-00440,E01,2026-09-03,2026-09-13,2026-09-08,Coordinación y responsables,Gestión de personas
+AJ-00441,E01,2026-09-20,2026-09-30,2026-09-22,Accesibilidad digital,Tecnología
+AJ-00442,E01,2026-09-30,2026-10-10,2026-10-12,Accesibilidad física,Infraestructura
+AJ-00443,E01,2026-09-17,2026-09-27,2026-09-26,Proveedores y compras,Abastecimiento
+AJ-00444,E01,2026-09-11,2026-09-21,2026-10-02,Información/documentación,Gestoría de inclusión
+AJ-00445,E01,2026-09-16,2026-09-26,2026-09-28,Proveedores y compras,Abastecimiento
+AJ-00446,E01,2026-09-07,2026-09-17,2026-09-18,Accesibilidad digital,Tecnología
+AJ-00447,E01,2026-09-23,2026-10-03,2026-09-30,Accesibilidad digital,Tecnología
+AJ-00448,E01,2026-09-26,2026-10-06,2026-10-04,Accesibilidad física,Infraestructura
+AJ-00449,E01,2026-09-01,2026-09-11,2026-09-09,Accesibilidad física,Infraestructura
+AJ-00450,E01,2026-09-30,2026-10-10,2026-10-13,Proveedores y compras,Abastecimiento
+AJ-00451,E01,2026-10-19,2026-10-29,2026-10-22,Accesibilidad digital,Tecnología
+AJ-00452,E01,2026-10-22,2026-11-01,2026-10-27,Coordinación y responsables,Gestión de personas
+AJ-00453,E01,2026-10-30,2026-11-09,2026-11-01,Accesibilidad digital,Tecnología
+AJ-00454,E01,2026-10-15,2026-10-25,2026-10-20,Coordinación y responsables,Gestión de personas
+AJ-00455,E01,2026-10-14,2026-10-24,2026-10-19,Coordinación y responsables,Gestión de personas
+AJ-00456,E01,2026-10-03,2026-10-13,2026-10-14,Proveedores y compras,Abastecimiento
+AJ-00457,E01,2026-10-03,2026-10-13,2026-10-16,Proveedores y compras,Abastecimiento
+AJ-00458,E01,2026-10-05,2026-10-15,2026-10-15,Información/documentación,Gestoría de inclusión
+AJ-00459,E01,2026-10-19,2026-10-29,2026-10-26,Accesibilidad física,Infraestructura
+AJ-00460,E01,2026-10-09,2026-10-19,2026-10-21,Proveedores y compras,Abastecimiento
+AJ-00461,E01,2026-10-30,2026-11-09,2026-11-11,Accesibilidad física,Infraestructura
+AJ-00462,E01,2026-10-19,2026-10-29,2026-11-27,Accesibilidad física,Infraestructura
+AJ-00463,E01,2026-10-04,2026-10-14,2026-10-13,Accesibilidad digital,Tecnología
+AJ-00464,E01,2026-10-28,2026-11-07,2026-11-04,Proveedores y compras,Abastecimiento
+AJ-00465,E01,2026-11-02,2026-11-12,2026-11-04,Accesibilidad digital,Tecnología
+AJ-00466,E01,2026-11-17,2026-11-27,2026-11-23,Información/documentación,Gestoría de inclusión
+AJ-00467,E01,2026-11-14,2026-11-24,2026-11-20,Accesibilidad física,Infraestructura
+AJ-00468,E01,2026-11-13,2026-11-23,2026-11-29,Proveedores y compras,Abastecimiento
+AJ-00469,E01,2026-11-20,2026-11-30,2026-12-16,Información/documentación,Gestoría de inclusión
+AJ-00470,E01,2026-11-14,2026-11-24,2026-11-21,Proveedores y compras,Abastecimiento
+AJ-00471,E01,2026-11-04,2026-11-14,2026-11-17,Accesibilidad física,Infraestructura
+AJ-00472,E01,2026-11-27,2026-12-07,2026-12-13,Información/documentación,Gestoría de inclusión
+AJ-00473,E01,2026-11-08,2026-11-18,2026-11-15,Accesibilidad física,Infraestructura
+AJ-00474,E01,2026-11-24,2026-12-04,2026-11-28,Proveedores y compras,Abastecimiento
+AJ-00475,E01,2026-11-04,2026-11-14,2026-11-19,Proveedores y compras,Abastecimiento
+AJ-00476,E01,2026-11-01,2026-11-11,2026-11-17,Accesibilidad digital,Tecnología
+AJ-00477,E01,2026-12-20,2026-12-30,2026-12-28,Proveedores y compras,Abastecimiento
+AJ-00478,E01,2026-12-07,2026-12-17,2026-12-19,Información/documentación,Gestoría de inclusión
+AJ-00479,E01,2026-12-05,2026-12-15,2026-12-08,Información/documentación,Gestoría de inclusión
+AJ-00480,E01,2026-12-21,2026-12-31,2026-12-30,Proveedores y compras,Abastecimiento
+AJ-00481,E01,2026-12-25,2027-01-04,2026-12-29,Coordinación y responsables,Gestión de personas
+AJ-00482,E01,2026-12-29,2027-01-08,,Proveedores y compras,Abastecimiento
+AJ-00483,E01,2026-12-31,2027-01-10,,Accesibilidad digital,Tecnología
+AJ-00484,E01,2026-12-27,2027-01-06,2026-12-28,Coordinación y responsables,Gestión de personas
+AJ-00485,E01,2026-12-03,2026-12-13,2026-12-14,Información/documentación,Gestoría de inclusión
+AJ-00486,E01,2026-12-06,2026-12-16,2026-12-11,Coordinación y responsables,Gestión de personas
+AJ-00487,E01,2026-12-26,2027-01-05,2026-12-30,Accesibilidad digital,Tecnología
+AJ-00488,E01,2026-12-30,2027-01-09,,Accesibilidad digital,Tecnología
+AJ-00489,E01,2026-12-27,2027-01-06,,Accesibilidad física,Infraestructura
+AJ-00490,E02,2024-01-26,2024-02-05,2024-03-13,Coordinación y responsables,Gestión de personas
+AJ-00491,E02,2024-01-19,2024-01-29,2024-02-06,Información/documentación,Gestoría de inclusión
+AJ-00492,E02,2024-01-01,2024-01-11,2024-01-22,Información/documentación,Gestoría de inclusión
+AJ-00493,E02,2024-01-20,2024-01-30,2024-02-11,Proveedores y compras,Abastecimiento
+AJ-00494,E02,2024-01-15,2024-01-25,2024-01-18,Coordinación y responsables,Gestión de personas
+AJ-00495,E02,2024-01-11,2024-01-21,2024-01-16,Coordinación y responsables,Gestión de personas
+AJ-00496,E02,2024-01-17,2024-01-27,2024-02-14,Proveedores y compras,Abastecimiento
+AJ-00497,E02,2024-01-15,2024-01-25,2024-01-23,Coordinación y responsables,Gestión de personas
+AJ-00498,E02,2024-01-05,2024-01-15,2024-01-30,Información/documentación,Gestoría de inclusión
+AJ-00499,E02,2024-02-11,2024-02-21,2024-02-19,Coordinación y responsables,Gestión de personas
+AJ-00500,E02,2024-02-13,2024-02-23,2024-02-23,Coordinación y responsables,Gestión de personas
+AJ-00501,E02,2024-02-15,2024-02-25,2024-02-19,Accesibilidad digital,Tecnología
+AJ-00502,E02,2024-02-10,2024-02-20,2024-02-17,Coordinación y responsables,Gestión de personas
+AJ-00503,E02,2024-02-20,2024-03-01,2024-03-09,Accesibilidad física,Infraestructura
+AJ-00504,E02,2024-02-29,2024-03-10,2024-03-29,Accesibilidad física,Infraestructura
+AJ-00505,E02,2024-02-02,2024-02-12,2024-02-25,Proveedores y compras,Abastecimiento
+AJ-00506,E02,2024-02-06,2024-02-16,2024-02-16,Coordinación y responsables,Gestión de personas
+AJ-00507,E02,2024-02-15,2024-02-25,2024-02-22,Proveedores y compras,Abastecimiento
+AJ-00508,E02,2024-02-27,2024-03-08,2024-03-20,Accesibilidad física,Infraestructura
+AJ-00509,E02,2024-02-23,2024-03-04,2024-03-01,Información/documentación,Gestoría de inclusión
+AJ-00510,E02,2024-02-20,2024-03-01,2024-02-29,Coordinación y responsables,Gestión de personas
+AJ-00511,E02,2024-02-25,2024-03-06,2024-04-02,Coordinación y responsables,Gestión de personas
+AJ-00512,E02,2024-03-16,2024-03-26,2024-03-27,Proveedores y compras,Abastecimiento
+AJ-00513,E02,2024-03-14,2024-03-24,2024-03-16,Información/documentación,Gestoría de inclusión
+AJ-00514,E02,2024-03-25,2024-04-04,2024-04-04,Accesibilidad digital,Tecnología
+AJ-00515,E02,2024-03-18,2024-03-28,2024-03-30,Accesibilidad física,Infraestructura
+AJ-00516,E02,2024-03-17,2024-03-27,2024-03-27,Accesibilidad física,Infraestructura
+AJ-00517,E02,2024-03-17,2024-03-27,2024-03-27,Coordinación y responsables,Gestión de personas
+AJ-00518,E02,2024-03-05,2024-03-15,2024-03-21,Accesibilidad digital,Tecnología
+AJ-00519,E02,2024-03-22,2024-04-01,2024-04-01,Coordinación y responsables,Gestión de personas
+AJ-00520,E02,2024-03-11,2024-03-21,2024-04-01,Accesibilidad digital,Tecnología
+AJ-00521,E02,2024-03-15,2024-03-25,2024-03-24,Información/documentación,Gestoría de inclusión
+AJ-00522,E02,2024-03-14,2024-03-24,2024-03-28,Coordinación y responsables,Gestión de personas
+AJ-00523,E02,2024-03-23,2024-04-02,2024-04-02,Accesibilidad física,Infraestructura
+AJ-00524,E02,2024-03-17,2024-03-27,2024-03-28,Información/documentación,Gestoría de inclusión
+AJ-00525,E02,2024-03-28,2024-04-07,2024-04-07,Coordinación y responsables,Gestión de personas
+AJ-00526,E02,2024-03-19,2024-03-29,2024-03-22,Accesibilidad digital,Tecnología
+AJ-00527,E02,2024-04-28,2024-05-08,2024-05-07,Accesibilidad física,Infraestructura
+AJ-00528,E02,2024-04-19,2024-04-29,2024-04-29,Proveedores y compras,Abastecimiento
+AJ-00529,E02,2024-04-13,2024-04-23,2024-05-03,Coordinación y responsables,Gestión de personas
+AJ-00530,E02,2024-04-06,2024-04-16,2024-04-18,Accesibilidad física,Infraestructura
+AJ-00531,E02,2024-04-07,2024-04-17,2024-04-10,Información/documentación,Gestoría de inclusión
+AJ-00532,E02,2024-04-03,2024-04-13,2024-04-06,Coordinación y responsables,Gestión de personas
+AJ-00533,E02,2024-04-03,2024-04-13,2024-04-11,Accesibilidad digital,Tecnología
+AJ-00534,E02,2024-04-16,2024-04-26,2024-04-20,Accesibilidad digital,Tecnología
+AJ-00535,E02,2024-04-02,2024-04-12,2024-05-16,Coordinación y responsables,Gestión de personas
+AJ-00536,E02,2024-04-14,2024-04-24,2024-04-27,Coordinación y responsables,Gestión de personas
+AJ-00537,E02,2024-04-14,2024-04-24,2024-04-19,Información/documentación,Gestoría de inclusión
+AJ-00538,E02,2024-04-29,2024-05-09,2024-05-03,Coordinación y responsables,Gestión de personas
+AJ-00539,E02,2024-05-29,2024-06-08,2024-06-07,Información/documentación,Gestoría de inclusión
+AJ-00540,E02,2024-05-05,2024-05-15,2024-06-19,Coordinación y responsables,Gestión de personas
+AJ-00541,E02,2024-05-25,2024-06-04,2024-05-31,Accesibilidad digital,Tecnología
+AJ-00542,E02,2024-05-13,2024-05-23,2024-05-18,Accesibilidad digital,Tecnología
+AJ-00543,E02,2024-05-20,2024-05-30,2024-06-06,Coordinación y responsables,Gestión de personas
+AJ-00544,E02,2024-05-06,2024-05-16,2024-05-16,Accesibilidad física,Infraestructura
+AJ-00545,E02,2024-05-14,2024-05-24,2024-05-26,Información/documentación,Gestoría de inclusión
+AJ-00546,E02,2024-05-10,2024-05-20,2024-05-23,Accesibilidad digital,Tecnología
+AJ-00547,E02,2024-05-12,2024-05-22,2024-05-17,Información/documentación,Gestoría de inclusión
+AJ-00548,E02,2024-05-22,2024-06-01,2024-06-07,Proveedores y compras,Abastecimiento
+AJ-00549,E02,2024-05-13,2024-05-23,2024-05-15,Coordinación y responsables,Gestión de personas
+AJ-00550,E02,2024-05-20,2024-05-30,2024-05-26,Coordinación y responsables,Gestión de personas
+AJ-00551,E02,2024-05-05,2024-05-15,2024-05-17,Coordinación y responsables,Gestión de personas
+AJ-00552,E02,2024-05-19,2024-05-29,2024-06-04,Accesibilidad física,Infraestructura
+AJ-00553,E02,2024-05-07,2024-05-17,2024-05-12,Coordinación y responsables,Gestión de personas
+AJ-00554,E02,2024-06-25,2024-07-05,2024-07-14,Información/documentación,Gestoría de inclusión
+AJ-00555,E02,2024-06-07,2024-06-17,2024-06-16,Información/documentación,Gestoría de inclusión
+AJ-00556,E02,2024-06-25,2024-07-05,2024-06-29,Proveedores y compras,Abastecimiento
+AJ-00557,E02,2024-06-05,2024-06-15,2024-06-12,Información/documentación,Gestoría de inclusión
+AJ-00558,E02,2024-06-18,2024-06-28,2024-06-29,Coordinación y responsables,Gestión de personas
+AJ-00559,E02,2024-06-05,2024-06-15,2024-06-19,Proveedores y compras,Abastecimiento
+AJ-00560,E02,2024-06-13,2024-06-23,2024-06-15,Coordinación y responsables,Gestión de personas
+AJ-00561,E02,2024-06-19,2024-06-29,2024-07-05,Coordinación y responsables,Gestión de personas
+AJ-00562,E02,2024-06-12,2024-06-22,2024-06-15,Información/documentación,Gestoría de inclusión
+AJ-00563,E02,2024-07-28,2024-08-07,2024-08-11,Proveedores y compras,Abastecimiento
+AJ-00564,E02,2024-07-05,2024-07-15,2024-07-17,Accesibilidad física,Infraestructura
+AJ-00565,E02,2024-07-06,2024-07-16,2024-07-21,Coordinación y responsables,Gestión de personas
+AJ-00566,E02,2024-07-01,2024-07-11,2024-07-15,Información/documentación,Gestoría de inclusión
+AJ-00567,E02,2024-07-21,2024-07-31,2024-08-04,Proveedores y compras,Abastecimiento
+AJ-00568,E02,2024-07-13,2024-07-23,2024-07-16,Accesibilidad digital,Tecnología
+AJ-00569,E02,2024-07-25,2024-08-04,2024-08-21,Coordinación y responsables,Gestión de personas
+AJ-00570,E02,2024-07-30,2024-08-09,2024-08-16,Coordinación y responsables,Gestión de personas
+AJ-00571,E02,2024-07-11,2024-07-21,2024-07-23,Accesibilidad física,Infraestructura
+AJ-00572,E02,2024-07-17,2024-07-27,2024-07-28,Información/documentación,Gestoría de inclusión
+AJ-00573,E02,2024-08-18,2024-08-28,2024-09-04,Información/documentación,Gestoría de inclusión
+AJ-00574,E02,2024-08-01,2024-08-11,2024-08-12,Coordinación y responsables,Gestión de personas
+AJ-00575,E02,2024-08-17,2024-08-27,2024-08-23,Accesibilidad física,Infraestructura
+AJ-00576,E02,2024-08-03,2024-08-13,2024-08-05,Información/documentación,Gestoría de inclusión
+AJ-00577,E02,2024-08-23,2024-09-02,2024-09-12,Accesibilidad digital,Tecnología
+AJ-00578,E02,2024-08-10,2024-08-20,2024-08-24,Coordinación y responsables,Gestión de personas
+AJ-00579,E02,2024-08-03,2024-08-13,2024-08-08,Coordinación y responsables,Gestión de personas
+AJ-00580,E02,2024-08-08,2024-08-18,2024-08-18,Proveedores y compras,Abastecimiento
+AJ-00581,E02,2024-08-20,2024-08-30,2024-08-26,Coordinación y responsables,Gestión de personas
+AJ-00582,E02,2024-08-19,2024-08-29,2024-08-25,Proveedores y compras,Abastecimiento
+AJ-00583,E02,2024-09-15,2024-09-25,2024-09-26,Información/documentación,Gestoría de inclusión
+AJ-00584,E02,2024-09-12,2024-09-22,2024-09-16,Coordinación y responsables,Gestión de personas
+AJ-00585,E02,2024-09-20,2024-09-30,2024-10-01,Información/documentación,Gestoría de inclusión
+AJ-00586,E02,2024-09-27,2024-10-07,2024-10-01,Coordinación y responsables,Gestión de personas
+AJ-00587,E02,2024-09-24,2024-10-04,2024-10-01,Accesibilidad física,Infraestructura
+AJ-00588,E02,2024-09-11,2024-09-21,2024-09-23,Proveedores y compras,Abastecimiento
+AJ-00589,E02,2024-09-13,2024-09-23,2024-09-22,Información/documentación,Gestoría de inclusión
+AJ-00590,E02,2024-09-13,2024-09-23,2024-09-25,Accesibilidad física,Infraestructura
+AJ-00591,E02,2024-09-22,2024-10-02,2024-09-30,Accesibilidad física,Infraestructura
+AJ-00592,E02,2024-10-08,2024-10-18,2024-10-18,Accesibilidad digital,Tecnología
+AJ-00593,E02,2024-10-12,2024-10-22,2024-10-19,Información/documentación,Gestoría de inclusión
+AJ-00594,E02,2024-10-21,2024-10-31,2024-10-27,Información/documentación,Gestoría de inclusión
+AJ-00595,E02,2024-10-15,2024-10-25,2024-10-23,Coordinación y responsables,Gestión de personas
+AJ-00596,E02,2024-10-07,2024-10-17,2024-10-10,Accesibilidad digital,Tecnología
+AJ-00597,E02,2024-10-03,2024-10-13,2024-10-08,Información/documentación,Gestoría de inclusión
+AJ-00598,E02,2024-10-09,2024-10-19,2024-10-17,Coordinación y responsables,Gestión de personas
+AJ-00599,E02,2024-10-21,2024-10-31,2024-10-27,Coordinación y responsables,Gestión de personas
+AJ-00600,E02,2024-11-23,2024-12-03,2024-12-13,Accesibilidad digital,Tecnología
+AJ-00601,E02,2024-11-14,2024-11-24,2024-11-29,Información/documentación,Gestoría de inclusión
+AJ-00602,E02,2024-11-21,2024-12-01,2024-12-02,Accesibilidad física,Infraestructura
+AJ-00603,E02,2024-11-24,2024-12-04,2024-12-08,Coordinación y responsables,Gestión de personas
+AJ-00604,E02,2024-11-02,2024-11-12,2024-11-11,Accesibilidad digital,Tecnología
+AJ-00605,E02,2024-11-28,2024-12-08,2024-12-02,Coordinación y responsables,Gestión de personas
+AJ-00606,E02,2024-11-28,2024-12-08,2024-12-09,Información/documentación,Gestoría de inclusión
+AJ-00607,E02,2024-11-22,2024-12-02,2024-12-09,Coordinación y responsables,Gestión de personas
+AJ-00608,E02,2024-11-22,2024-12-02,2024-11-27,Accesibilidad digital,Tecnología
+AJ-00609,E02,2024-11-20,2024-11-30,2024-12-17,Accesibilidad digital,Tecnología
+AJ-00610,E02,2024-11-29,2024-12-09,2024-12-06,Información/documentación,Gestoría de inclusión
+AJ-00611,E02,2024-12-11,2024-12-21,2025-01-08,Coordinación y responsables,Gestión de personas
+AJ-00612,E02,2024-12-22,2025-01-01,2025-01-20,Proveedores y compras,Abastecimiento
+AJ-00613,E02,2024-12-17,2024-12-27,2024-12-29,Accesibilidad física,Infraestructura
+AJ-00614,E02,2024-12-07,2024-12-17,2024-12-13,Accesibilidad digital,Tecnología
+AJ-00615,E02,2024-12-26,2025-01-05,2025-01-20,Información/documentación,Gestoría de inclusión
+AJ-00616,E02,2024-12-18,2024-12-28,2024-12-28,Proveedores y compras,Abastecimiento
+AJ-00617,E02,2024-12-04,2024-12-14,2024-12-09,Información/documentación,Gestoría de inclusión
+AJ-00618,E02,2024-12-15,2024-12-25,2024-12-19,Coordinación y responsables,Gestión de personas
+AJ-00619,E02,2025-01-10,2025-01-20,2025-01-30,Proveedores y compras,Abastecimiento
+AJ-00620,E02,2025-01-09,2025-01-19,2025-01-26,Accesibilidad digital,Tecnología
+AJ-00621,E02,2025-01-11,2025-01-21,2025-01-28,Coordinación y responsables,Gestión de personas
+AJ-00622,E02,2025-01-09,2025-01-19,2025-01-11,Coordinación y responsables,Gestión de personas
+AJ-00623,E02,2025-01-05,2025-01-15,2025-01-09,Información/documentación,Gestoría de inclusión
+AJ-00624,E02,2025-01-20,2025-01-30,2025-02-04,Información/documentación,Gestoría de inclusión
+AJ-00625,E02,2025-01-24,2025-02-03,2025-01-29,Coordinación y responsables,Gestión de personas
+AJ-00626,E02,2025-01-31,2025-02-10,2025-02-08,Accesibilidad física,Infraestructura
+AJ-00627,E02,2025-01-04,2025-01-14,2025-01-26,Coordinación y responsables,Gestión de personas
+AJ-00628,E02,2025-01-16,2025-01-26,2025-01-24,Coordinación y responsables,Gestión de personas
+AJ-00629,E02,2025-01-20,2025-01-30,2025-01-22,Información/documentación,Gestoría de inclusión
+AJ-00630,E02,2025-02-10,2025-02-20,2025-02-16,Coordinación y responsables,Gestión de personas
+AJ-00631,E02,2025-02-17,2025-02-27,2025-03-20,Proveedores y compras,Abastecimiento
+AJ-00632,E02,2025-02-01,2025-02-11,2025-02-06,Coordinación y responsables,Gestión de personas
+AJ-00633,E02,2025-02-21,2025-03-03,2025-02-28,Accesibilidad digital,Tecnología
+AJ-00634,E02,2025-02-21,2025-03-03,2025-03-05,Información/documentación,Gestoría de inclusión
+AJ-00635,E02,2025-02-20,2025-03-02,2025-02-25,Accesibilidad física,Infraestructura
+AJ-00636,E02,2025-02-28,2025-03-10,2025-03-04,Coordinación y responsables,Gestión de personas
+AJ-00637,E02,2025-02-10,2025-02-20,2025-02-23,Coordinación y responsables,Gestión de personas
+AJ-00638,E02,2025-02-07,2025-02-17,2025-02-19,Información/documentación,Gestoría de inclusión
+AJ-00639,E02,2025-02-27,2025-03-09,2025-03-07,Información/documentación,Gestoría de inclusión
+AJ-00640,E02,2025-02-16,2025-02-26,2025-02-25,Proveedores y compras,Abastecimiento
+AJ-00641,E02,2025-02-19,2025-03-01,2025-02-24,Coordinación y responsables,Gestión de personas
+AJ-00642,E02,2025-03-27,2025-04-06,2025-04-05,Información/documentación,Gestoría de inclusión
+AJ-00643,E02,2025-03-08,2025-03-18,2025-03-21,Coordinación y responsables,Gestión de personas
+AJ-00644,E02,2025-03-19,2025-03-29,2025-04-06,Accesibilidad digital,Tecnología
+AJ-00645,E02,2025-03-05,2025-03-15,2025-03-09,Información/documentación,Gestoría de inclusión
+AJ-00646,E02,2025-03-16,2025-03-26,2025-03-23,Coordinación y responsables,Gestión de personas
+AJ-00647,E02,2025-03-31,2025-04-10,2025-04-26,Información/documentación,Gestoría de inclusión
+AJ-00648,E02,2025-03-28,2025-04-07,2025-04-02,Coordinación y responsables,Gestión de personas
+AJ-00649,E02,2025-03-30,2025-04-09,2025-04-10,Coordinación y responsables,Gestión de personas
+AJ-00650,E02,2025-03-14,2025-03-24,2025-03-24,Accesibilidad física,Infraestructura
+AJ-00651,E02,2025-03-18,2025-03-28,2025-04-12,Información/documentación,Gestoría de inclusión
+AJ-00652,E02,2025-03-15,2025-03-25,2025-03-26,Información/documentación,Gestoría de inclusión
+AJ-00653,E02,2025-03-06,2025-03-16,2025-03-21,Coordinación y responsables,Gestión de personas
+AJ-00654,E02,2025-04-14,2025-04-24,2025-04-18,Información/documentación,Gestoría de inclusión
+AJ-00655,E02,2025-04-24,2025-05-04,2025-05-12,Coordinación y responsables,Gestión de personas
+AJ-00656,E02,2025-04-13,2025-04-23,2025-04-25,Proveedores y compras,Abastecimiento
+AJ-00657,E02,2025-04-14,2025-04-24,2025-04-24,Coordinación y responsables,Gestión de personas
+AJ-00658,E02,2025-04-15,2025-04-25,2025-04-25,Proveedores y compras,Abastecimiento
+AJ-00659,E02,2025-04-19,2025-04-29,2025-04-28,Información/documentación,Gestoría de inclusión
+AJ-00660,E02,2025-04-28,2025-05-08,2025-05-08,Accesibilidad digital,Tecnología
+AJ-00661,E02,2025-04-21,2025-05-01,2025-05-06,Información/documentación,Gestoría de inclusión
+AJ-00662,E02,2025-04-12,2025-04-22,2025-04-20,Accesibilidad digital,Tecnología
+AJ-00663,E02,2025-05-21,2025-05-31,2025-06-28,Proveedores y compras,Abastecimiento
+AJ-00664,E02,2025-05-29,2025-06-08,2025-06-07,Proveedores y compras,Abastecimiento
+AJ-00665,E02,2025-05-27,2025-06-06,2025-06-09,Coordinación y responsables,Gestión de personas
+AJ-00666,E02,2025-05-11,2025-05-21,2025-05-20,Coordinación y responsables,Gestión de personas
+AJ-00667,E02,2025-05-25,2025-06-04,2025-05-31,Información/documentación,Gestoría de inclusión
+AJ-00668,E02,2025-05-12,2025-05-22,2025-05-31,Proveedores y compras,Abastecimiento
+AJ-00669,E02,2025-05-13,2025-05-23,2025-05-30,Información/documentación,Gestoría de inclusión
+AJ-00670,E02,2025-05-13,2025-05-23,2025-05-24,Accesibilidad digital,Tecnología
+AJ-00671,E02,2025-05-09,2025-05-19,2025-05-30,Información/documentación,Gestoría de inclusión
+AJ-00672,E02,2025-06-21,2025-07-01,2025-07-11,Información/documentación,Gestoría de inclusión
+AJ-00673,E02,2025-06-24,2025-07-04,2025-07-19,Información/documentación,Gestoría de inclusión
+AJ-00674,E02,2025-06-08,2025-06-18,2025-07-02,Accesibilidad física,Infraestructura
+AJ-00675,E02,2025-06-03,2025-06-13,2025-06-27,Información/documentación,Gestoría de inclusión
+AJ-00676,E02,2025-06-17,2025-06-27,2025-06-22,Coordinación y responsables,Gestión de personas
+AJ-00677,E02,2025-06-26,2025-07-06,2025-07-15,Proveedores y compras,Abastecimiento
+AJ-00678,E02,2025-06-24,2025-07-04,2025-06-29,Coordinación y responsables,Gestión de personas
+AJ-00679,E02,2025-06-07,2025-06-17,2025-06-12,Información/documentación,Gestoría de inclusión
+AJ-00680,E02,2025-06-07,2025-06-17,2025-06-21,Accesibilidad física,Infraestructura
+AJ-00681,E02,2025-06-21,2025-07-01,2025-06-24,Información/documentación,Gestoría de inclusión
+AJ-00682,E02,2025-07-08,2025-07-18,2025-07-19,Información/documentación,Gestoría de inclusión
+AJ-00683,E02,2025-07-24,2025-08-03,2025-08-07,Proveedores y compras,Abastecimiento
+AJ-00684,E02,2025-07-17,2025-07-27,2025-08-03,Coordinación y responsables,Gestión de personas
+AJ-00685,E02,2025-07-06,2025-07-16,2025-07-12,Coordinación y responsables,Gestión de personas
+AJ-00686,E02,2025-07-05,2025-07-15,2025-07-07,Coordinación y responsables,Gestión de personas
+AJ-00687,E02,2025-07-19,2025-07-29,2025-08-04,Proveedores y compras,Abastecimiento
+AJ-00688,E02,2025-07-09,2025-07-19,2025-07-19,Coordinación y responsables,Gestión de personas
+AJ-00689,E02,2025-07-14,2025-07-24,2025-07-22,Coordinación y responsables,Gestión de personas
+AJ-00690,E02,2025-07-28,2025-08-07,2025-08-02,Coordinación y responsables,Gestión de personas
+AJ-00691,E02,2025-07-29,2025-08-08,2025-08-22,Información/documentación,Gestoría de inclusión
+AJ-00692,E02,2025-08-31,2025-09-10,2025-09-07,Información/documentación,Gestoría de inclusión
+AJ-00693,E02,2025-08-26,2025-09-05,2025-08-31,Coordinación y responsables,Gestión de personas
+AJ-00694,E02,2025-08-08,2025-08-18,2025-08-21,Accesibilidad física,Infraestructura
+AJ-00695,E02,2025-08-15,2025-08-25,2025-08-26,Accesibilidad física,Infraestructura
+AJ-00696,E02,2025-08-11,2025-08-21,2025-08-19,Proveedores y compras,Abastecimiento
+AJ-00697,E02,2025-08-29,2025-09-08,2025-08-31,Coordinación y responsables,Gestión de personas
+AJ-00698,E02,2025-08-10,2025-08-20,2025-08-18,Proveedores y compras,Abastecimiento
+AJ-00699,E02,2025-08-28,2025-09-07,2025-09-01,Coordinación y responsables,Gestión de personas
+AJ-00700,E02,2025-08-15,2025-08-25,2025-10-08,Proveedores y compras,Abastecimiento
+AJ-00701,E02,2025-08-24,2025-09-03,2025-08-28,Información/documentación,Gestoría de inclusión
+AJ-00702,E02,2025-08-03,2025-08-13,2025-08-24,Proveedores y compras,Abastecimiento
+AJ-00703,E02,2025-08-13,2025-08-23,2025-08-26,Accesibilidad física,Infraestructura
+AJ-00704,E02,2025-08-01,2025-08-11,2025-08-08,Coordinación y responsables,Gestión de personas
+AJ-00705,E02,2025-09-08,2025-09-18,2025-09-22,Accesibilidad física,Infraestructura
+AJ-00706,E02,2025-09-28,2025-10-08,2025-10-05,Proveedores y compras,Abastecimiento
+AJ-00707,E02,2025-09-17,2025-09-27,2025-09-27,Información/documentación,Gestoría de inclusión
+AJ-00708,E02,2025-09-13,2025-09-23,2025-09-28,Proveedores y compras,Abastecimiento
+AJ-00709,E02,2025-09-09,2025-09-19,2025-09-13,Proveedores y compras,Abastecimiento
+AJ-00710,E02,2025-09-06,2025-09-16,2025-09-16,Información/documentación,Gestoría de inclusión
+AJ-00711,E02,2025-09-24,2025-10-04,2025-10-09,Accesibilidad digital,Tecnología
+AJ-00712,E02,2025-09-20,2025-09-30,2025-10-07,Proveedores y compras,Abastecimiento
+AJ-00713,E02,2025-09-04,2025-09-14,2025-09-13,Coordinación y responsables,Gestión de personas
+AJ-00714,E02,2025-09-01,2025-09-11,2025-09-09,Información/documentación,Gestoría de inclusión
+AJ-00715,E02,2025-09-26,2025-10-06,2025-10-07,Información/documentación,Gestoría de inclusión
+AJ-00716,E02,2025-10-28,2025-11-07,2025-11-04,Coordinación y responsables,Gestión de personas
+AJ-00717,E02,2025-10-03,2025-10-13,2025-10-12,Accesibilidad física,Infraestructura
+AJ-00718,E02,2025-10-10,2025-10-20,2025-10-19,Información/documentación,Gestoría de inclusión
+AJ-00719,E02,2025-10-13,2025-10-23,2025-10-21,Proveedores y compras,Abastecimiento
+AJ-00720,E02,2025-10-29,2025-11-08,2025-11-07,Accesibilidad física,Infraestructura
+AJ-00721,E02,2025-10-25,2025-11-04,2025-10-30,Accesibilidad física,Infraestructura
+AJ-00722,E02,2025-10-30,2025-11-09,2025-11-03,Coordinación y responsables,Gestión de personas
+AJ-00723,E02,2025-10-11,2025-10-21,2025-11-14,Accesibilidad física,Infraestructura
+AJ-00724,E02,2025-10-09,2025-10-19,2025-11-01,Coordinación y responsables,Gestión de personas
+AJ-00725,E02,2025-10-08,2025-10-18,2025-10-26,Información/documentación,Gestoría de inclusión
+AJ-00726,E02,2025-11-18,2025-11-28,2025-11-30,Accesibilidad digital,Tecnología
+AJ-00727,E02,2025-11-30,2025-12-10,2025-12-20,Accesibilidad digital,Tecnología
+AJ-00728,E02,2025-11-18,2025-11-28,2025-11-26,Proveedores y compras,Abastecimiento
+AJ-00729,E02,2025-11-01,2025-11-11,2025-11-14,Información/documentación,Gestoría de inclusión
+AJ-00730,E02,2025-11-16,2025-11-26,2025-11-20,Accesibilidad física,Infraestructura
+AJ-00731,E02,2025-11-30,2025-12-10,2025-12-16,Proveedores y compras,Abastecimiento
+AJ-00732,E02,2025-11-29,2025-12-09,2025-12-06,Coordinación y responsables,Gestión de personas
+AJ-00733,E02,2025-11-01,2025-11-11,2025-11-17,Accesibilidad digital,Tecnología
+AJ-00734,E02,2025-11-09,2025-11-19,2025-12-01,Proveedores y compras,Abastecimiento
+AJ-00735,E02,2025-11-29,2025-12-09,2025-12-06,Accesibilidad digital,Tecnología
+AJ-00736,E02,2025-11-18,2025-11-28,2025-12-03,Proveedores y compras,Abastecimiento
+AJ-00737,E02,2025-12-22,2026-01-01,2025-12-24,Coordinación y responsables,Gestión de personas
+AJ-00738,E02,2025-12-27,2026-01-06,2026-01-10,Proveedores y compras,Abastecimiento
+AJ-00739,E02,2025-12-16,2025-12-26,2025-12-19,Información/documentación,Gestoría de inclusión
+AJ-00740,E02,2025-12-02,2025-12-12,2025-12-07,Coordinación y responsables,Gestión de personas
+AJ-00741,E02,2025-12-19,2025-12-29,2025-12-30,Accesibilidad digital,Tecnología
+AJ-00742,E02,2025-12-25,2026-01-04,2026-01-03,Coordinación y responsables,Gestión de personas
+AJ-00743,E02,2025-12-18,2025-12-28,2025-12-28,Información/documentación,Gestoría de inclusión
+AJ-00744,E02,2025-12-08,2025-12-18,2025-12-21,Accesibilidad física,Infraestructura
+AJ-00745,E02,2025-12-31,2026-01-10,2026-01-22,Coordinación y responsables,Gestión de personas
+AJ-00746,E02,2025-12-13,2025-12-23,2025-12-19,Información/documentación,Gestoría de inclusión
+AJ-00747,E02,2025-12-12,2025-12-22,2025-12-23,Información/documentación,Gestoría de inclusión
+AJ-00748,E02,2026-01-04,2026-01-14,2026-01-05,Información/documentación,Gestoría de inclusión
+AJ-00749,E02,2026-01-27,2026-02-06,2026-02-03,Proveedores y compras,Abastecimiento
+AJ-00750,E02,2026-01-30,2026-02-09,2026-02-09,Accesibilidad digital,Tecnología
+AJ-00751,E02,2026-01-11,2026-01-21,2026-01-21,Accesibilidad física,Infraestructura
+AJ-00752,E02,2026-01-04,2026-01-14,2026-01-09,Proveedores y compras,Abastecimiento
+AJ-00753,E02,2026-01-22,2026-02-01,2026-01-27,Información/documentación,Gestoría de inclusión
+AJ-00754,E02,2026-01-16,2026-01-26,2026-01-22,Accesibilidad física,Infraestructura
+AJ-00755,E02,2026-01-03,2026-01-13,2026-01-07,Proveedores y compras,Abastecimiento
+AJ-00756,E02,2026-01-14,2026-01-24,2026-01-21,Proveedores y compras,Abastecimiento
+AJ-00757,E02,2026-01-03,2026-01-13,2026-01-11,Accesibilidad física,Infraestructura
+AJ-00758,E02,2026-02-06,2026-02-16,2026-02-14,Accesibilidad física,Infraestructura
+AJ-00759,E02,2026-02-02,2026-02-12,2026-02-09,Accesibilidad digital,Tecnología
+AJ-00760,E02,2026-02-04,2026-02-14,2026-02-11,Proveedores y compras,Abastecimiento
+AJ-00761,E02,2026-02-17,2026-02-27,2026-02-21,Información/documentación,Gestoría de inclusión
+AJ-00762,E02,2026-02-07,2026-02-17,2026-02-19,Proveedores y compras,Abastecimiento
+AJ-00763,E02,2026-02-09,2026-02-19,2026-02-15,Proveedores y compras,Abastecimiento
+AJ-00764,E02,2026-02-14,2026-02-24,2026-02-24,Accesibilidad digital,Tecnología
+AJ-00765,E02,2026-02-05,2026-02-15,2026-02-11,Accesibilidad digital,Tecnología
+AJ-00766,E02,2026-02-25,2026-03-07,2026-03-01,Información/documentación,Gestoría de inclusión
+AJ-00767,E02,2026-02-26,2026-03-08,2026-03-06,Coordinación y responsables,Gestión de personas
+AJ-00768,E02,2026-02-16,2026-02-26,2026-02-19,Proveedores y compras,Abastecimiento
+AJ-00769,E02,2026-02-24,2026-03-06,2026-03-03,Información/documentación,Gestoría de inclusión
+AJ-00770,E02,2026-02-13,2026-02-23,2026-02-19,Accesibilidad digital,Tecnología
+AJ-00771,E02,2026-02-16,2026-02-26,2026-02-20,Accesibilidad física,Infraestructura
+AJ-00772,E02,2026-03-16,2026-03-26,2026-03-18,Accesibilidad digital,Tecnología
+AJ-00773,E02,2026-03-04,2026-03-14,2026-03-09,Información/documentación,Gestoría de inclusión
+AJ-00774,E02,2026-03-06,2026-03-16,2026-03-11,Coordinación y responsables,Gestión de personas
+AJ-00775,E02,2026-03-05,2026-03-15,2026-03-12,Accesibilidad física,Infraestructura
+AJ-00776,E02,2026-03-09,2026-03-19,2026-03-12,Coordinación y responsables,Gestión de personas
+AJ-00777,E02,2026-03-05,2026-03-15,2026-03-11,Proveedores y compras,Abastecimiento
+AJ-00778,E02,2026-03-21,2026-03-31,2026-03-27,Accesibilidad digital,Tecnología
+AJ-00779,E02,2026-03-05,2026-03-15,2026-03-15,Coordinación y responsables,Gestión de personas
+AJ-00780,E02,2026-03-13,2026-03-23,2026-03-21,Proveedores y compras,Abastecimiento
+AJ-00781,E02,2026-03-16,2026-03-26,2026-03-18,Información/documentación,Gestoría de inclusión
+AJ-00782,E02,2026-04-18,2026-04-28,2026-04-21,Información/documentación,Gestoría de inclusión
+AJ-00783,E02,2026-04-05,2026-04-15,2026-04-10,Proveedores y compras,Abastecimiento
+AJ-00784,E02,2026-04-15,2026-04-25,2026-04-22,Proveedores y compras,Abastecimiento
+AJ-00785,E02,2026-04-27,2026-05-07,2026-05-04,Proveedores y compras,Abastecimiento
+AJ-00786,E02,2026-04-10,2026-04-20,2026-04-17,Coordinación y responsables,Gestión de personas
+AJ-00787,E02,2026-04-03,2026-04-13,2026-04-05,Información/documentación,Gestoría de inclusión
+AJ-00788,E02,2026-04-20,2026-04-30,2026-04-27,Información/documentación,Gestoría de inclusión
+AJ-00789,E02,2026-04-12,2026-04-22,2026-04-17,Proveedores y compras,Abastecimiento
+AJ-00790,E02,2026-04-13,2026-04-23,2026-04-17,Información/documentación,Gestoría de inclusión
+AJ-00791,E02,2026-04-15,2026-04-25,2026-04-23,Accesibilidad digital,Tecnología
+AJ-00792,E02,2026-04-05,2026-04-15,2026-04-12,Proveedores y compras,Abastecimiento
+AJ-00793,E02,2026-05-20,2026-05-30,2026-06-01,Proveedores y compras,Abastecimiento
+AJ-00794,E02,2026-05-24,2026-06-03,2026-05-29,Proveedores y compras,Abastecimiento
+AJ-00795,E02,2026-05-28,2026-06-07,2026-06-05,Accesibilidad física,Infraestructura
+AJ-00796,E02,2026-05-17,2026-05-27,2026-06-02,Proveedores y compras,Abastecimiento
+AJ-00797,E02,2026-05-01,2026-05-11,2026-05-09,Proveedores y compras,Abastecimiento
+AJ-00798,E02,2026-05-02,2026-05-12,2026-05-07,Información/documentación,Gestoría de inclusión
+AJ-00799,E02,2026-05-07,2026-05-17,2026-05-19,Proveedores y compras,Abastecimiento
+AJ-00800,E02,2026-05-09,2026-05-19,2026-05-17,Información/documentación,Gestoría de inclusión
+AJ-00801,E02,2026-05-26,2026-06-05,2026-06-01,Accesibilidad digital,Tecnología
+AJ-00802,E02,2026-05-29,2026-06-08,2026-06-10,Proveedores y compras,Abastecimiento
+AJ-00803,E02,2026-05-30,2026-06-09,2026-06-27,Información/documentación,Gestoría de inclusión
+AJ-00804,E02,2026-05-24,2026-06-03,2026-05-29,Coordinación y responsables,Gestión de personas
+AJ-00805,E02,2026-05-18,2026-05-28,2026-05-27,Accesibilidad física,Infraestructura
+AJ-00806,E02,2026-05-30,2026-06-09,2026-06-05,Accesibilidad digital,Tecnología
+AJ-00807,E02,2026-06-14,2026-06-24,2026-06-27,Accesibilidad digital,Tecnología
+AJ-00808,E02,2026-06-04,2026-06-14,2026-06-13,Accesibilidad digital,Tecnología
+AJ-00809,E02,2026-06-18,2026-06-28,2026-06-22,Accesibilidad digital,Tecnología
+AJ-00810,E02,2026-06-03,2026-06-13,2026-06-08,Accesibilidad digital,Tecnología
+AJ-00811,E02,2026-06-07,2026-06-17,2026-06-11,Accesibilidad digital,Tecnología
+AJ-00812,E02,2026-06-27,2026-07-07,2026-07-04,Accesibilidad física,Infraestructura
+AJ-00813,E02,2026-06-21,2026-07-01,2026-07-18,Proveedores y compras,Abastecimiento
+AJ-00814,E02,2026-06-16,2026-06-26,2026-06-22,Accesibilidad física,Infraestructura
+AJ-00815,E02,2026-06-26,2026-07-06,2026-06-30,Accesibilidad digital,Tecnología
+AJ-00816,E02,2026-06-15,2026-06-25,2026-06-19,Coordinación y responsables,Gestión de personas
+AJ-00817,E02,2026-06-04,2026-06-14,2026-06-29,Información/documentación,Gestoría de inclusión
+AJ-00818,E02,2026-07-20,2026-07-30,2026-07-23,Accesibilidad digital,Tecnología
+AJ-00819,E02,2026-07-29,2026-08-08,2026-08-08,Proveedores y compras,Abastecimiento
+AJ-00820,E02,2026-07-02,2026-07-12,2026-07-12,Proveedores y compras,Abastecimiento
+AJ-00821,E02,2026-07-31,2026-08-10,2026-08-06,Coordinación y responsables,Gestión de personas
+AJ-00822,E02,2026-07-08,2026-07-18,2026-07-18,Proveedores y compras,Abastecimiento
+AJ-00823,E02,2026-07-20,2026-07-30,2026-07-27,Accesibilidad física,Infraestructura
+AJ-00824,E02,2026-07-11,2026-07-21,2026-07-13,Coordinación y responsables,Gestión de personas
+AJ-00825,E02,2026-07-28,2026-08-07,2026-08-05,Accesibilidad física,Infraestructura
+AJ-00826,E02,2026-07-30,2026-08-09,2026-08-03,Proveedores y compras,Abastecimiento
+AJ-00827,E02,2026-07-02,2026-07-12,2026-07-14,Accesibilidad física,Infraestructura
+AJ-00828,E02,2026-07-13,2026-07-23,2026-07-23,Información/documentación,Gestoría de inclusión
+AJ-00829,E02,2026-07-10,2026-07-20,2026-07-23,Proveedores y compras,Abastecimiento
+AJ-00830,E02,2026-07-19,2026-07-29,2026-07-29,Proveedores y compras,Abastecimiento
+AJ-00831,E02,2026-07-23,2026-08-02,2026-07-28,Información/documentación,Gestoría de inclusión
+AJ-00832,E02,2026-08-25,2026-09-04,2026-09-03,Proveedores y compras,Abastecimiento
+AJ-00833,E02,2026-08-05,2026-08-15,2026-08-15,Accesibilidad física,Infraestructura
+AJ-00834,E02,2026-08-20,2026-08-30,2026-08-26,Información/documentación,Gestoría de inclusión
+AJ-00835,E02,2026-08-24,2026-09-03,2026-08-29,Información/documentación,Gestoría de inclusión
+AJ-00836,E02,2026-08-06,2026-08-16,2026-08-10,Proveedores y compras,Abastecimiento
+AJ-00837,E02,2026-08-14,2026-08-24,2026-08-25,Accesibilidad física,Infraestructura
+AJ-00838,E02,2026-08-25,2026-09-04,2026-09-19,Coordinación y responsables,Gestión de personas
+AJ-00839,E02,2026-08-04,2026-08-14,2026-08-22,Accesibilidad digital,Tecnología
+AJ-00840,E02,2026-08-30,2026-09-09,2026-09-10,Coordinación y responsables,Gestión de personas
+AJ-00841,E02,2026-08-17,2026-08-27,2026-08-23,Accesibilidad física,Infraestructura
+AJ-00842,E02,2026-08-10,2026-08-20,2026-09-06,Accesibilidad física,Infraestructura
+AJ-00843,E02,2026-08-26,2026-09-05,2026-09-02,Accesibilidad física,Infraestructura
+AJ-00844,E02,2026-08-31,2026-09-10,2026-09-02,Información/documentación,Gestoría de inclusión
+AJ-00845,E02,2026-09-26,2026-10-06,2026-10-09,Proveedores y compras,Abastecimiento
+AJ-00846,E02,2026-09-08,2026-09-18,2026-09-13,Coordinación y responsables,Gestión de personas
+AJ-00847,E02,2026-09-15,2026-09-25,2026-09-23,Coordinación y responsables,Gestión de personas
+AJ-00848,E02,2026-09-11,2026-09-21,2026-09-17,Proveedores y compras,Abastecimiento
+AJ-00849,E02,2026-09-18,2026-09-28,2026-09-27,Proveedores y compras,Abastecimiento
+AJ-00850,E02,2026-09-22,2026-10-02,2026-09-29,Accesibilidad física,Infraestructura
+AJ-00851,E02,2026-09-25,2026-10-05,2026-09-30,Coordinación y responsables,Gestión de personas
+AJ-00852,E02,2026-09-06,2026-09-16,2026-09-12,Accesibilidad física,Infraestructura
+AJ-00853,E02,2026-09-06,2026-09-16,2026-09-09,Coordinación y responsables,Gestión de personas
+AJ-00854,E02,2026-09-25,2026-10-05,2026-10-08,Coordinación y responsables,Gestión de personas
+AJ-00855,E02,2026-09-10,2026-09-20,2026-09-13,Coordinación y responsables,Gestión de personas
+AJ-00856,E02,2026-09-03,2026-09-13,2026-09-07,Proveedores y compras,Abastecimiento
+AJ-00857,E02,2026-10-08,2026-10-18,2026-10-10,Accesibilidad digital,Tecnología
+AJ-00858,E02,2026-10-02,2026-10-12,2026-10-03,Información/documentación,Gestoría de inclusión
+AJ-00859,E02,2026-10-12,2026-10-22,2026-10-16,Accesibilidad digital,Tecnología
+AJ-00860,E02,2026-10-30,2026-11-09,2026-11-14,Proveedores y compras,Abastecimiento
+AJ-00861,E02,2026-10-04,2026-10-14,2026-10-07,Coordinación y responsables,Gestión de personas
+AJ-00862,E02,2026-10-18,2026-10-28,2026-10-22,Coordinación y responsables,Gestión de personas
+AJ-00863,E02,2026-10-04,2026-10-14,2026-10-07,Coordinación y responsables,Gestión de personas
+AJ-00864,E02,2026-10-08,2026-10-18,2026-10-16,Coordinación y responsables,Gestión de personas
+AJ-00865,E02,2026-10-11,2026-10-21,2026-10-13,Coordinación y responsables,Gestión de personas
+AJ-00866,E02,2026-11-19,2026-11-29,2026-11-23,Accesibilidad física,Infraestructura
+AJ-00867,E02,2026-11-23,2026-12-03,2026-12-10,Información/documentación,Gestoría de inclusión
+AJ-00868,E02,2026-11-01,2026-11-11,2026-11-10,Accesibilidad física,Infraestructura
+AJ-00869,E02,2026-11-25,2026-12-05,2026-12-09,Accesibilidad física,Infraestructura
+AJ-00870,E02,2026-11-29,2026-12-09,2026-12-05,Accesibilidad física,Infraestructura
+AJ-00871,E02,2026-11-20,2026-11-30,2026-11-25,Accesibilidad física,Infraestructura
+AJ-00872,E02,2026-11-21,2026-12-01,2026-12-01,Accesibilidad física,Infraestructura
+AJ-00873,E02,2026-11-04,2026-11-14,2026-11-08,Información/documentación,Gestoría de inclusión
+AJ-00874,E02,2026-11-12,2026-11-22,2026-11-21,Accesibilidad física,Infraestructura
+AJ-00875,E02,2026-11-29,2026-12-09,2026-12-06,Proveedores y compras,Abastecimiento
+AJ-00876,E02,2026-11-20,2026-11-30,2026-11-27,Proveedores y compras,Abastecimiento
+AJ-00877,E02,2026-11-07,2026-11-17,2026-11-10,Información/documentación,Gestoría de inclusión
+AJ-00878,E02,2026-11-07,2026-11-17,2026-11-11,Coordinación y responsables,Gestión de personas
+AJ-00879,E02,2026-12-17,2026-12-27,2026-12-23,Información/documentación,Gestoría de inclusión
+AJ-00880,E02,2026-12-03,2026-12-13,2026-12-12,Coordinación y responsables,Gestión de personas
+AJ-00881,E02,2026-12-19,2026-12-29,2026-12-24,Accesibilidad digital,Tecnología
+AJ-00882,E02,2026-12-10,2026-12-20,2026-12-17,Proveedores y compras,Abastecimiento
+AJ-00883,E02,2026-12-18,2026-12-28,2026-12-26,Coordinación y responsables,Gestión de personas
+AJ-00884,E02,2026-12-29,2027-01-08,,Coordinación y responsables,Gestión de personas
+AJ-00885,E02,2026-12-20,2026-12-30,2026-12-22,Accesibilidad digital,Tecnología
+AJ-00886,E02,2026-12-31,2027-01-10,,Coordinación y responsables,Gestión de personas
+AJ-00887,E02,2026-12-08,2026-12-18,2026-12-15,Accesibilidad física,Infraestructura
+AJ-00888,E02,2026-12-06,2026-12-16,2026-12-15,Accesibilidad física,Infraestructura
+AJ-00889,E02,2026-12-02,2026-12-12,2026-12-25,Accesibilidad digital,Tecnología
+AJ-00890,E03,2024-01-17,2024-01-27,2024-01-24,Coordinación y responsables,Gestión de personas
+AJ-00891,E03,2024-01-23,2024-02-02,2024-01-30,Información/documentación,Gestoría de inclusión
+AJ-00892,E03,2024-01-29,2024-02-08,2024-02-06,Coordinación y responsables,Gestión de personas
+AJ-00893,E03,2024-01-13,2024-01-23,2024-01-29,Información/documentación,Gestoría de inclusión
+AJ-00894,E03,2024-01-09,2024-01-19,2024-01-16,Coordinación y responsables,Gestión de personas
+AJ-00895,E03,2024-01-10,2024-01-20,2024-01-29,Coordinación y responsables,Gestión de personas
+AJ-00896,E03,2024-01-09,2024-01-19,2024-01-18,Proveedores y compras,Abastecimiento
+AJ-00897,E03,2024-01-18,2024-01-28,2024-01-27,Accesibilidad física,Infraestructura
+AJ-00898,E03,2024-02-09,2024-02-19,2024-03-10,Información/documentación,Gestoría de inclusión
+AJ-00899,E03,2024-02-07,2024-02-17,2024-03-07,Accesibilidad física,Infraestructura
+AJ-00900,E03,2024-02-20,2024-03-01,2024-03-03,Accesibilidad digital,Tecnología
+AJ-00901,E03,2024-02-11,2024-02-21,2024-02-19,Accesibilidad física,Infraestructura
+AJ-00902,E03,2024-02-22,2024-03-03,2024-03-11,Información/documentación,Gestoría de inclusión
+AJ-00903,E03,2024-02-14,2024-02-24,2024-03-21,Accesibilidad física,Infraestructura
+AJ-00904,E03,2024-02-03,2024-02-13,2024-02-24,Coordinación y responsables,Gestión de personas
+AJ-00905,E03,2024-02-26,2024-03-07,2024-03-07,Coordinación y responsables,Gestión de personas
+AJ-00906,E03,2024-02-01,2024-02-11,2024-02-17,Proveedores y compras,Abastecimiento
+AJ-00907,E03,2024-03-13,2024-03-23,2024-03-25,Proveedores y compras,Abastecimiento
+AJ-00908,E03,2024-03-25,2024-04-04,2024-04-01,Coordinación y responsables,Gestión de personas
+AJ-00909,E03,2024-03-31,2024-04-10,2024-05-10,Coordinación y responsables,Gestión de personas
+AJ-00910,E03,2024-03-21,2024-03-31,2024-04-03,Accesibilidad digital,Tecnología
+AJ-00911,E03,2024-03-23,2024-04-02,2024-04-01,Accesibilidad digital,Tecnología
+AJ-00912,E03,2024-03-21,2024-03-31,2024-04-04,Información/documentación,Gestoría de inclusión
+AJ-00913,E03,2024-03-20,2024-03-30,2024-04-05,Accesibilidad física,Infraestructura
+AJ-00914,E03,2024-03-10,2024-03-20,2024-03-14,Coordinación y responsables,Gestión de personas
+AJ-00915,E03,2024-03-18,2024-03-28,2024-04-02,Información/documentación,Gestoría de inclusión
+AJ-00916,E03,2024-04-14,2024-04-24,2024-05-18,Proveedores y compras,Abastecimiento
+AJ-00917,E03,2024-04-12,2024-04-22,2024-04-27,Coordinación y responsables,Gestión de personas
+AJ-00918,E03,2024-04-09,2024-04-19,2024-04-15,Información/documentación,Gestoría de inclusión
+AJ-00919,E03,2024-04-21,2024-05-01,2024-05-05,Accesibilidad física,Infraestructura
+AJ-00920,E03,2024-04-13,2024-04-23,2024-04-14,Accesibilidad digital,Tecnología
+AJ-00921,E03,2024-04-01,2024-04-11,2024-04-06,Información/documentación,Gestoría de inclusión
+AJ-00922,E03,2024-04-23,2024-05-03,2024-04-29,Información/documentación,Gestoría de inclusión
+AJ-00923,E03,2024-04-26,2024-05-06,2024-05-04,Información/documentación,Gestoría de inclusión
+AJ-00924,E03,2024-04-19,2024-04-29,2024-05-01,Proveedores y compras,Abastecimiento
+AJ-00925,E03,2024-04-19,2024-04-29,2024-05-09,Coordinación y responsables,Gestión de personas
+AJ-00926,E03,2024-04-11,2024-04-21,2024-04-14,Coordinación y responsables,Gestión de personas
+AJ-00927,E03,2024-05-26,2024-06-05,2024-06-04,Coordinación y responsables,Gestión de personas
+AJ-00928,E03,2024-05-15,2024-05-25,2024-05-27,Accesibilidad física,Infraestructura
+AJ-00929,E03,2024-05-24,2024-06-03,2024-06-29,Proveedores y compras,Abastecimiento
+AJ-00930,E03,2024-05-17,2024-05-27,2024-05-21,Información/documentación,Gestoría de inclusión
+AJ-00931,E03,2024-05-04,2024-05-14,2024-05-07,Información/documentación,Gestoría de inclusión
+AJ-00932,E03,2024-05-08,2024-05-18,2024-05-21,Proveedores y compras,Abastecimiento
+AJ-00933,E03,2024-05-16,2024-05-26,2024-05-25,Accesibilidad física,Infraestructura
+AJ-00934,E03,2024-05-28,2024-06-07,2024-06-30,Accesibilidad física,Infraestructura
+AJ-00935,E03,2024-05-15,2024-05-25,2024-05-21,Accesibilidad digital,Tecnología
+AJ-00936,E03,2024-06-25,2024-07-05,2024-07-03,Coordinación y responsables,Gestión de personas
+AJ-00937,E03,2024-06-17,2024-06-27,2024-07-04,Accesibilidad digital,Tecnología
+AJ-00938,E03,2024-06-06,2024-06-16,2024-06-09,Coordinación y responsables,Gestión de personas
+AJ-00939,E03,2024-06-14,2024-06-24,2024-06-17,Accesibilidad digital,Tecnología
+AJ-00940,E03,2024-06-20,2024-06-30,2024-06-24,Información/documentación,Gestoría de inclusión
+AJ-00941,E03,2024-06-16,2024-06-26,2024-07-02,Accesibilidad digital,Tecnología
+AJ-00942,E03,2024-06-18,2024-06-28,2024-06-22,Información/documentación,Gestoría de inclusión
+AJ-00943,E03,2024-06-19,2024-06-29,2024-07-03,Proveedores y compras,Abastecimiento
+AJ-00944,E03,2024-07-28,2024-08-07,2024-08-04,Información/documentación,Gestoría de inclusión
+AJ-00945,E03,2024-07-10,2024-07-20,2024-07-26,Información/documentación,Gestoría de inclusión
+AJ-00946,E03,2024-07-15,2024-07-25,2024-07-20,Coordinación y responsables,Gestión de personas
+AJ-00947,E03,2024-07-15,2024-07-25,2024-07-19,Información/documentación,Gestoría de inclusión
+AJ-00948,E03,2024-07-15,2024-07-25,2024-08-09,Información/documentación,Gestoría de inclusión
+AJ-00949,E03,2024-07-14,2024-07-24,2024-07-29,Accesibilidad digital,Tecnología
+AJ-00950,E03,2024-07-22,2024-08-01,2024-08-03,Proveedores y compras,Abastecimiento
+AJ-00951,E03,2024-07-16,2024-07-26,2024-07-25,Proveedores y compras,Abastecimiento
+AJ-00952,E03,2024-07-09,2024-07-19,2024-07-17,Proveedores y compras,Abastecimiento
+AJ-00953,E03,2024-08-01,2024-08-11,2024-08-17,Accesibilidad física,Infraestructura
+AJ-00954,E03,2024-08-08,2024-08-18,2024-08-18,Accesibilidad física,Infraestructura
+AJ-00955,E03,2024-08-20,2024-08-30,2024-09-02,Accesibilidad digital,Tecnología
+AJ-00956,E03,2024-08-28,2024-09-07,2024-09-25,Accesibilidad física,Infraestructura
+AJ-00957,E03,2024-09-13,2024-09-23,2024-09-20,Accesibilidad física,Infraestructura
+AJ-00958,E03,2024-09-17,2024-09-27,2024-09-24,Coordinación y responsables,Gestión de personas
+AJ-00959,E03,2024-09-25,2024-10-05,2024-10-14,Coordinación y responsables,Gestión de personas
+AJ-00960,E03,2024-09-01,2024-09-11,2024-09-06,Información/documentación,Gestoría de inclusión
+AJ-00961,E03,2024-09-09,2024-09-19,2024-09-21,Información/documentación,Gestoría de inclusión
+AJ-00962,E03,2024-09-08,2024-09-18,2024-09-17,Coordinación y responsables,Gestión de personas
+AJ-00963,E03,2024-09-27,2024-10-07,2024-10-08,Coordinación y responsables,Gestión de personas
+AJ-00964,E03,2024-10-06,2024-10-16,2024-10-10,Coordinación y responsables,Gestión de personas
+AJ-00965,E03,2024-10-05,2024-10-15,2024-11-05,Información/documentación,Gestoría de inclusión
+AJ-00966,E03,2024-10-23,2024-11-02,2024-10-28,Coordinación y responsables,Gestión de personas
+AJ-00967,E03,2024-10-11,2024-10-21,2024-10-17,Coordinación y responsables,Gestión de personas
+AJ-00968,E03,2024-10-28,2024-11-07,2024-11-01,Coordinación y responsables,Gestión de personas
+AJ-00969,E03,2024-10-01,2024-10-11,2024-10-03,Accesibilidad digital,Tecnología
+AJ-00970,E03,2024-10-09,2024-10-19,2024-10-31,Información/documentación,Gestoría de inclusión
+AJ-00971,E03,2024-10-31,2024-11-10,2024-11-09,Accesibilidad digital,Tecnología
+AJ-00972,E03,2024-11-05,2024-11-15,2024-11-18,Proveedores y compras,Abastecimiento
+AJ-00973,E03,2024-11-24,2024-12-04,2024-12-09,Coordinación y responsables,Gestión de personas
+AJ-00974,E03,2024-11-24,2024-12-04,2024-12-03,Coordinación y responsables,Gestión de personas
+AJ-00975,E03,2024-11-04,2024-11-14,2024-11-25,Información/documentación,Gestoría de inclusión
+AJ-00976,E03,2024-11-03,2024-11-13,2024-11-07,Coordinación y responsables,Gestión de personas
+AJ-00977,E03,2024-11-15,2024-11-25,2024-11-26,Accesibilidad digital,Tecnología
+AJ-00978,E03,2024-11-05,2024-11-15,2024-11-11,Información/documentación,Gestoría de inclusión
+AJ-00979,E03,2024-11-04,2024-11-14,2024-11-14,Proveedores y compras,Abastecimiento
+AJ-00980,E03,2024-11-06,2024-11-16,2024-11-08,Información/documentación,Gestoría de inclusión
+AJ-00981,E03,2024-11-04,2024-11-14,2024-12-07,Información/documentación,Gestoría de inclusión
+AJ-00982,E03,2024-11-15,2024-11-25,2024-11-18,Accesibilidad digital,Tecnología
+AJ-00983,E03,2024-12-02,2024-12-12,2024-12-11,Coordinación y responsables,Gestión de personas
+AJ-00984,E03,2024-12-01,2024-12-11,2024-12-13,Proveedores y compras,Abastecimiento
+AJ-00985,E03,2024-12-09,2024-12-19,2024-12-17,Coordinación y responsables,Gestión de personas
+AJ-00986,E03,2024-12-15,2024-12-25,2025-01-03,Información/documentación,Gestoría de inclusión
+AJ-00987,E03,2024-12-21,2024-12-31,2025-01-15,Accesibilidad física,Infraestructura
+AJ-00988,E03,2024-12-14,2024-12-24,2024-12-22,Coordinación y responsables,Gestión de personas
+AJ-00989,E03,2024-12-23,2025-01-02,2025-01-05,Coordinación y responsables,Gestión de personas
+AJ-00990,E03,2025-01-14,2025-01-24,2025-01-18,Accesibilidad digital,Tecnología
+AJ-00991,E03,2025-01-16,2025-01-26,2025-02-01,Accesibilidad física,Infraestructura
+AJ-00992,E03,2025-01-23,2025-02-02,2025-02-03,Coordinación y responsables,Gestión de personas
+AJ-00993,E03,2025-01-08,2025-01-18,2025-01-19,Información/documentación,Gestoría de inclusión
+AJ-00994,E03,2025-01-08,2025-01-18,2025-01-19,Coordinación y responsables,Gestión de personas
+AJ-00995,E03,2025-01-01,2025-01-11,2025-01-05,Información/documentación,Gestoría de inclusión
+AJ-00996,E03,2025-01-08,2025-01-18,2025-01-15,Coordinación y responsables,Gestión de personas
+AJ-00997,E03,2025-02-10,2025-02-20,2025-02-25,Información/documentación,Gestoría de inclusión
+AJ-00998,E03,2025-02-18,2025-02-28,2025-02-28,Accesibilidad física,Infraestructura
+AJ-00999,E03,2025-02-08,2025-02-18,2025-02-19,Accesibilidad digital,Tecnología
+AJ-01000,E03,2025-02-03,2025-02-13,2025-02-23,Información/documentación,Gestoría de inclusión
+AJ-01001,E03,2025-02-03,2025-02-13,2025-02-09,Coordinación y responsables,Gestión de personas
+AJ-01002,E03,2025-02-10,2025-02-20,2025-03-07,Información/documentación,Gestoría de inclusión
+AJ-01003,E03,2025-02-06,2025-02-16,2025-02-22,Proveedores y compras,Abastecimiento
+AJ-01004,E03,2025-03-13,2025-03-23,2025-03-27,Proveedores y compras,Abastecimiento
+AJ-01005,E03,2025-03-02,2025-03-12,2025-03-17,Información/documentación,Gestoría de inclusión
+AJ-01006,E03,2025-03-01,2025-03-11,2025-03-06,Información/documentación,Gestoría de inclusión
+AJ-01007,E03,2025-03-19,2025-03-29,2025-04-05,Proveedores y compras,Abastecimiento
+AJ-01008,E03,2025-03-21,2025-03-31,2025-03-31,Coordinación y responsables,Gestión de personas
+AJ-01009,E03,2025-03-02,2025-03-12,2025-03-10,Accesibilidad física,Infraestructura
+AJ-01010,E03,2025-03-30,2025-04-09,2025-04-04,Coordinación y responsables,Gestión de personas
+AJ-01011,E03,2025-04-13,2025-04-23,2025-04-26,Información/documentación,Gestoría de inclusión
+AJ-01012,E03,2025-04-11,2025-04-21,2025-04-14,Coordinación y responsables,Gestión de personas
+AJ-01013,E03,2025-04-14,2025-04-24,2025-04-17,Información/documentación,Gestoría de inclusión
+AJ-01014,E03,2025-04-20,2025-04-30,2025-04-29,Información/documentación,Gestoría de inclusión
+AJ-01015,E03,2025-04-01,2025-04-11,2025-04-27,Accesibilidad física,Infraestructura
+AJ-01016,E03,2025-04-12,2025-04-22,2025-04-21,Información/documentación,Gestoría de inclusión
+AJ-01017,E03,2025-04-15,2025-04-25,2025-04-26,Coordinación y responsables,Gestión de personas
+AJ-01018,E03,2025-04-22,2025-05-02,2025-04-27,Accesibilidad física,Infraestructura
+AJ-01019,E03,2025-05-02,2025-05-12,2025-06-03,Proveedores y compras,Abastecimiento
+AJ-01020,E03,2025-05-09,2025-05-19,2025-05-18,Coordinación y responsables,Gestión de personas
+AJ-01021,E03,2025-05-10,2025-05-20,2025-05-14,Coordinación y responsables,Gestión de personas
+AJ-01022,E03,2025-05-17,2025-05-27,2025-05-20,Información/documentación,Gestoría de inclusión
+AJ-01023,E03,2025-05-13,2025-05-23,2025-05-18,Coordinación y responsables,Gestión de personas
+AJ-01024,E03,2025-05-13,2025-05-23,2025-05-20,Coordinación y responsables,Gestión de personas
+AJ-01025,E03,2025-05-17,2025-05-27,2025-05-23,Coordinación y responsables,Gestión de personas
+AJ-01026,E03,2025-05-17,2025-05-27,2025-06-08,Coordinación y responsables,Gestión de personas
+AJ-01027,E03,2025-05-02,2025-05-12,2025-06-07,Accesibilidad digital,Tecnología
+AJ-01028,E03,2025-05-01,2025-05-11,2025-05-03,Coordinación y responsables,Gestión de personas
+AJ-01029,E03,2025-06-15,2025-06-25,2025-06-20,Coordinación y responsables,Gestión de personas
+AJ-01030,E03,2025-06-16,2025-06-26,2025-06-25,Coordinación y responsables,Gestión de personas
+AJ-01031,E03,2025-06-26,2025-07-06,2025-07-05,Accesibilidad física,Infraestructura
+AJ-01032,E03,2025-06-06,2025-06-16,2025-06-14,Coordinación y responsables,Gestión de personas
+AJ-01033,E03,2025-06-28,2025-07-08,2025-07-10,Proveedores y compras,Abastecimiento
+AJ-01034,E03,2025-06-01,2025-06-11,2025-06-10,Proveedores y compras,Abastecimiento
+AJ-01035,E03,2025-06-20,2025-06-30,2025-06-30,Coordinación y responsables,Gestión de personas
+AJ-01036,E03,2025-06-19,2025-06-29,2025-07-01,Accesibilidad física,Infraestructura
+AJ-01037,E03,2025-06-17,2025-06-27,2025-07-03,Proveedores y compras,Abastecimiento
+AJ-01038,E03,2025-06-06,2025-06-16,2025-06-11,Información/documentación,Gestoría de inclusión
+AJ-01039,E03,2025-06-04,2025-06-14,2025-06-12,Información/documentación,Gestoría de inclusión
+AJ-01040,E03,2025-06-25,2025-07-05,2025-07-07,Accesibilidad digital,Tecnología
+AJ-01041,E03,2025-07-22,2025-08-01,2025-08-03,Proveedores y compras,Abastecimiento
+AJ-01042,E03,2025-07-04,2025-07-14,2025-07-13,Coordinación y responsables,Gestión de personas
+AJ-01043,E03,2025-07-09,2025-07-19,2025-08-02,Información/documentación,Gestoría de inclusión
+AJ-01044,E03,2025-07-07,2025-07-17,2025-07-25,Proveedores y compras,Abastecimiento
+AJ-01045,E03,2025-07-27,2025-08-06,2025-08-18,Información/documentación,Gestoría de inclusión
+AJ-01046,E03,2025-07-17,2025-07-27,2025-08-03,Proveedores y compras,Abastecimiento
+AJ-01047,E03,2025-07-29,2025-08-08,2025-08-06,Coordinación y responsables,Gestión de personas
+AJ-01048,E03,2025-07-07,2025-07-17,2025-07-17,Información/documentación,Gestoría de inclusión
+AJ-01049,E03,2025-07-07,2025-07-17,2025-08-04,Accesibilidad digital,Tecnología
+AJ-01050,E03,2025-07-25,2025-08-04,2025-08-14,Accesibilidad física,Infraestructura
+AJ-01051,E03,2025-07-22,2025-08-01,2025-07-27,Coordinación y responsables,Gestión de personas
+AJ-01052,E03,2025-08-11,2025-08-21,2025-08-16,Proveedores y compras,Abastecimiento
+AJ-01053,E03,2025-08-15,2025-08-25,2025-08-29,Accesibilidad física,Infraestructura
+AJ-01054,E03,2025-08-03,2025-08-13,2025-08-11,Coordinación y responsables,Gestión de personas
+AJ-01055,E03,2025-08-11,2025-08-21,2025-08-15,Información/documentación,Gestoría de inclusión
+AJ-01056,E03,2025-08-20,2025-08-30,2025-09-10,Coordinación y responsables,Gestión de personas
+AJ-01057,E03,2025-08-01,2025-08-11,2025-08-24,Información/documentación,Gestoría de inclusión
+AJ-01058,E03,2025-08-05,2025-08-15,2025-08-11,Información/documentación,Gestoría de inclusión
+AJ-01059,E03,2025-09-29,2025-10-09,2025-10-03,Accesibilidad digital,Tecnología
+AJ-01060,E03,2025-09-22,2025-10-02,2025-10-09,Información/documentación,Gestoría de inclusión
+AJ-01061,E03,2025-09-12,2025-09-22,2025-10-17,Accesibilidad física,Infraestructura
+AJ-01062,E03,2025-09-09,2025-09-19,2025-09-20,Accesibilidad física,Infraestructura
+AJ-01063,E03,2025-09-22,2025-10-02,2025-10-20,Coordinación y responsables,Gestión de personas
+AJ-01064,E03,2025-09-13,2025-09-23,2025-10-06,Información/documentación,Gestoría de inclusión
+AJ-01065,E03,2025-09-22,2025-10-02,2025-10-02,Proveedores y compras,Abastecimiento
+AJ-01066,E03,2025-10-23,2025-11-02,2025-10-27,Coordinación y responsables,Gestión de personas
+AJ-01067,E03,2025-10-21,2025-10-31,2025-10-27,Información/documentación,Gestoría de inclusión
+AJ-01068,E03,2025-10-07,2025-10-17,2025-10-11,Información/documentación,Gestoría de inclusión
+AJ-01069,E03,2025-10-10,2025-10-20,2025-10-13,Información/documentación,Gestoría de inclusión
+AJ-01070,E03,2025-10-01,2025-10-11,2025-10-12,Información/documentación,Gestoría de inclusión
+AJ-01071,E03,2025-10-09,2025-10-19,2025-10-24,Accesibilidad física,Infraestructura
+AJ-01072,E03,2025-10-07,2025-10-17,2025-10-11,Información/documentación,Gestoría de inclusión
+AJ-01073,E03,2025-11-04,2025-11-14,2025-11-29,Proveedores y compras,Abastecimiento
+AJ-01074,E03,2025-11-15,2025-11-25,2025-11-19,Coordinación y responsables,Gestión de personas
+AJ-01075,E03,2025-11-25,2025-12-05,2025-11-30,Información/documentación,Gestoría de inclusión
+AJ-01076,E03,2025-11-07,2025-11-17,2025-12-09,Coordinación y responsables,Gestión de personas
+AJ-01077,E03,2025-11-08,2025-11-18,2025-11-12,Información/documentación,Gestoría de inclusión
+AJ-01078,E03,2025-11-05,2025-11-15,2025-11-11,Coordinación y responsables,Gestión de personas
+AJ-01079,E03,2025-11-19,2025-11-29,2025-11-21,Información/documentación,Gestoría de inclusión
+AJ-01080,E03,2025-11-23,2025-12-03,2025-11-28,Proveedores y compras,Abastecimiento
+AJ-01081,E03,2025-11-20,2025-11-30,2025-11-27,Información/documentación,Gestoría de inclusión
+AJ-01082,E03,2025-11-03,2025-11-13,2025-11-08,Información/documentación,Gestoría de inclusión
+AJ-01083,E03,2025-11-08,2025-11-18,2025-11-14,Coordinación y responsables,Gestión de personas
+AJ-01084,E03,2025-12-31,2026-01-10,2026-01-12,Información/documentación,Gestoría de inclusión
+AJ-01085,E03,2025-12-23,2026-01-02,2026-01-04,Proveedores y compras,Abastecimiento
+AJ-01086,E03,2025-12-01,2025-12-11,2025-12-11,Información/documentación,Gestoría de inclusión
+AJ-01087,E03,2025-12-02,2025-12-12,2025-12-15,Información/documentación,Gestoría de inclusión
+AJ-01088,E03,2025-12-31,2026-01-10,2026-01-04,Proveedores y compras,Abastecimiento
+AJ-01089,E03,2025-12-31,2026-01-10,2026-01-12,Coordinación y responsables,Gestión de personas
+AJ-01090,E03,2025-12-31,2026-01-10,2026-01-03,Accesibilidad física,Infraestructura
+AJ-01091,E03,2025-12-12,2025-12-22,2025-12-31,Coordinación y responsables,Gestión de personas
+AJ-01092,E03,2025-12-02,2025-12-12,2025-12-06,Coordinación y responsables,Gestión de personas
+AJ-01093,E03,2026-01-25,2026-02-04,2026-01-28,Información/documentación,Gestoría de inclusión
+AJ-01094,E03,2026-01-03,2026-01-13,2026-01-06,Coordinación y responsables,Gestión de personas
+AJ-01095,E03,2026-01-25,2026-02-04,2026-01-29,Coordinación y responsables,Gestión de personas
+AJ-01096,E03,2026-01-13,2026-01-23,2026-01-15,Accesibilidad digital,Tecnología
+AJ-01097,E03,2026-01-22,2026-02-01,2026-01-24,Información/documentación,Gestoría de inclusión
+AJ-01098,E03,2026-01-20,2026-01-30,2026-02-04,Accesibilidad digital,Tecnología
+AJ-01099,E03,2026-01-29,2026-02-08,2026-02-17,Proveedores y compras,Abastecimiento
+AJ-01100,E03,2026-01-03,2026-01-13,2026-01-06,Información/documentación,Gestoría de inclusión
+AJ-01101,E03,2026-02-15,2026-02-25,2026-02-21,Información/documentación,Gestoría de inclusión
+AJ-01102,E03,2026-02-21,2026-03-03,2026-03-01,Coordinación y responsables,Gestión de personas
+AJ-01103,E03,2026-02-14,2026-02-24,2026-02-20,Información/documentación,Gestoría de inclusión
+AJ-01104,E03,2026-02-21,2026-03-03,2026-02-28,Proveedores y compras,Abastecimiento
+AJ-01105,E03,2026-02-05,2026-02-15,2026-02-21,Proveedores y compras,Abastecimiento
+AJ-01106,E03,2026-02-16,2026-02-26,2026-03-12,Proveedores y compras,Abastecimiento
+AJ-01107,E03,2026-02-05,2026-02-15,2026-02-08,Coordinación y responsables,Gestión de personas
+AJ-01108,E03,2026-02-09,2026-02-19,2026-02-15,Información/documentación,Gestoría de inclusión
+AJ-01109,E03,2026-03-27,2026-04-06,2026-04-02,Coordinación y responsables,Gestión de personas
+AJ-01110,E03,2026-03-18,2026-03-28,2026-03-22,Información/documentación,Gestoría de inclusión
+AJ-01111,E03,2026-03-25,2026-04-04,2026-04-03,Proveedores y compras,Abastecimiento
+AJ-01112,E03,2026-03-16,2026-03-26,2026-03-20,Coordinación y responsables,Gestión de personas
+AJ-01113,E03,2026-03-26,2026-04-05,2026-04-03,Proveedores y compras,Abastecimiento
+AJ-01114,E03,2026-03-02,2026-03-12,2026-03-06,Proveedores y compras,Abastecimiento
+AJ-01115,E03,2026-03-30,2026-04-09,2026-04-08,Accesibilidad física,Infraestructura
+AJ-01116,E03,2026-03-16,2026-03-26,2026-03-20,Coordinación y responsables,Gestión de personas
+AJ-01117,E03,2026-04-29,2026-05-09,2026-05-13,Información/documentación,Gestoría de inclusión
+AJ-01118,E03,2026-04-20,2026-04-30,2026-04-29,Accesibilidad física,Infraestructura
+AJ-01119,E03,2026-04-18,2026-04-28,2026-04-20,Información/documentación,Gestoría de inclusión
+AJ-01120,E03,2026-04-17,2026-04-27,2026-04-19,Accesibilidad digital,Tecnología
+AJ-01121,E03,2026-04-23,2026-05-03,2026-04-28,Accesibilidad física,Infraestructura
+AJ-01122,E03,2026-04-06,2026-04-16,2026-04-10,Accesibilidad digital,Tecnología
+AJ-01123,E03,2026-05-02,2026-05-12,2026-05-07,Coordinación y responsables,Gestión de personas
+AJ-01124,E03,2026-05-30,2026-06-09,2026-06-10,Accesibilidad física,Infraestructura
+AJ-01125,E03,2026-05-16,2026-05-26,2026-05-24,Proveedores y compras,Abastecimiento
+AJ-01126,E03,2026-05-17,2026-05-27,2026-05-31,Accesibilidad digital,Tecnología
+AJ-01127,E03,2026-05-25,2026-06-04,2026-05-31,Coordinación y responsables,Gestión de personas
+AJ-01128,E03,2026-05-16,2026-05-26,2026-05-22,Coordinación y responsables,Gestión de personas
+AJ-01129,E03,2026-05-30,2026-06-09,2026-06-11,Proveedores y compras,Abastecimiento
+AJ-01130,E03,2026-06-25,2026-07-05,2026-07-06,Coordinación y responsables,Gestión de personas
+AJ-01131,E03,2026-06-18,2026-06-28,2026-06-30,Información/documentación,Gestoría de inclusión
+AJ-01132,E03,2026-06-08,2026-06-18,2026-06-15,Proveedores y compras,Abastecimiento
+AJ-01133,E03,2026-06-03,2026-06-13,2026-06-07,Accesibilidad digital,Tecnología
+AJ-01134,E03,2026-06-03,2026-06-13,2026-06-10,Proveedores y compras,Abastecimiento
+AJ-01135,E03,2026-06-08,2026-06-18,2026-06-12,Coordinación y responsables,Gestión de personas
+AJ-01136,E03,2026-06-14,2026-06-24,2026-06-24,Proveedores y compras,Abastecimiento
+AJ-01137,E03,2026-06-25,2026-07-05,2026-07-07,Accesibilidad digital,Tecnología
+AJ-01138,E03,2026-06-26,2026-07-06,2026-07-07,Accesibilidad física,Infraestructura
+AJ-01139,E03,2026-06-22,2026-07-02,2026-06-28,Accesibilidad física,Infraestructura
+AJ-01140,E03,2026-07-27,2026-08-06,2026-08-05,Accesibilidad física,Infraestructura
+AJ-01141,E03,2026-07-12,2026-07-22,2026-07-20,Información/documentación,Gestoría de inclusión
+AJ-01142,E03,2026-07-13,2026-07-23,2026-07-23,Proveedores y compras,Abastecimiento
+AJ-01143,E03,2026-07-02,2026-07-12,2026-07-04,Coordinación y responsables,Gestión de personas
+AJ-01144,E03,2026-07-02,2026-07-12,2026-07-05,Coordinación y responsables,Gestión de personas
+AJ-01145,E03,2026-07-10,2026-07-20,2026-07-17,Accesibilidad digital,Tecnología
+AJ-01146,E03,2026-07-13,2026-07-23,2026-07-21,Coordinación y responsables,Gestión de personas
+AJ-01147,E03,2026-07-17,2026-07-27,2026-07-24,Coordinación y responsables,Gestión de personas
+AJ-01148,E03,2026-07-07,2026-07-17,2026-07-11,Accesibilidad digital,Tecnología
+AJ-01149,E03,2026-08-19,2026-08-29,2026-08-27,Coordinación y responsables,Gestión de personas
+AJ-01150,E03,2026-08-19,2026-08-29,2026-08-25,Coordinación y responsables,Gestión de personas
+AJ-01151,E03,2026-08-19,2026-08-29,2026-08-30,Información/documentación,Gestoría de inclusión
+AJ-01152,E03,2026-08-20,2026-08-30,2026-08-23,Coordinación y responsables,Gestión de personas
+AJ-01153,E03,2026-08-03,2026-08-13,2026-08-06,Accesibilidad digital,Tecnología
+AJ-01154,E03,2026-08-25,2026-09-04,2026-09-02,Proveedores y compras,Abastecimiento
+AJ-01155,E03,2026-08-20,2026-08-30,2026-08-26,Coordinación y responsables,Gestión de personas
+AJ-01156,E03,2026-08-05,2026-08-15,2026-08-07,Información/documentación,Gestoría de inclusión
+AJ-01157,E03,2026-09-25,2026-10-05,2026-10-05,Proveedores y compras,Abastecimiento
+AJ-01158,E03,2026-09-08,2026-09-18,2026-09-13,Accesibilidad digital,Tecnología
+AJ-01159,E03,2026-09-18,2026-09-28,2026-09-22,Accesibilidad digital,Tecnología
+AJ-01160,E03,2026-09-18,2026-09-28,2026-09-28,Accesibilidad digital,Tecnología
+AJ-01161,E03,2026-09-02,2026-09-12,2026-09-06,Accesibilidad física,Infraestructura
+AJ-01162,E03,2026-09-30,2026-10-10,2026-10-06,Información/documentación,Gestoría de inclusión
+AJ-01163,E03,2026-09-11,2026-09-21,2026-09-23,Coordinación y responsables,Gestión de personas
+AJ-01164,E03,2026-09-03,2026-09-13,2026-09-09,Accesibilidad digital,Tecnología
+AJ-01165,E03,2026-10-12,2026-10-22,2026-10-17,Accesibilidad digital,Tecnología
+AJ-01166,E03,2026-10-16,2026-10-26,2026-10-27,Proveedores y compras,Abastecimiento
+AJ-01167,E03,2026-10-10,2026-10-20,2026-10-17,Accesibilidad física,Infraestructura
+AJ-01168,E03,2026-10-14,2026-10-24,2026-10-21,Proveedores y compras,Abastecimiento
+AJ-01169,E03,2026-10-08,2026-10-18,2026-10-13,Accesibilidad física,Infraestructura
+AJ-01170,E03,2026-10-17,2026-10-27,2026-10-25,Proveedores y compras,Abastecimiento
+AJ-01171,E03,2026-10-01,2026-10-11,2026-10-05,Coordinación y responsables,Gestión de personas
+AJ-01172,E03,2026-10-25,2026-11-04,2026-11-04,Proveedores y compras,Abastecimiento
+AJ-01173,E03,2026-11-25,2026-12-05,2026-11-30,Proveedores y compras,Abastecimiento
+AJ-01174,E03,2026-11-22,2026-12-02,2026-11-29,Accesibilidad digital,Tecnología
+AJ-01175,E03,2026-11-01,2026-11-11,2026-11-07,Accesibilidad física,Infraestructura
+AJ-01176,E03,2026-11-18,2026-11-28,2026-11-21,Accesibilidad digital,Tecnología
+AJ-01177,E03,2026-11-19,2026-11-29,2026-11-22,Proveedores y compras,Abastecimiento
+AJ-01178,E03,2026-12-26,2027-01-05,,Accesibilidad física,Infraestructura
+AJ-01179,E03,2026-12-09,2026-12-19,2026-12-16,Accesibilidad física,Infraestructura
+AJ-01180,E03,2026-12-24,2027-01-03,2026-12-28,Información/documentación,Gestoría de inclusión
+AJ-01181,E03,2026-12-23,2027-01-02,2026-12-26,Coordinación y responsables,Gestión de personas
+AJ-01182,E03,2026-12-26,2027-01-05,,Información/documentación,Gestoría de inclusión
+AJ-01183,E03,2026-12-20,2026-12-30,2026-12-26,Accesibilidad digital,Tecnología
+AJ-01184,E03,2026-12-22,2027-01-01,,Accesibilidad física,Infraestructura
+AJ-01185,E03,2026-12-10,2026-12-20,2026-12-15,Proveedores y compras,Abastecimiento
+AJ-01186,E03,2026-12-14,2026-12-24,2026-12-18,Accesibilidad digital,Tecnología
+AJ-01187,E03,2026-12-22,2027-01-01,2026-12-29,Información/documentación,Gestoría de inclusión
+AJ-01188,E04,2024-01-12,2024-01-22,2024-02-04,Accesibilidad física,Infraestructura
+AJ-01189,E04,2024-01-02,2024-01-12,2024-01-10,Accesibilidad física,Infraestructura
+AJ-01190,E04,2024-01-11,2024-01-21,2024-01-14,Información/documentación,Gestoría de inclusión
+AJ-01191,E04,2024-01-31,2024-02-10,2024-02-22,Coordinación y responsables,Gestión de personas
+AJ-01192,E04,2024-01-31,2024-02-10,2024-02-07,Accesibilidad digital,Tecnología
+AJ-01193,E04,2024-02-18,2024-02-28,2024-02-21,Coordinación y responsables,Gestión de personas
+AJ-01194,E04,2024-02-26,2024-03-07,2024-03-06,Información/documentación,Gestoría de inclusión
+AJ-01195,E04,2024-02-11,2024-02-21,2024-02-20,Coordinación y responsables,Gestión de personas
+AJ-01196,E04,2024-02-18,2024-02-28,2024-02-24,Proveedores y compras,Abastecimiento
+AJ-01197,E04,2024-02-04,2024-02-14,2024-02-18,Proveedores y compras,Abastecimiento
+AJ-01198,E04,2024-02-03,2024-02-13,2024-02-06,Coordinación y responsables,Gestión de personas
+AJ-01199,E04,2024-02-16,2024-02-26,2024-02-26,Coordinación y responsables,Gestión de personas
+AJ-01200,E04,2024-03-21,2024-03-31,2024-03-25,Información/documentación,Gestoría de inclusión
+AJ-01201,E04,2024-03-17,2024-03-27,2024-03-26,Proveedores y compras,Abastecimiento
+AJ-01202,E04,2024-03-17,2024-03-27,2024-03-31,Accesibilidad física,Infraestructura
+AJ-01203,E04,2024-03-20,2024-03-30,2024-03-27,Accesibilidad física,Infraestructura
+AJ-01204,E04,2024-04-03,2024-04-13,2024-04-10,Información/documentación,Gestoría de inclusión
+AJ-01205,E04,2024-04-25,2024-05-05,2024-05-02,Accesibilidad física,Infraestructura
+AJ-01206,E04,2024-04-11,2024-04-21,2024-04-17,Información/documentación,Gestoría de inclusión
+AJ-01207,E04,2024-04-03,2024-04-13,2024-04-15,Información/documentación,Gestoría de inclusión
+AJ-01208,E04,2024-04-30,2024-05-10,2024-05-02,Información/documentación,Gestoría de inclusión
+AJ-01209,E04,2024-05-13,2024-05-23,2024-06-05,Coordinación y responsables,Gestión de personas
+AJ-01210,E04,2024-05-06,2024-05-16,2024-05-14,Accesibilidad digital,Tecnología
+AJ-01211,E04,2024-05-20,2024-05-30,2024-06-03,Accesibilidad física,Infraestructura
+AJ-01212,E04,2024-05-17,2024-05-27,2024-05-21,Coordinación y responsables,Gestión de personas
+AJ-01213,E04,2024-05-26,2024-06-05,2024-06-09,Coordinación y responsables,Gestión de personas
+AJ-01214,E04,2024-05-02,2024-05-12,2024-05-11,Información/documentación,Gestoría de inclusión
+AJ-01215,E04,2024-06-16,2024-06-26,2024-06-24,Proveedores y compras,Abastecimiento
+AJ-01216,E04,2024-06-14,2024-06-24,2024-06-21,Información/documentación,Gestoría de inclusión
+AJ-01217,E04,2024-06-15,2024-06-25,2024-06-24,Proveedores y compras,Abastecimiento
+AJ-01218,E04,2024-06-14,2024-06-24,2024-06-25,Información/documentación,Gestoría de inclusión
+AJ-01219,E04,2024-06-03,2024-06-13,2024-06-14,Accesibilidad física,Infraestructura
+AJ-01220,E04,2024-07-29,2024-08-08,2024-08-14,Proveedores y compras,Abastecimiento
+AJ-01221,E04,2024-07-10,2024-07-20,2024-07-19,Accesibilidad digital,Tecnología
+AJ-01222,E04,2024-07-04,2024-07-14,2024-07-12,Accesibilidad digital,Tecnología
+AJ-01223,E04,2024-07-08,2024-07-18,2024-07-14,Coordinación y responsables,Gestión de personas
+AJ-01224,E04,2024-07-28,2024-08-07,2024-08-07,Proveedores y compras,Abastecimiento
+AJ-01225,E04,2024-07-09,2024-07-19,2024-08-14,Proveedores y compras,Abastecimiento
+AJ-01226,E04,2024-07-15,2024-07-25,2024-07-25,Coordinación y responsables,Gestión de personas
+AJ-01227,E04,2024-07-06,2024-07-16,2024-07-20,Proveedores y compras,Abastecimiento
+AJ-01228,E04,2024-08-12,2024-08-22,2024-08-24,Accesibilidad digital,Tecnología
+AJ-01229,E04,2024-08-20,2024-08-30,2024-09-19,Accesibilidad física,Infraestructura
+AJ-01230,E04,2024-08-11,2024-08-21,2024-08-25,Accesibilidad física,Infraestructura
+AJ-01231,E04,2024-08-12,2024-08-22,2024-08-18,Proveedores y compras,Abastecimiento
+AJ-01232,E04,2024-08-09,2024-08-19,2024-08-19,Proveedores y compras,Abastecimiento
+AJ-01233,E04,2024-08-29,2024-09-08,2024-09-21,Coordinación y responsables,Gestión de personas
+AJ-01234,E04,2024-08-19,2024-08-29,2024-08-30,Accesibilidad digital,Tecnología
+AJ-01235,E04,2024-09-19,2024-09-29,2024-09-29,Coordinación y responsables,Gestión de personas
+AJ-01236,E04,2024-09-12,2024-09-22,2024-09-17,Información/documentación,Gestoría de inclusión
+AJ-01237,E04,2024-09-04,2024-09-14,2024-09-13,Información/documentación,Gestoría de inclusión
+AJ-01238,E04,2024-09-13,2024-09-23,2024-09-17,Accesibilidad física,Infraestructura
+AJ-01239,E04,2024-09-22,2024-10-02,2024-10-07,Coordinación y responsables,Gestión de personas
+AJ-01240,E04,2024-09-12,2024-09-22,2024-09-19,Coordinación y responsables,Gestión de personas
+AJ-01241,E04,2024-09-23,2024-10-03,2024-09-29,Accesibilidad digital,Tecnología
+AJ-01242,E04,2024-09-22,2024-10-02,2024-09-30,Coordinación y responsables,Gestión de personas
+AJ-01243,E04,2024-09-15,2024-09-25,2024-09-28,Información/documentación,Gestoría de inclusión
+AJ-01244,E04,2024-09-01,2024-09-11,2024-09-08,Proveedores y compras,Abastecimiento
+AJ-01245,E04,2024-10-17,2024-10-27,2024-10-21,Accesibilidad física,Infraestructura
+AJ-01246,E04,2024-10-11,2024-10-21,2024-10-17,Coordinación y responsables,Gestión de personas
+AJ-01247,E04,2024-10-27,2024-11-06,2024-11-03,Coordinación y responsables,Gestión de personas
+AJ-01248,E04,2024-10-14,2024-10-24,2024-10-28,Información/documentación,Gestoría de inclusión
+AJ-01249,E04,2024-10-25,2024-11-04,2024-10-28,Información/documentación,Gestoría de inclusión
+AJ-01250,E04,2024-10-22,2024-11-01,2024-10-28,Coordinación y responsables,Gestión de personas
+AJ-01251,E04,2024-10-02,2024-10-12,2024-10-11,Accesibilidad digital,Tecnología
+AJ-01252,E04,2024-11-13,2024-11-23,2024-11-18,Información/documentación,Gestoría de inclusión
+AJ-01253,E04,2024-11-20,2024-11-30,2024-12-08,Coordinación y responsables,Gestión de personas
+AJ-01254,E04,2024-11-10,2024-11-20,2024-11-19,Coordinación y responsables,Gestión de personas
+AJ-01255,E04,2024-11-15,2024-11-25,2024-11-24,Accesibilidad física,Infraestructura
+AJ-01256,E04,2024-11-25,2024-12-05,2024-12-02,Información/documentación,Gestoría de inclusión
+AJ-01257,E04,2024-11-08,2024-11-18,2024-11-19,Accesibilidad física,Infraestructura
+AJ-01258,E04,2024-11-07,2024-11-17,2024-11-10,Accesibilidad digital,Tecnología
+AJ-01259,E04,2024-11-08,2024-11-18,2024-11-15,Información/documentación,Gestoría de inclusión
+AJ-01260,E04,2024-11-12,2024-11-22,2024-11-23,Información/documentación,Gestoría de inclusión
+AJ-01261,E04,2024-11-09,2024-11-19,2024-11-19,Información/documentación,Gestoría de inclusión
+AJ-01262,E04,2024-12-29,2025-01-08,2025-01-11,Proveedores y compras,Abastecimiento
+AJ-01263,E04,2024-12-21,2024-12-31,2025-01-12,Proveedores y compras,Abastecimiento
+AJ-01264,E04,2024-12-14,2024-12-24,2025-01-11,Accesibilidad física,Infraestructura
+AJ-01265,E04,2024-12-06,2024-12-16,2024-12-12,Información/documentación,Gestoría de inclusión
+AJ-01266,E04,2024-12-23,2025-01-02,2024-12-25,Coordinación y responsables,Gestión de personas
+AJ-01267,E04,2024-12-06,2024-12-16,2024-12-28,Coordinación y responsables,Gestión de personas
+AJ-01268,E04,2024-12-13,2024-12-23,2024-12-22,Proveedores y compras,Abastecimiento
+AJ-01269,E04,2024-12-26,2025-01-05,2025-01-06,Accesibilidad digital,Tecnología
+AJ-01270,E04,2024-12-06,2024-12-16,2024-12-12,Información/documentación,Gestoría de inclusión
+AJ-01271,E04,2024-12-20,2024-12-30,2024-12-25,Accesibilidad digital,Tecnología
+AJ-01272,E04,2025-01-04,2025-01-14,2025-01-13,Accesibilidad digital,Tecnología
+AJ-01273,E04,2025-01-22,2025-02-01,2025-02-01,Información/documentación,Gestoría de inclusión
+AJ-01274,E04,2025-01-05,2025-01-15,2025-01-15,Proveedores y compras,Abastecimiento
+AJ-01275,E04,2025-01-22,2025-02-01,2025-02-07,Accesibilidad física,Infraestructura
+AJ-01276,E04,2025-02-14,2025-02-24,2025-02-25,Proveedores y compras,Abastecimiento
+AJ-01277,E04,2025-02-23,2025-03-05,2025-03-07,Proveedores y compras,Abastecimiento
+AJ-01278,E04,2025-02-25,2025-03-07,2025-03-05,Coordinación y responsables,Gestión de personas
+AJ-01279,E04,2025-02-04,2025-02-14,2025-03-02,Accesibilidad física,Infraestructura
+AJ-01280,E04,2025-02-01,2025-02-11,2025-02-14,Coordinación y responsables,Gestión de personas
+AJ-01281,E04,2025-02-22,2025-03-04,2025-03-02,Accesibilidad física,Infraestructura
+AJ-01282,E04,2025-02-19,2025-03-01,2025-03-06,Proveedores y compras,Abastecimiento
+AJ-01283,E04,2025-02-01,2025-02-11,2025-02-18,Proveedores y compras,Abastecimiento
+AJ-01284,E04,2025-02-18,2025-02-28,2025-02-25,Información/documentación,Gestoría de inclusión
+AJ-01285,E04,2025-03-14,2025-03-24,2025-03-26,Coordinación y responsables,Gestión de personas
+AJ-01286,E04,2025-03-12,2025-03-22,2025-03-24,Información/documentación,Gestoría de inclusión
+AJ-01287,E04,2025-03-29,2025-04-08,2025-04-11,Accesibilidad física,Infraestructura
+AJ-01288,E04,2025-03-07,2025-03-17,2025-03-13,Proveedores y compras,Abastecimiento
+AJ-01289,E04,2025-03-18,2025-03-28,2025-04-01,Información/documentación,Gestoría de inclusión
+AJ-01290,E04,2025-03-18,2025-03-28,2025-03-20,Coordinación y responsables,Gestión de personas
+AJ-01291,E04,2025-04-03,2025-04-13,2025-04-11,Coordinación y responsables,Gestión de personas
+AJ-01292,E04,2025-04-09,2025-04-19,2025-05-01,Accesibilidad física,Infraestructura
+AJ-01293,E04,2025-04-21,2025-05-01,2025-04-27,Accesibilidad física,Infraestructura
+AJ-01294,E04,2025-04-25,2025-05-05,2025-05-01,Coordinación y responsables,Gestión de personas
+AJ-01295,E04,2025-04-22,2025-05-02,2025-05-04,Proveedores y compras,Abastecimiento
+AJ-01296,E04,2025-04-03,2025-04-13,2025-04-09,Accesibilidad física,Infraestructura
+AJ-01297,E04,2025-05-20,2025-05-30,2025-05-30,Coordinación y responsables,Gestión de personas
+AJ-01298,E04,2025-05-18,2025-05-28,2025-05-23,Información/documentación,Gestoría de inclusión
+AJ-01299,E04,2025-05-09,2025-05-19,2025-05-22,Accesibilidad física,Infraestructura
+AJ-01300,E04,2025-05-20,2025-05-30,2025-06-07,Coordinación y responsables,Gestión de personas
+AJ-01301,E04,2025-05-08,2025-05-18,2025-05-14,Accesibilidad digital,Tecnología
+AJ-01302,E04,2025-05-10,2025-05-20,2025-05-24,Accesibilidad digital,Tecnología
+AJ-01303,E04,2025-06-14,2025-06-24,2025-06-21,Información/documentación,Gestoría de inclusión
+AJ-01304,E04,2025-06-27,2025-07-07,2025-07-10,Proveedores y compras,Abastecimiento
+AJ-01305,E04,2025-06-17,2025-06-27,2025-06-27,Coordinación y responsables,Gestión de personas
+AJ-01306,E04,2025-06-10,2025-06-20,2025-06-26,Accesibilidad física,Infraestructura
+AJ-01307,E04,2025-06-23,2025-07-03,2025-07-19,Proveedores y compras,Abastecimiento
+AJ-01308,E04,2025-06-23,2025-07-03,2025-07-02,Proveedores y compras,Abastecimiento
+AJ-01309,E04,2025-06-22,2025-07-02,2025-07-02,Información/documentación,Gestoría de inclusión
+AJ-01310,E04,2025-06-12,2025-06-22,2025-06-19,Coordinación y responsables,Gestión de personas
+AJ-01311,E04,2025-07-27,2025-08-06,2025-08-10,Coordinación y responsables,Gestión de personas
+AJ-01312,E04,2025-07-13,2025-07-23,2025-07-23,Información/documentación,Gestoría de inclusión
+AJ-01313,E04,2025-07-09,2025-07-19,2025-07-13,Información/documentación,Gestoría de inclusión
+AJ-01314,E04,2025-07-15,2025-07-25,2025-07-22,Coordinación y responsables,Gestión de personas
+AJ-01315,E04,2025-07-12,2025-07-22,2025-07-16,Accesibilidad física,Infraestructura
+AJ-01316,E04,2025-07-06,2025-07-16,2025-07-09,Información/documentación,Gestoría de inclusión
+AJ-01317,E04,2025-08-04,2025-08-14,2025-08-24,Información/documentación,Gestoría de inclusión
+AJ-01318,E04,2025-08-19,2025-08-29,2025-08-28,Proveedores y compras,Abastecimiento
+AJ-01319,E04,2025-08-05,2025-08-15,2025-08-11,Coordinación y responsables,Gestión de personas
+AJ-01320,E04,2025-08-25,2025-09-04,2025-09-02,Proveedores y compras,Abastecimiento
+AJ-01321,E04,2025-08-10,2025-08-20,2025-08-16,Información/documentación,Gestoría de inclusión
+AJ-01322,E04,2025-08-14,2025-08-24,2025-08-31,Accesibilidad digital,Tecnología
+AJ-01323,E04,2025-08-04,2025-08-14,2025-08-11,Coordinación y responsables,Gestión de personas
+AJ-01324,E04,2025-08-08,2025-08-18,2025-08-28,Información/documentación,Gestoría de inclusión
+AJ-01325,E04,2025-08-21,2025-08-31,2025-09-10,Proveedores y compras,Abastecimiento
+AJ-01326,E04,2025-09-04,2025-09-14,2025-09-10,Coordinación y responsables,Gestión de personas
+AJ-01327,E04,2025-09-26,2025-10-06,2025-10-14,Accesibilidad digital,Tecnología
+AJ-01328,E04,2025-09-19,2025-09-29,2025-10-01,Información/documentación,Gestoría de inclusión
+AJ-01329,E04,2025-09-13,2025-09-23,2025-09-24,Coordinación y responsables,Gestión de personas
+AJ-01330,E04,2025-09-04,2025-09-14,2025-09-09,Información/documentación,Gestoría de inclusión
+AJ-01331,E04,2025-09-13,2025-09-23,2025-09-19,Proveedores y compras,Abastecimiento
+AJ-01332,E04,2025-09-08,2025-09-18,2025-09-17,Accesibilidad digital,Tecnología
+AJ-01333,E04,2025-09-08,2025-09-18,2025-10-09,Accesibilidad digital,Tecnología
+AJ-01334,E04,2025-09-20,2025-09-30,2025-09-27,Accesibilidad digital,Tecnología
+AJ-01335,E04,2025-09-25,2025-10-05,2025-10-01,Coordinación y responsables,Gestión de personas
+AJ-01336,E04,2025-10-03,2025-10-13,2025-10-11,Accesibilidad física,Infraestructura
+AJ-01337,E04,2025-10-26,2025-11-05,2025-11-08,Accesibilidad física,Infraestructura
+AJ-01338,E04,2025-10-12,2025-10-22,2025-10-19,Accesibilidad física,Infraestructura
+AJ-01339,E04,2025-10-06,2025-10-16,2025-10-13,Información/documentación,Gestoría de inclusión
+AJ-01340,E04,2025-10-28,2025-11-07,2025-10-31,Coordinación y responsables,Gestión de personas
+AJ-01341,E04,2025-10-04,2025-10-14,2025-10-11,Coordinación y responsables,Gestión de personas
+AJ-01342,E04,2025-10-02,2025-10-12,2025-11-03,Coordinación y responsables,Gestión de personas
+AJ-01343,E04,2025-10-08,2025-10-18,2025-10-14,Información/documentación,Gestoría de inclusión
+AJ-01344,E04,2025-10-03,2025-10-13,2025-10-07,Coordinación y responsables,Gestión de personas
+AJ-01345,E04,2025-10-22,2025-11-01,2025-10-29,Accesibilidad digital,Tecnología
+AJ-01346,E04,2025-11-14,2025-11-24,2025-12-06,Información/documentación,Gestoría de inclusión
+AJ-01347,E04,2025-11-25,2025-12-05,2025-12-01,Información/documentación,Gestoría de inclusión
+AJ-01348,E04,2025-11-24,2025-12-04,2025-12-08,Accesibilidad digital,Tecnología
+AJ-01349,E04,2025-11-25,2025-12-05,2025-11-27,Accesibilidad digital,Tecnología
+AJ-01350,E04,2025-11-15,2025-11-25,2025-11-21,Coordinación y responsables,Gestión de personas
+AJ-01351,E04,2025-11-26,2025-12-06,2025-12-01,Coordinación y responsables,Gestión de personas
+AJ-01352,E04,2025-12-05,2025-12-15,2025-12-27,Coordinación y responsables,Gestión de personas
+AJ-01353,E04,2025-12-17,2025-12-27,2025-12-28,Coordinación y responsables,Gestión de personas
+AJ-01354,E04,2025-12-30,2026-01-09,2026-01-08,Accesibilidad física,Infraestructura
+AJ-01355,E04,2025-12-24,2026-01-03,2026-01-04,Proveedores y compras,Abastecimiento
+AJ-01356,E04,2025-12-04,2025-12-14,2025-12-13,Coordinación y responsables,Gestión de personas
+AJ-01357,E04,2025-12-20,2025-12-30,2026-01-08,Coordinación y responsables,Gestión de personas
+AJ-01358,E04,2026-01-02,2026-01-12,2026-01-07,Información/documentación,Gestoría de inclusión
+AJ-01359,E04,2026-01-30,2026-02-09,2026-02-02,Coordinación y responsables,Gestión de personas
+AJ-01360,E04,2026-01-06,2026-01-16,2026-01-15,Proveedores y compras,Abastecimiento
+AJ-01361,E04,2026-01-12,2026-01-22,2026-01-21,Accesibilidad física,Infraestructura
+AJ-01362,E04,2026-01-05,2026-01-15,2026-01-15,Proveedores y compras,Abastecimiento
+AJ-01363,E04,2026-01-10,2026-01-20,2026-01-15,Accesibilidad digital,Tecnología
+AJ-01364,E04,2026-02-08,2026-02-18,2026-02-16,Proveedores y compras,Abastecimiento
+AJ-01365,E04,2026-02-27,2026-03-09,2026-03-04,Accesibilidad digital,Tecnología
+AJ-01366,E04,2026-02-10,2026-02-20,2026-02-12,Coordinación y responsables,Gestión de personas
+AJ-01367,E04,2026-02-12,2026-02-22,2026-02-16,Coordinación y responsables,Gestión de personas
+AJ-01368,E04,2026-02-19,2026-03-01,2026-02-27,Accesibilidad física,Infraestructura
+AJ-01369,E04,2026-02-11,2026-02-21,2026-02-15,Información/documentación,Gestoría de inclusión
+AJ-01370,E04,2026-03-27,2026-04-06,2026-04-05,Proveedores y compras,Abastecimiento
+AJ-01371,E04,2026-03-03,2026-03-13,2026-03-15,Proveedores y compras,Abastecimiento
+AJ-01372,E04,2026-03-19,2026-03-29,2026-04-01,Proveedores y compras,Abastecimiento
+AJ-01373,E04,2026-03-27,2026-04-06,2026-03-28,Información/documentación,Gestoría de inclusión
+AJ-01374,E04,2026-04-19,2026-04-29,2026-04-27,Proveedores y compras,Abastecimiento
+AJ-01375,E04,2026-04-22,2026-05-02,2026-04-27,Accesibilidad física,Infraestructura
+AJ-01376,E04,2026-04-04,2026-04-14,2026-04-16,Proveedores y compras,Abastecimiento
+AJ-01377,E04,2026-04-15,2026-04-25,2026-04-21,Proveedores y compras,Abastecimiento
+AJ-01378,E04,2026-04-26,2026-05-06,2026-05-06,Coordinación y responsables,Gestión de personas
+AJ-01379,E04,2026-04-08,2026-04-18,2026-04-21,Accesibilidad física,Infraestructura
+AJ-01380,E04,2026-04-19,2026-04-29,2026-04-21,Coordinación y responsables,Gestión de personas
+AJ-01381,E04,2026-04-30,2026-05-10,2026-05-02,Accesibilidad digital,Tecnología
+AJ-01382,E04,2026-05-13,2026-05-23,2026-05-19,Coordinación y responsables,Gestión de personas
+AJ-01383,E04,2026-05-15,2026-05-25,2026-05-18,Información/documentación,Gestoría de inclusión
+AJ-01384,E04,2026-05-02,2026-05-12,2026-05-08,Proveedores y compras,Abastecimiento
+AJ-01385,E04,2026-05-23,2026-06-02,2026-05-26,Accesibilidad digital,Tecnología
+AJ-01386,E04,2026-05-18,2026-05-28,2026-05-23,Coordinación y responsables,Gestión de personas
+AJ-01387,E04,2026-05-04,2026-05-14,2026-05-16,Accesibilidad física,Infraestructura
+AJ-01388,E04,2026-05-16,2026-05-26,2026-05-23,Proveedores y compras,Abastecimiento
+AJ-01389,E04,2026-05-18,2026-05-28,2026-05-26,Accesibilidad digital,Tecnología
+AJ-01390,E04,2026-06-30,2026-07-10,2026-07-08,Accesibilidad física,Infraestructura
+AJ-01391,E04,2026-06-25,2026-07-05,2026-07-12,Accesibilidad digital,Tecnología
+AJ-01392,E04,2026-06-30,2026-07-10,2026-07-11,Accesibilidad digital,Tecnología
+AJ-01393,E04,2026-06-22,2026-07-02,2026-06-30,Proveedores y compras,Abastecimiento
+AJ-01394,E04,2026-06-01,2026-06-11,2026-06-28,Coordinación y responsables,Gestión de personas
+AJ-01395,E04,2026-06-24,2026-07-04,2026-07-19,Información/documentación,Gestoría de inclusión
+AJ-01396,E04,2026-06-02,2026-06-12,2026-06-07,Coordinación y responsables,Gestión de personas
+AJ-01397,E04,2026-07-29,2026-08-08,2026-08-01,Accesibilidad digital,Tecnología
+AJ-01398,E04,2026-07-21,2026-07-31,2026-08-01,Accesibilidad digital,Tecnología
+AJ-01399,E04,2026-07-16,2026-07-26,2026-07-23,Proveedores y compras,Abastecimiento
+AJ-01400,E04,2026-07-28,2026-08-07,2026-08-13,Coordinación y responsables,Gestión de personas
+AJ-01401,E04,2026-08-26,2026-09-05,2026-09-03,Proveedores y compras,Abastecimiento
+AJ-01402,E04,2026-08-24,2026-09-03,2026-08-30,Proveedores y compras,Abastecimiento
+AJ-01403,E04,2026-08-20,2026-08-30,2026-08-22,Información/documentación,Gestoría de inclusión
+AJ-01404,E04,2026-08-27,2026-09-06,2026-08-30,Información/documentación,Gestoría de inclusión
+AJ-01405,E04,2026-08-19,2026-08-29,2026-09-02,Accesibilidad física,Infraestructura
+AJ-01406,E04,2026-08-01,2026-08-11,2026-08-06,Coordinación y responsables,Gestión de personas
+AJ-01407,E04,2026-08-27,2026-09-06,2026-09-03,Información/documentación,Gestoría de inclusión
+AJ-01408,E04,2026-08-05,2026-08-15,2026-08-13,Coordinación y responsables,Gestión de personas
+AJ-01409,E04,2026-09-23,2026-10-03,2026-09-29,Información/documentación,Gestoría de inclusión
+AJ-01410,E04,2026-09-23,2026-10-03,2026-09-29,Accesibilidad física,Infraestructura
+AJ-01411,E04,2026-09-29,2026-10-09,2026-10-04,Accesibilidad digital,Tecnología
+AJ-01412,E04,2026-09-10,2026-09-20,2026-09-15,Accesibilidad digital,Tecnología
+AJ-01413,E04,2026-09-07,2026-09-17,2026-09-16,Proveedores y compras,Abastecimiento
+AJ-01414,E04,2026-09-08,2026-09-18,2026-09-11,Información/documentación,Gestoría de inclusión
+AJ-01415,E04,2026-09-14,2026-09-24,2026-09-16,Accesibilidad digital,Tecnología
+AJ-01416,E04,2026-09-10,2026-09-20,2026-09-13,Información/documentación,Gestoría de inclusión
+AJ-01417,E04,2026-10-25,2026-11-04,2026-10-30,Accesibilidad digital,Tecnología
+AJ-01418,E04,2026-10-27,2026-11-06,2026-11-03,Accesibilidad digital,Tecnología
+AJ-01419,E04,2026-10-07,2026-10-17,2026-10-28,Información/documentación,Gestoría de inclusión
+AJ-01420,E04,2026-10-30,2026-11-09,2026-11-01,Accesibilidad digital,Tecnología
+AJ-01421,E04,2026-11-23,2026-12-03,2026-12-02,Información/documentación,Gestoría de inclusión
+AJ-01422,E04,2026-11-17,2026-11-27,2026-12-04,Accesibilidad digital,Tecnología
+AJ-01423,E04,2026-11-06,2026-11-16,2026-11-16,Coordinación y responsables,Gestión de personas
+AJ-01424,E04,2026-11-27,2026-12-07,2026-12-05,Proveedores y compras,Abastecimiento
+AJ-01425,E04,2026-11-02,2026-11-12,2026-11-11,Proveedores y compras,Abastecimiento
+AJ-01426,E04,2026-11-13,2026-11-23,2026-11-20,Accesibilidad física,Infraestructura
+AJ-01427,E04,2026-11-23,2026-12-03,2026-12-02,Accesibilidad física,Infraestructura
+AJ-01428,E04,2026-11-16,2026-11-26,2026-11-22,Proveedores y compras,Abastecimiento
+AJ-01429,E04,2026-11-08,2026-11-18,2026-11-16,Proveedores y compras,Abastecimiento
+AJ-01430,E04,2026-12-16,2026-12-26,2026-12-24,Accesibilidad física,Infraestructura
+AJ-01431,E04,2026-12-25,2027-01-04,,Accesibilidad física,Infraestructura
+AJ-01432,E04,2026-12-25,2027-01-04,,Proveedores y compras,Abastecimiento
+AJ-01433,E04,2026-12-20,2026-12-30,2026-12-28,Proveedores y compras,Abastecimiento
+AJ-01434,E04,2026-12-20,2026-12-30,2026-12-29,Proveedores y compras,Abastecimiento
+AJ-01435,E04,2026-12-13,2026-12-23,2026-12-17,Información/documentación,Gestoría de inclusión
+AJ-01436,E04,2026-12-13,2026-12-23,2026-12-19,Proveedores y compras,Abastecimiento
+AJ-01437,E05,2024-01-20,2024-01-30,2024-01-28,Accesibilidad física,Infraestructura
+AJ-01438,E05,2024-01-27,2024-02-06,2024-01-29,Información/documentación,Gestoría de inclusión
+AJ-01439,E05,2024-01-22,2024-02-01,2024-02-01,Accesibilidad digital,Tecnología
+AJ-01440,E05,2024-01-23,2024-02-02,2024-02-02,Proveedores y compras,Abastecimiento
+AJ-01441,E05,2024-01-04,2024-01-14,2024-01-14,Información/documentación,Gestoría de inclusión
+AJ-01442,E05,2024-02-07,2024-02-17,2024-02-29,Información/documentación,Gestoría de inclusión
+AJ-01443,E05,2024-02-29,2024-03-10,2024-03-04,Coordinación y responsables,Gestión de personas
+AJ-01444,E05,2024-02-21,2024-03-02,2024-02-25,Coordinación y responsables,Gestión de personas
+AJ-01445,E05,2024-02-11,2024-02-21,2024-02-17,Coordinación y responsables,Gestión de personas
+AJ-01446,E05,2024-02-16,2024-02-26,2024-03-02,Proveedores y compras,Abastecimiento
+AJ-01447,E05,2024-02-29,2024-03-10,2024-03-03,Coordinación y responsables,Gestión de personas
+AJ-01448,E05,2024-03-14,2024-03-24,2024-03-21,Coordinación y responsables,Gestión de personas
+AJ-01449,E05,2024-03-20,2024-03-30,2024-03-23,Coordinación y responsables,Gestión de personas
+AJ-01450,E05,2024-03-24,2024-04-03,2024-03-29,Accesibilidad digital,Tecnología
+AJ-01451,E05,2024-03-10,2024-03-20,2024-03-24,Información/documentación,Gestoría de inclusión
+AJ-01452,E05,2024-03-10,2024-03-20,2024-04-16,Accesibilidad física,Infraestructura
+AJ-01453,E05,2024-03-30,2024-04-09,2024-04-26,Proveedores y compras,Abastecimiento
+AJ-01454,E05,2024-04-11,2024-04-21,2024-04-14,Coordinación y responsables,Gestión de personas
+AJ-01455,E05,2024-04-17,2024-04-27,2024-04-27,Accesibilidad física,Infraestructura
+AJ-01456,E05,2024-04-13,2024-04-23,2024-04-23,Coordinación y responsables,Gestión de personas
+AJ-01457,E05,2024-05-02,2024-05-12,2024-05-07,Información/documentación,Gestoría de inclusión
+AJ-01458,E05,2024-05-28,2024-06-07,2024-06-09,Coordinación y responsables,Gestión de personas
+AJ-01459,E05,2024-05-14,2024-05-24,2024-05-23,Coordinación y responsables,Gestión de personas
+AJ-01460,E05,2024-05-04,2024-05-14,2024-05-15,Coordinación y responsables,Gestión de personas
+AJ-01461,E05,2024-05-20,2024-05-30,2024-05-25,Coordinación y responsables,Gestión de personas
+AJ-01462,E05,2024-06-08,2024-06-18,2024-06-24,Coordinación y responsables,Gestión de personas
+AJ-01463,E05,2024-06-10,2024-06-20,2024-06-14,Información/documentación,Gestoría de inclusión
+AJ-01464,E05,2024-07-25,2024-08-04,2024-08-24,Proveedores y compras,Abastecimiento
+AJ-01465,E05,2024-07-22,2024-08-01,2024-07-26,Información/documentación,Gestoría de inclusión
+AJ-01466,E05,2024-07-17,2024-07-27,2024-08-09,Proveedores y compras,Abastecimiento
+AJ-01467,E05,2024-07-11,2024-07-21,2024-07-15,Accesibilidad digital,Tecnología
+AJ-01468,E05,2024-07-13,2024-07-23,2024-07-18,Coordinación y responsables,Gestión de personas
+AJ-01469,E05,2024-07-03,2024-07-13,2024-07-09,Coordinación y responsables,Gestión de personas
+AJ-01470,E05,2024-07-10,2024-07-20,2024-08-12,Accesibilidad física,Infraestructura
+AJ-01471,E05,2024-07-22,2024-08-01,2024-07-28,Información/documentación,Gestoría de inclusión
+AJ-01472,E05,2024-08-25,2024-09-04,2024-09-21,Información/documentación,Gestoría de inclusión
+AJ-01473,E05,2024-08-28,2024-09-07,2024-08-30,Coordinación y responsables,Gestión de personas
+AJ-01474,E05,2024-08-09,2024-08-19,2024-08-14,Coordinación y responsables,Gestión de personas
+AJ-01475,E05,2024-08-02,2024-08-12,2024-08-08,Coordinación y responsables,Gestión de personas
+AJ-01476,E05,2024-08-14,2024-08-24,2024-08-30,Información/documentación,Gestoría de inclusión
+AJ-01477,E05,2024-08-22,2024-09-01,2024-09-10,Información/documentación,Gestoría de inclusión
+AJ-01478,E05,2024-09-05,2024-09-15,2024-09-19,Accesibilidad digital,Tecnología
+AJ-01479,E05,2024-09-02,2024-09-12,2024-09-11,Proveedores y compras,Abastecimiento
+AJ-01480,E05,2024-09-14,2024-09-24,2024-09-27,Proveedores y compras,Abastecimiento
+AJ-01481,E05,2024-09-23,2024-10-03,2024-10-04,Coordinación y responsables,Gestión de personas
+AJ-01482,E05,2024-09-27,2024-10-07,2024-10-04,Accesibilidad física,Infraestructura
+AJ-01483,E05,2024-10-11,2024-10-21,2024-10-28,Coordinación y responsables,Gestión de personas
+AJ-01484,E05,2024-10-02,2024-10-12,2024-10-22,Información/documentación,Gestoría de inclusión
+AJ-01485,E05,2024-10-15,2024-10-25,2024-10-19,Información/documentación,Gestoría de inclusión
+AJ-01486,E05,2024-10-02,2024-10-12,2024-10-23,Información/documentación,Gestoría de inclusión
+AJ-01487,E05,2024-10-18,2024-10-28,2024-10-24,Información/documentación,Gestoría de inclusión
+AJ-01488,E05,2024-10-21,2024-10-31,2024-10-27,Coordinación y responsables,Gestión de personas
+AJ-01489,E05,2024-10-24,2024-11-03,2024-10-31,Información/documentación,Gestoría de inclusión
+AJ-01490,E05,2024-11-14,2024-11-24,2024-12-06,Accesibilidad física,Infraestructura
+AJ-01491,E05,2024-11-19,2024-11-29,2024-12-15,Información/documentación,Gestoría de inclusión
+AJ-01492,E05,2024-11-01,2024-11-11,2024-11-08,Coordinación y responsables,Gestión de personas
+AJ-01493,E05,2024-11-18,2024-11-28,2024-11-24,Información/documentación,Gestoría de inclusión
+AJ-01494,E05,2024-11-09,2024-11-19,2024-12-22,Proveedores y compras,Abastecimiento
+AJ-01495,E05,2024-12-19,2024-12-29,2024-12-24,Coordinación y responsables,Gestión de personas
+AJ-01496,E05,2024-12-13,2024-12-23,2024-12-17,Accesibilidad física,Infraestructura
+AJ-01497,E05,2024-12-24,2025-01-03,2025-01-03,Accesibilidad física,Infraestructura
+AJ-01498,E05,2024-12-29,2025-01-08,2025-01-05,Accesibilidad física,Infraestructura
+AJ-01499,E05,2024-12-26,2025-01-05,2025-01-07,Coordinación y responsables,Gestión de personas
+AJ-01500,E05,2024-12-22,2025-01-01,2024-12-28,Accesibilidad física,Infraestructura
+AJ-01501,E05,2024-12-21,2024-12-31,2024-12-29,Proveedores y compras,Abastecimiento
+AJ-01502,E05,2025-01-06,2025-01-16,2025-01-15,Información/documentación,Gestoría de inclusión
+AJ-01503,E05,2025-01-22,2025-02-01,2025-01-26,Proveedores y compras,Abastecimiento
+AJ-01504,E05,2025-01-30,2025-02-09,2025-02-05,Información/documentación,Gestoría de inclusión
+AJ-01505,E05,2025-01-27,2025-02-06,2025-02-14,Coordinación y responsables,Gestión de personas
+AJ-01506,E05,2025-02-24,2025-03-06,2025-03-05,Información/documentación,Gestoría de inclusión
+AJ-01507,E05,2025-02-24,2025-03-06,2025-03-11,Accesibilidad digital,Tecnología
+AJ-01508,E05,2025-02-25,2025-03-07,2025-03-06,Coordinación y responsables,Gestión de personas
+AJ-01509,E05,2025-02-08,2025-02-18,2025-02-22,Coordinación y responsables,Gestión de personas
+AJ-01510,E05,2025-02-01,2025-02-11,2025-02-08,Coordinación y responsables,Gestión de personas
+AJ-01511,E05,2025-02-18,2025-02-28,2025-02-25,Coordinación y responsables,Gestión de personas
+AJ-01512,E05,2025-03-31,2025-04-10,2025-04-13,Proveedores y compras,Abastecimiento
+AJ-01513,E05,2025-03-03,2025-03-13,2025-03-12,Información/documentación,Gestoría de inclusión
+AJ-01514,E05,2025-04-07,2025-04-17,2025-04-21,Accesibilidad digital,Tecnología
+AJ-01515,E05,2025-04-22,2025-05-02,2025-04-23,Coordinación y responsables,Gestión de personas
+AJ-01516,E05,2025-04-28,2025-05-08,2025-05-16,Coordinación y responsables,Gestión de personas
+AJ-01517,E05,2025-05-03,2025-05-13,2025-05-08,Coordinación y responsables,Gestión de personas
+AJ-01518,E05,2025-05-13,2025-05-23,2025-05-31,Información/documentación,Gestoría de inclusión
+AJ-01519,E05,2025-05-18,2025-05-28,2025-06-05,Información/documentación,Gestoría de inclusión
+AJ-01520,E05,2025-05-15,2025-05-25,2025-06-12,Información/documentación,Gestoría de inclusión
+AJ-01521,E05,2025-06-03,2025-06-13,2025-06-12,Accesibilidad digital,Tecnología
+AJ-01522,E05,2025-06-06,2025-06-16,2025-06-14,Accesibilidad física,Infraestructura
+AJ-01523,E05,2025-06-15,2025-06-25,2025-06-22,Información/documentación,Gestoría de inclusión
+AJ-01524,E05,2025-06-03,2025-06-13,2025-06-12,Accesibilidad física,Infraestructura
+AJ-01525,E05,2025-06-23,2025-07-03,2025-07-05,Accesibilidad física,Infraestructura
+AJ-01526,E05,2025-06-21,2025-07-01,2025-07-06,Coordinación y responsables,Gestión de personas
+AJ-01527,E05,2025-07-18,2025-07-28,2025-08-06,Accesibilidad física,Infraestructura
+AJ-01528,E05,2025-07-06,2025-07-16,2025-07-15,Información/documentación,Gestoría de inclusión
+AJ-01529,E05,2025-08-08,2025-08-18,2025-08-23,Coordinación y responsables,Gestión de personas
+AJ-01530,E05,2025-08-22,2025-09-01,2025-09-05,Accesibilidad digital,Tecnología
+AJ-01531,E05,2025-09-26,2025-10-06,2025-10-26,Accesibilidad física,Infraestructura
+AJ-01532,E05,2025-09-15,2025-09-25,2025-10-12,Información/documentación,Gestoría de inclusión
+AJ-01533,E05,2025-09-20,2025-09-30,2025-09-28,Coordinación y responsables,Gestión de personas
+AJ-01534,E05,2025-09-27,2025-10-07,2025-10-07,Coordinación y responsables,Gestión de personas
+AJ-01535,E05,2025-10-10,2025-10-20,2025-10-23,Información/documentación,Gestoría de inclusión
+AJ-01536,E05,2025-10-30,2025-11-09,2025-12-19,Coordinación y responsables,Gestión de personas
+AJ-01537,E05,2025-10-02,2025-10-12,2025-10-14,Información/documentación,Gestoría de inclusión
+AJ-01538,E05,2025-10-16,2025-10-26,2025-10-25,Proveedores y compras,Abastecimiento
+AJ-01539,E05,2025-10-28,2025-11-07,2025-11-02,Coordinación y responsables,Gestión de personas
+AJ-01540,E05,2025-10-09,2025-10-19,2025-10-28,Coordinación y responsables,Gestión de personas
+AJ-01541,E05,2025-11-08,2025-11-18,2025-11-16,Información/documentación,Gestoría de inclusión
+AJ-01542,E05,2025-11-28,2025-12-08,2025-12-09,Información/documentación,Gestoría de inclusión
+AJ-01543,E05,2025-11-20,2025-11-30,2025-11-23,Coordinación y responsables,Gestión de personas
+AJ-01544,E05,2025-11-12,2025-11-22,2025-11-21,Coordinación y responsables,Gestión de personas
+AJ-01545,E05,2025-11-27,2025-12-07,2025-12-02,Accesibilidad digital,Tecnología
+AJ-01546,E05,2025-11-07,2025-11-17,2025-11-19,Accesibilidad física,Infraestructura
+AJ-01547,E05,2025-11-21,2025-12-01,2025-12-02,Coordinación y responsables,Gestión de personas
+AJ-01548,E05,2025-12-17,2025-12-27,2025-12-29,Proveedores y compras,Abastecimiento
+AJ-01549,E05,2025-12-17,2025-12-27,2025-12-27,Coordinación y responsables,Gestión de personas
+AJ-01550,E05,2025-12-13,2025-12-23,2025-12-20,Coordinación y responsables,Gestión de personas
+AJ-01551,E05,2025-12-10,2025-12-20,2025-12-14,Coordinación y responsables,Gestión de personas
+AJ-01552,E05,2026-01-21,2026-01-31,2026-01-29,Proveedores y compras,Abastecimiento
+AJ-01553,E05,2026-01-06,2026-01-16,2026-01-18,Accesibilidad física,Infraestructura
+AJ-01554,E05,2026-01-13,2026-01-23,2026-01-23,Proveedores y compras,Abastecimiento
+AJ-01555,E05,2026-01-11,2026-01-21,2026-01-18,Proveedores y compras,Abastecimiento
+AJ-01556,E05,2026-01-27,2026-02-06,2026-02-05,Accesibilidad física,Infraestructura
+AJ-01557,E05,2026-01-19,2026-01-29,2026-01-25,Proveedores y compras,Abastecimiento
+AJ-01558,E05,2026-01-03,2026-01-13,2026-01-08,Proveedores y compras,Abastecimiento
+AJ-01559,E05,2026-02-23,2026-03-05,2026-03-02,Proveedores y compras,Abastecimiento
+AJ-01560,E05,2026-02-17,2026-02-27,2026-03-01,Proveedores y compras,Abastecimiento
+AJ-01561,E05,2026-03-08,2026-03-18,2026-03-15,Accesibilidad física,Infraestructura
+AJ-01562,E05,2026-03-16,2026-03-26,2026-03-18,Coordinación y responsables,Gestión de personas
+AJ-01563,E05,2026-03-04,2026-03-14,2026-03-13,Accesibilidad física,Infraestructura
+AJ-01564,E05,2026-04-07,2026-04-17,2026-04-22,Accesibilidad digital,Tecnología
+AJ-01565,E05,2026-04-15,2026-04-25,2026-04-22,Accesibilidad digital,Tecnología
+AJ-01566,E05,2026-04-05,2026-04-15,2026-04-12,Información/documentación,Gestoría de inclusión
+AJ-01567,E05,2026-05-25,2026-06-04,2026-06-04,Proveedores y compras,Abastecimiento
+AJ-01568,E05,2026-05-28,2026-06-07,2026-06-06,Información/documentación,Gestoría de inclusión
+AJ-01569,E05,2026-06-27,2026-07-07,2026-07-03,Proveedores y compras,Abastecimiento
+AJ-01570,E05,2026-06-07,2026-06-17,2026-06-17,Accesibilidad física,Infraestructura
+AJ-01571,E05,2026-06-29,2026-07-09,2026-07-05,Información/documentación,Gestoría de inclusión
+AJ-01572,E05,2026-07-29,2026-08-08,2026-08-01,Accesibilidad física,Infraestructura
+AJ-01573,E05,2026-07-05,2026-07-15,2026-07-14,Proveedores y compras,Abastecimiento
+AJ-01574,E05,2026-07-11,2026-07-21,2026-08-02,Coordinación y responsables,Gestión de personas
+AJ-01575,E05,2026-07-25,2026-08-04,2026-07-27,Accesibilidad digital,Tecnología
+AJ-01576,E05,2026-07-12,2026-07-22,2026-07-18,Accesibilidad digital,Tecnología
+AJ-01577,E05,2026-07-26,2026-08-05,2026-07-31,Proveedores y compras,Abastecimiento
+AJ-01578,E05,2026-08-18,2026-08-28,2026-08-24,Coordinación y responsables,Gestión de personas
+AJ-01579,E05,2026-08-02,2026-08-12,2026-08-09,Accesibilidad física,Infraestructura
+AJ-01580,E05,2026-08-15,2026-08-25,2026-08-22,Proveedores y compras,Abastecimiento
+AJ-01581,E05,2026-08-29,2026-09-08,2026-09-07,Coordinación y responsables,Gestión de personas
+AJ-01582,E05,2026-08-28,2026-09-07,2026-09-02,Accesibilidad digital,Tecnología
+AJ-01583,E05,2026-09-30,2026-10-10,2026-10-08,Información/documentación,Gestoría de inclusión
+AJ-01584,E05,2026-09-05,2026-09-15,2026-09-11,Accesibilidad digital,Tecnología
+AJ-01585,E05,2026-09-22,2026-10-02,2026-09-27,Accesibilidad física,Infraestructura
+AJ-01586,E05,2026-09-28,2026-10-08,2026-10-07,Proveedores y compras,Abastecimiento
+AJ-01587,E05,2026-10-20,2026-10-30,2026-10-27,Accesibilidad digital,Tecnología
+AJ-01588,E05,2026-10-30,2026-11-09,2026-11-07,Información/documentación,Gestoría de inclusión
+AJ-01589,E05,2026-10-20,2026-10-30,2026-10-27,Coordinación y responsables,Gestión de personas
+AJ-01590,E05,2026-10-07,2026-10-17,2026-10-10,Coordinación y responsables,Gestión de personas
+AJ-01591,E05,2026-10-22,2026-11-01,2026-10-30,Proveedores y compras,Abastecimiento
+AJ-01592,E05,2026-10-24,2026-11-03,2026-10-28,Proveedores y compras,Abastecimiento
+AJ-01593,E05,2026-10-05,2026-10-15,2026-11-02,Accesibilidad digital,Tecnología
+AJ-01594,E05,2026-10-22,2026-11-01,2026-10-27,Accesibilidad digital,Tecnología
+AJ-01595,E05,2026-11-08,2026-11-18,2026-11-10,Coordinación y responsables,Gestión de personas
+AJ-01596,E05,2026-11-23,2026-12-03,2026-12-01,Accesibilidad física,Infraestructura
+AJ-01597,E05,2026-12-26,2027-01-05,2026-12-30,Coordinación y responsables,Gestión de personas
+AJ-01598,E05,2026-12-29,2027-01-08,,Información/documentación,Gestoría de inclusión
+AJ-01599,E05,2026-12-05,2026-12-15,2026-12-07,Accesibilidad digital,Tecnología
+AJ-01600,E05,2026-12-26,2027-01-05,,Información/documentación,Gestoría de inclusión
+AJ-01601,E04,2026-12-14,2026-12-24,,Accesibilidad física,Infraestructura

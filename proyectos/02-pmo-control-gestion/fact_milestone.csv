@@ -1,0 +1,385 @@
+milestone_id,project_id,program,milestone,weight,baseline_month,actual_month_observed
+PR-001-H1,PR-001,P01,Diseño aprobado,0.2,2023-02,2023-03
+PR-001-H2,PR-001,P01,Adquisiciones liberadas,0.5,2023-04,2023-04
+PR-001-H3,PR-001,P01,Puesta en marcha,0.85,2023-06,2023-07
+PR-001-H4,PR-001,P01,Entrega y cierre,1.0,2023-07,2023-08
+PR-002-H1,PR-002,P02,Diseño aprobado,0.2,2023-04,2023-04
+PR-002-H2,PR-002,P02,Adquisiciones liberadas,0.5,2023-06,2023-06
+PR-002-H3,PR-002,P02,Puesta en marcha,0.85,2023-10,2023-10
+PR-002-H4,PR-002,P02,Entrega y cierre,1.0,2023-12,2023-12
+PR-003-H1,PR-003,P03,Diseño aprobado,0.2,2023-04,2023-04
+PR-003-H2,PR-003,P03,Adquisiciones liberadas,0.5,2023-06,2023-06
+PR-003-H3,PR-003,P03,Puesta en marcha,0.85,2023-09,2023-09
+PR-003-H4,PR-003,P03,Entrega y cierre,1.0,2023-10,2023-11
+PR-004-H1,PR-004,P04,Diseño aprobado,0.2,2023-05,2023-04
+PR-004-H2,PR-004,P04,Adquisiciones liberadas,0.5,2023-07,2023-07
+PR-004-H3,PR-004,P04,Puesta en marcha,0.85,2023-11,2023-10
+PR-004-H4,PR-004,P04,Entrega y cierre,1.0,2024-01,2023-12
+PR-005-H1,PR-005,P05,Diseño aprobado,0.2,2023-05,2023-05
+PR-005-H2,PR-005,P05,Adquisiciones liberadas,0.5,2023-08,2023-07
+PR-005-H3,PR-005,P05,Puesta en marcha,0.85,2023-11,2023-10
+PR-005-H4,PR-005,P05,Entrega y cierre,1.0,2024-01,2023-12
+PR-006-H1,PR-006,P01,Diseño aprobado,0.2,2023-04,2023-04
+PR-006-H2,PR-006,P01,Adquisiciones liberadas,0.5,2023-05,2023-05
+PR-006-H3,PR-006,P01,Puesta en marcha,0.85,2023-07,2023-07
+PR-006-H4,PR-006,P01,Entrega y cierre,1.0,2023-08,2023-08
+PR-007-H1,PR-007,P02,Diseño aprobado,0.2,2023-07,2023-07
+PR-007-H2,PR-007,P02,Adquisiciones liberadas,0.5,2023-09,2023-10
+PR-007-H3,PR-007,P02,Puesta en marcha,0.85,2024-01,2024-02
+PR-007-H4,PR-007,P02,Entrega y cierre,1.0,2024-03,2024-04
+PR-008-H1,PR-008,P03,Diseño aprobado,0.2,2023-05,2023-06
+PR-008-H2,PR-008,P03,Adquisiciones liberadas,0.5,2023-07,2023-08
+PR-008-H3,PR-008,P03,Puesta en marcha,0.85,2023-09,2023-11
+PR-008-H4,PR-008,P03,Entrega y cierre,1.0,2023-10,2023-12
+PR-009-H1,PR-009,P04,Diseño aprobado,0.2,2023-08,2023-08
+PR-009-H2,PR-009,P04,Adquisiciones liberadas,0.5,2023-11,2023-11
+PR-009-H3,PR-009,P04,Puesta en marcha,0.85,2024-03,2024-04
+PR-009-H4,PR-009,P04,Entrega y cierre,1.0,2024-05,2024-06
+PR-010-H1,PR-010,P05,Diseño aprobado,0.2,2023-06,2023-07
+PR-010-H2,PR-010,P05,Adquisiciones liberadas,0.5,2023-07,2023-08
+PR-010-H3,PR-010,P05,Puesta en marcha,0.85,2023-09,2023-11
+PR-010-H4,PR-010,P05,Entrega y cierre,1.0,2023-10,2023-12
+PR-011-H1,PR-011,P01,Diseño aprobado,0.2,2023-08,2023-08
+PR-011-H2,PR-011,P01,Adquisiciones liberadas,0.5,2023-09,2023-11
+PR-011-H3,PR-011,P01,Puesta en marcha,0.85,2023-12,2024-02
+PR-011-H4,PR-011,P01,Entrega y cierre,1.0,2024-01,2024-04
+PR-012-H1,PR-012,P02,Diseño aprobado,0.2,2023-09,2023-09
+PR-012-H2,PR-012,P02,Adquisiciones liberadas,0.5,2023-11,2023-12
+PR-012-H3,PR-012,P02,Puesta en marcha,0.85,2024-03,2024-04
+PR-012-H4,PR-012,P02,Entrega y cierre,1.0,2024-05,2024-06
+PR-013-H1,PR-013,P03,Diseño aprobado,0.2,2023-08,2023-08
+PR-013-H2,PR-013,P03,Adquisiciones liberadas,0.5,2023-09,2023-09
+PR-013-H3,PR-013,P03,Puesta en marcha,0.85,2023-11,2023-11
+PR-013-H4,PR-013,P03,Entrega y cierre,1.0,2023-12,2023-12
+PR-014-H1,PR-014,P04,Diseño aprobado,0.2,2023-09,2023-10
+PR-014-H2,PR-014,P04,Adquisiciones liberadas,0.5,2023-11,2023-12
+PR-014-H3,PR-014,P04,Puesta en marcha,0.85,2024-02,2024-04
+PR-014-H4,PR-014,P04,Entrega y cierre,1.0,2024-03,2024-06
+PR-015-H1,PR-015,P05,Diseño aprobado,0.2,2023-11,2023-10
+PR-015-H2,PR-015,P05,Adquisiciones liberadas,0.5,2024-02,2023-12
+PR-015-H3,PR-015,P05,Puesta en marcha,0.85,2024-06,2024-03
+PR-015-H4,PR-015,P05,Entrega y cierre,1.0,2024-08,2024-04
+PR-016-H1,PR-016,P01,Diseño aprobado,0.2,2023-10,2023-09
+PR-016-H2,PR-016,P01,Adquisiciones liberadas,0.5,2023-12,2023-11
+PR-016-H3,PR-016,P01,Puesta en marcha,0.85,2024-03,2024-01
+PR-016-H4,PR-016,P01,Entrega y cierre,1.0,2024-05,2024-02
+PR-017-H1,PR-017,P02,Diseño aprobado,0.2,2023-11,2023-11
+PR-017-H2,PR-017,P02,Adquisiciones liberadas,0.5,2024-02,2023-12
+PR-017-H3,PR-017,P02,Puesta en marcha,0.85,2024-05,2024-03
+PR-017-H4,PR-017,P02,Entrega y cierre,1.0,2024-07,2024-04
+PR-018-H1,PR-018,P03,Diseño aprobado,0.2,2023-12,2023-11
+PR-018-H2,PR-018,P03,Adquisiciones liberadas,0.5,2024-02,2024-01
+PR-018-H3,PR-018,P03,Puesta en marcha,0.85,2024-06,2024-04
+PR-018-H4,PR-018,P03,Entrega y cierre,1.0,2024-08,2024-06
+PR-019-H1,PR-019,P04,Diseño aprobado,0.2,2023-12,2023-12
+PR-019-H2,PR-019,P04,Adquisiciones liberadas,0.5,2024-03,2024-02
+PR-019-H3,PR-019,P04,Puesta en marcha,0.85,2024-06,2024-05
+PR-019-H4,PR-019,P04,Entrega y cierre,1.0,2024-08,2024-07
+PR-020-H1,PR-020,P05,Diseño aprobado,0.2,2023-12,2023-12
+PR-020-H2,PR-020,P05,Adquisiciones liberadas,0.5,2024-01,2024-02
+PR-020-H3,PR-020,P05,Puesta en marcha,0.85,2024-04,2024-05
+PR-020-H4,PR-020,P05,Entrega y cierre,1.0,2024-05,2024-06
+PR-021-H1,PR-021,P01,Diseño aprobado,0.2,2023-12,2023-12
+PR-021-H2,PR-021,P01,Adquisiciones liberadas,0.5,2024-02,2024-01
+PR-021-H3,PR-021,P01,Puesta en marcha,0.85,2024-04,2024-03
+PR-021-H4,PR-021,P01,Entrega y cierre,1.0,2024-05,2024-04
+PR-022-H1,PR-022,P02,Diseño aprobado,0.2,2024-02,2024-02
+PR-022-H2,PR-022,P02,Adquisiciones liberadas,0.5,2024-05,2024-05
+PR-022-H3,PR-022,P02,Puesta en marcha,0.85,2024-09,2024-09
+PR-022-H4,PR-022,P02,Entrega y cierre,1.0,2024-11,2024-11
+PR-023-H1,PR-023,P03,Diseño aprobado,0.2,2024-01,2024-02
+PR-023-H2,PR-023,P03,Adquisiciones liberadas,0.5,2024-03,2024-03
+PR-023-H3,PR-023,P03,Puesta en marcha,0.85,2024-05,2024-06
+PR-023-H4,PR-023,P03,Entrega y cierre,1.0,2024-06,2024-07
+PR-024-H1,PR-024,P04,Diseño aprobado,0.2,2024-02,2024-02
+PR-024-H2,PR-024,P04,Adquisiciones liberadas,0.5,2024-05,2024-05
+PR-024-H3,PR-024,P04,Puesta en marcha,0.85,2024-08,2024-08
+PR-024-H4,PR-024,P04,Entrega y cierre,1.0,2024-10,2024-10
+PR-025-H1,PR-025,P05,Diseño aprobado,0.2,2024-04,2024-05
+PR-025-H2,PR-025,P05,Adquisiciones liberadas,0.5,2024-07,2024-08
+PR-025-H3,PR-025,P05,Puesta en marcha,0.85,2024-11,2025-01
+PR-025-H4,PR-025,P05,Entrega y cierre,1.0,2025-01,2025-04
+PR-026-H1,PR-026,P01,Diseño aprobado,0.2,2024-03,2024-04
+PR-026-H2,PR-026,P01,Adquisiciones liberadas,0.5,2024-05,2024-07
+PR-026-H3,PR-026,P01,Puesta en marcha,0.85,2024-08,2024-11
+PR-026-H4,PR-026,P01,Entrega y cierre,1.0,2024-10,2025-01
+PR-027-H1,PR-027,P02,Diseño aprobado,0.2,2024-05,2024-05
+PR-027-H2,PR-027,P02,Adquisiciones liberadas,0.5,2024-07,2024-09
+PR-027-H3,PR-027,P02,Puesta en marcha,0.85,2024-11,2025-01
+PR-027-H4,PR-027,P02,Entrega y cierre,1.0,2025-01,2025-04
+PR-028-H1,PR-028,P03,Diseño aprobado,0.2,2024-03,2024-03
+PR-028-H2,PR-028,P03,Adquisiciones liberadas,0.5,2024-04,2024-05
+PR-028-H3,PR-028,P03,Puesta en marcha,0.85,2024-06,2024-07
+PR-028-H4,PR-028,P03,Entrega y cierre,1.0,2024-07,2024-08
+PR-029-H1,PR-029,P04,Diseño aprobado,0.2,2024-06,2024-06
+PR-029-H2,PR-029,P04,Adquisiciones liberadas,0.5,2024-09,2024-08
+PR-029-H3,PR-029,P04,Puesta en marcha,0.85,2025-01,2024-12
+PR-029-H4,PR-029,P04,Entrega y cierre,1.0,2025-03,2025-02
+PR-030-H1,PR-030,P05,Diseño aprobado,0.2,2024-05,2024-06
+PR-030-H2,PR-030,P05,Adquisiciones liberadas,0.5,2024-07,2024-10
+PR-030-H3,PR-030,P05,Puesta en marcha,0.85,2024-10,2025-02
+PR-030-H4,PR-030,P05,Entrega y cierre,1.0,2024-12,2025-05
+PR-031-H1,PR-031,P01,Diseño aprobado,0.2,2024-06,2024-07
+PR-031-H2,PR-031,P01,Adquisiciones liberadas,0.5,2024-08,2024-09
+PR-031-H3,PR-031,P01,Puesta en marcha,0.85,2024-11,2025-01
+PR-031-H4,PR-031,P01,Entrega y cierre,1.0,2025-01,2025-03
+PR-032-H1,PR-032,P02,Diseño aprobado,0.2,2024-07,2024-08
+PR-032-H2,PR-032,P02,Adquisiciones liberadas,0.5,2024-10,2024-12
+PR-032-H3,PR-032,P02,Puesta en marcha,0.85,2025-02,2025-05
+PR-032-H4,PR-032,P02,Entrega y cierre,1.0,2025-04,2025-08
+PR-033-H1,PR-033,P03,Diseño aprobado,0.2,2024-08,2024-08
+PR-033-H2,PR-033,P03,Adquisiciones liberadas,0.5,2024-11,2024-10
+PR-033-H3,PR-033,P03,Puesta en marcha,0.85,2025-03,2025-02
+PR-033-H4,PR-033,P03,Entrega y cierre,1.0,2025-05,2025-04
+PR-034-H1,PR-034,P04,Diseño aprobado,0.2,2024-08,2024-06
+PR-034-H2,PR-034,P04,Adquisiciones liberadas,0.5,2024-10,2024-08
+PR-034-H3,PR-034,P04,Puesta en marcha,0.85,2025-02,2024-10
+PR-034-H4,PR-034,P04,Entrega y cierre,1.0,2025-04,2024-11
+PR-035-H1,PR-035,P05,Diseño aprobado,0.2,2024-09,2024-10
+PR-035-H2,PR-035,P05,Adquisiciones liberadas,0.5,2024-12,2025-02
+PR-035-H3,PR-035,P05,Puesta en marcha,0.85,2025-04,2025-08
+PR-035-H4,PR-035,P05,Entrega y cierre,1.0,2025-06,2025-11
+PR-036-H1,PR-036,P01,Diseño aprobado,0.2,2024-08,2024-08
+PR-036-H2,PR-036,P01,Adquisiciones liberadas,0.5,2024-09,2024-10
+PR-036-H3,PR-036,P01,Puesta en marcha,0.85,2024-12,2025-01
+PR-036-H4,PR-036,P01,Entrega y cierre,1.0,2025-01,2025-02
+PR-037-H1,PR-037,P02,Diseño aprobado,0.2,2024-09,2024-10
+PR-037-H2,PR-037,P02,Adquisiciones liberadas,0.5,2024-12,2024-12
+PR-037-H3,PR-037,P02,Puesta en marcha,0.85,2025-03,2025-04
+PR-037-H4,PR-037,P02,Entrega y cierre,1.0,2025-05,2025-06
+PR-038-H1,PR-038,P03,Diseño aprobado,0.2,2024-09,2024-09
+PR-038-H2,PR-038,P03,Adquisiciones liberadas,0.5,2024-11,2024-11
+PR-038-H3,PR-038,P03,Puesta en marcha,0.85,2025-02,2025-02
+PR-038-H4,PR-038,P03,Entrega y cierre,1.0,2025-03,2025-04
+PR-039-H1,PR-039,P04,Diseño aprobado,0.2,2024-10,2024-10
+PR-039-H2,PR-039,P04,Adquisiciones liberadas,0.5,2024-12,2024-12
+PR-039-H3,PR-039,P04,Puesta en marcha,0.85,2025-03,2025-03
+PR-039-H4,PR-039,P04,Entrega y cierre,1.0,2025-05,2025-05
+PR-040-H1,PR-040,P05,Diseño aprobado,0.2,2024-10,2024-09
+PR-040-H2,PR-040,P05,Adquisiciones liberadas,0.5,2024-12,2024-11
+PR-040-H3,PR-040,P05,Puesta en marcha,0.85,2025-03,2025-01
+PR-040-H4,PR-040,P05,Entrega y cierre,1.0,2025-04,2025-02
+PR-041-H1,PR-041,P01,Diseño aprobado,0.2,2024-12,2024-11
+PR-041-H2,PR-041,P01,Adquisiciones liberadas,0.5,2025-02,2024-12
+PR-041-H3,PR-041,P01,Puesta en marcha,0.85,2025-06,2025-03
+PR-041-H4,PR-041,P01,Entrega y cierre,1.0,2025-08,2025-04
+PR-042-H1,PR-042,P02,Diseño aprobado,0.2,2024-11,2024-11
+PR-042-H2,PR-042,P02,Adquisiciones liberadas,0.5,2025-02,2025-02
+PR-042-H3,PR-042,P02,Puesta en marcha,0.85,2025-05,2025-05
+PR-042-H4,PR-042,P02,Entrega y cierre,1.0,2025-07,2025-07
+PR-043-H1,PR-043,P03,Diseño aprobado,0.2,2024-12,2024-12
+PR-043-H2,PR-043,P03,Adquisiciones liberadas,0.5,2025-03,2025-03
+PR-043-H3,PR-043,P03,Puesta en marcha,0.85,2025-06,2025-06
+PR-043-H4,PR-043,P03,Entrega y cierre,1.0,2025-08,2025-08
+PR-044-H1,PR-044,P04,Diseño aprobado,0.2,2024-12,2025-01
+PR-044-H2,PR-044,P04,Adquisiciones liberadas,0.5,2025-02,2025-04
+PR-044-H3,PR-044,P04,Puesta en marcha,0.85,2025-05,2025-08
+PR-044-H4,PR-044,P04,Entrega y cierre,1.0,2025-07,2025-10
+PR-045-H1,PR-045,P05,Diseño aprobado,0.2,2025-02,2025-02
+PR-045-H2,PR-045,P05,Adquisiciones liberadas,0.5,2025-05,2025-04
+PR-045-H3,PR-045,P05,Puesta en marcha,0.85,2025-09,2025-08
+PR-045-H4,PR-045,P05,Entrega y cierre,1.0,2025-11,2025-10
+PR-046-H1,PR-046,P01,Diseño aprobado,0.2,2025-02,2025-01
+PR-046-H2,PR-046,P01,Adquisiciones liberadas,0.5,2025-05,2025-04
+PR-046-H3,PR-046,P01,Puesta en marcha,0.85,2025-09,2025-07
+PR-046-H4,PR-046,P01,Entrega y cierre,1.0,2025-11,2025-09
+PR-047-H1,PR-047,P02,Diseño aprobado,0.2,2025-01,2025-01
+PR-047-H2,PR-047,P02,Adquisiciones liberadas,0.5,2025-02,2025-03
+PR-047-H3,PR-047,P02,Puesta en marcha,0.85,2025-04,2025-05
+PR-047-H4,PR-047,P02,Entrega y cierre,1.0,2025-05,2025-06
+PR-048-H1,PR-048,P03,Diseño aprobado,0.2,2025-02,2025-03
+PR-048-H2,PR-048,P03,Adquisiciones liberadas,0.5,2025-05,2025-06
+PR-048-H3,PR-048,P03,Puesta en marcha,0.85,2025-08,2025-11
+PR-048-H4,PR-048,P03,Entrega y cierre,1.0,2025-10,2026-01
+PR-049-H1,PR-049,P04,Diseño aprobado,0.2,2025-03,2025-04
+PR-049-H2,PR-049,P04,Adquisiciones liberadas,0.5,2025-05,2025-06
+PR-049-H3,PR-049,P04,Puesta en marcha,0.85,2025-08,2025-10
+PR-049-H4,PR-049,P04,Entrega y cierre,1.0,2025-10,2025-12
+PR-050-H1,PR-050,P05,Diseño aprobado,0.2,2025-04,2025-05
+PR-050-H2,PR-050,P05,Adquisiciones liberadas,0.5,2025-07,2025-09
+PR-050-H3,PR-050,P05,Puesta en marcha,0.85,2025-11,2026-03
+PR-050-H4,PR-050,P05,Entrega y cierre,1.0,2026-01,2026-06
+PR-051-H1,PR-051,P01,Diseño aprobado,0.2,2025-04,2025-05
+PR-051-H2,PR-051,P01,Adquisiciones liberadas,0.5,2025-07,2025-08
+PR-051-H3,PR-051,P01,Puesta en marcha,0.85,2025-10,2025-12
+PR-051-H4,PR-051,P01,Entrega y cierre,1.0,2025-12,2026-02
+PR-052-H1,PR-052,P02,Diseño aprobado,0.2,2025-03,2025-04
+PR-052-H2,PR-052,P02,Adquisiciones liberadas,0.5,2025-05,2025-05
+PR-052-H3,PR-052,P02,Puesta en marcha,0.85,2025-07,2025-08
+PR-052-H4,PR-052,P02,Entrega y cierre,1.0,2025-08,2025-09
+PR-053-H1,PR-053,P03,Diseño aprobado,0.2,2025-06,2025-07
+PR-053-H2,PR-053,P03,Adquisiciones liberadas,0.5,2025-09,2025-11
+PR-053-H3,PR-053,P03,Puesta en marcha,0.85,2026-01,2026-04
+PR-053-H4,PR-053,P03,Entrega y cierre,1.0,2026-03,2026-07
+PR-054-H1,PR-054,P04,Diseño aprobado,0.2,2025-05,2025-05
+PR-054-H2,PR-054,P04,Adquisiciones liberadas,0.5,2025-06,2025-06
+PR-054-H3,PR-054,P04,Puesta en marcha,0.85,2025-09,2025-09
+PR-054-H4,PR-054,P04,Entrega y cierre,1.0,2025-10,2025-10
+PR-055-H1,PR-055,P05,Diseño aprobado,0.2,2025-06,2025-06
+PR-055-H2,PR-055,P05,Adquisiciones liberadas,0.5,2025-09,2025-08
+PR-055-H3,PR-055,P05,Puesta en marcha,0.85,2025-12,2025-11
+PR-055-H4,PR-055,P05,Entrega y cierre,1.0,2026-02,2025-12
+PR-056-H1,PR-056,P01,Diseño aprobado,0.2,2025-06,2025-06
+PR-056-H2,PR-056,P01,Adquisiciones liberadas,0.5,2025-07,2025-08
+PR-056-H3,PR-056,P01,Puesta en marcha,0.85,2025-10,2025-11
+PR-056-H4,PR-056,P01,Entrega y cierre,1.0,2025-11,2025-12
+PR-057-H1,PR-057,P02,Diseño aprobado,0.2,2025-08,2025-08
+PR-057-H2,PR-057,P02,Adquisiciones liberadas,0.5,2025-10,2025-10
+PR-057-H3,PR-057,P02,Puesta en marcha,0.85,2026-02,2026-02
+PR-057-H4,PR-057,P02,Entrega y cierre,1.0,2026-04,2026-04
+PR-058-H1,PR-058,P03,Diseño aprobado,0.2,2025-07,2025-07
+PR-058-H2,PR-058,P03,Adquisiciones liberadas,0.5,2025-09,2025-10
+PR-058-H3,PR-058,P03,Puesta en marcha,0.85,2025-12,2026-01
+PR-058-H4,PR-058,P03,Entrega y cierre,1.0,2026-02,2026-03
+PR-059-H1,PR-059,P04,Diseño aprobado,0.2,2025-09,2025-09
+PR-059-H2,PR-059,P04,Adquisiciones liberadas,0.5,2025-11,2025-12
+PR-059-H3,PR-059,P04,Puesta en marcha,0.85,2026-03,2026-05
+PR-059-H4,PR-059,P04,Entrega y cierre,1.0,2026-05,2026-07
+PR-060-H1,PR-060,P05,Diseño aprobado,0.2,2025-08,2025-08
+PR-060-H2,PR-060,P05,Adquisiciones liberadas,0.5,2025-10,2025-10
+PR-060-H3,PR-060,P05,Puesta en marcha,0.85,2026-01,2026-01
+PR-060-H4,PR-060,P05,Entrega y cierre,1.0,2026-03,2026-03
+PR-061-H1,PR-061,P01,Diseño aprobado,0.2,2025-08,2025-09
+PR-061-H2,PR-061,P01,Adquisiciones liberadas,0.5,2025-10,2025-11
+PR-061-H3,PR-061,P01,Puesta en marcha,0.85,2025-12,2026-02
+PR-061-H4,PR-061,P01,Entrega y cierre,1.0,2026-01,2026-03
+PR-062-H1,PR-062,P02,Diseño aprobado,0.2,2025-08,2025-08
+PR-062-H2,PR-062,P02,Adquisiciones liberadas,0.5,2025-09,2025-08
+PR-062-H3,PR-062,P02,Puesta en marcha,0.85,2025-11,2025-10
+PR-062-H4,PR-062,P02,Entrega y cierre,1.0,2025-12,2025-10
+PR-063-H1,PR-063,P03,Diseño aprobado,0.2,2025-09,2025-10
+PR-063-H2,PR-063,P03,Adquisiciones liberadas,0.5,2025-11,2025-11
+PR-063-H3,PR-063,P03,Puesta en marcha,0.85,2026-01,2026-02
+PR-063-H4,PR-063,P03,Entrega y cierre,1.0,2026-02,2026-03
+PR-064-H1,PR-064,P04,Diseño aprobado,0.2,2025-10,2025-10
+PR-064-H2,PR-064,P04,Adquisiciones liberadas,0.5,2025-12,2025-12
+PR-064-H3,PR-064,P04,Puesta en marcha,0.85,2026-03,2026-03
+PR-064-H4,PR-064,P04,Entrega y cierre,1.0,2026-05,2026-05
+PR-065-H1,PR-065,P05,Diseño aprobado,0.2,2025-11,2025-11
+PR-065-H2,PR-065,P05,Adquisiciones liberadas,0.5,2026-02,2026-02
+PR-065-H3,PR-065,P05,Puesta en marcha,0.85,2026-05,2026-05
+PR-065-H4,PR-065,P05,Entrega y cierre,1.0,2026-07,2026-07
+PR-066-H1,PR-066,P01,Diseño aprobado,0.2,2025-11,2025-12
+PR-066-H2,PR-066,P01,Adquisiciones liberadas,0.5,2025-12,2026-02
+PR-066-H3,PR-066,P01,Puesta en marcha,0.85,2026-03,2026-06
+PR-066-H4,PR-066,P01,Entrega y cierre,1.0,2026-04,2026-08
+PR-067-H1,PR-067,P02,Diseño aprobado,0.2,2025-11,2025-11
+PR-067-H2,PR-067,P02,Adquisiciones liberadas,0.5,2025-12,2026-01
+PR-067-H3,PR-067,P02,Puesta en marcha,0.85,2026-02,2026-03
+PR-067-H4,PR-067,P02,Entrega y cierre,1.0,2026-03,2026-04
+PR-068-H1,PR-068,P03,Diseño aprobado,0.2,2025-12,2025-12
+PR-068-H2,PR-068,P03,Adquisiciones liberadas,0.5,2026-01,2026-02
+PR-068-H3,PR-068,P03,Puesta en marcha,0.85,2026-04,2026-05
+PR-068-H4,PR-068,P03,Entrega y cierre,1.0,2026-05,2026-06
+PR-069-H1,PR-069,P04,Diseño aprobado,0.2,2026-02,2026-02
+PR-069-H2,PR-069,P04,Adquisiciones liberadas,0.5,2026-04,2026-06
+PR-069-H3,PR-069,P04,Puesta en marcha,0.85,2026-08,2026-10
+PR-069-H4,PR-069,P04,Entrega y cierre,1.0,2026-10,
+PR-070-H1,PR-070,P05,Diseño aprobado,0.2,2026-02,2026-02
+PR-070-H2,PR-070,P05,Adquisiciones liberadas,0.5,2026-05,2026-04
+PR-070-H3,PR-070,P05,Puesta en marcha,0.85,2026-09,2026-08
+PR-070-H4,PR-070,P05,Entrega y cierre,1.0,2026-11,2026-10
+PR-071-H1,PR-071,P01,Diseño aprobado,0.2,2026-03,2026-03
+PR-071-H2,PR-071,P01,Adquisiciones liberadas,0.5,2026-05,2026-06
+PR-071-H3,PR-071,P01,Puesta en marcha,0.85,2026-09,2026-10
+PR-071-H4,PR-071,P01,Entrega y cierre,1.0,2026-11,2026-12
+PR-072-H1,PR-072,P02,Diseño aprobado,0.2,2026-03,2026-04
+PR-072-H2,PR-072,P02,Adquisiciones liberadas,0.5,2026-05,2026-08
+PR-072-H3,PR-072,P02,Puesta en marcha,0.85,2026-09,
+PR-072-H4,PR-072,P02,Entrega y cierre,1.0,2026-11,
+PR-073-H1,PR-073,P03,Diseño aprobado,0.2,2026-04,2026-03
+PR-073-H2,PR-073,P03,Adquisiciones liberadas,0.5,2026-06,2026-05
+PR-073-H3,PR-073,P03,Puesta en marcha,0.85,2026-10,2026-08
+PR-073-H4,PR-073,P03,Entrega y cierre,1.0,2026-12,2026-09
+PR-074-H1,PR-074,P04,Diseño aprobado,0.2,2026-03,2026-03
+PR-074-H2,PR-074,P04,Adquisiciones liberadas,0.5,2026-05,2026-05
+PR-074-H3,PR-074,P04,Puesta en marcha,0.85,2026-08,2026-08
+PR-074-H4,PR-074,P04,Entrega y cierre,1.0,2026-10,2026-10
+PR-075-H1,PR-075,P05,Diseño aprobado,0.2,2026-04,2026-04
+PR-075-H2,PR-075,P05,Adquisiciones liberadas,0.5,2026-06,2026-07
+PR-075-H3,PR-075,P05,Puesta en marcha,0.85,2026-09,2026-10
+PR-075-H4,PR-075,P05,Entrega y cierre,1.0,2026-11,2026-12
+PR-076-H1,PR-076,P01,Diseño aprobado,0.2,2026-04,2026-04
+PR-076-H2,PR-076,P01,Adquisiciones liberadas,0.5,2026-06,2026-06
+PR-076-H3,PR-076,P01,Puesta en marcha,0.85,2026-09,2026-09
+PR-076-H4,PR-076,P01,Entrega y cierre,1.0,2026-10,2026-10
+PR-077-H1,PR-077,P02,Diseño aprobado,0.2,2026-04,2026-04
+PR-077-H2,PR-077,P02,Adquisiciones liberadas,0.5,2026-05,2026-05
+PR-077-H3,PR-077,P02,Puesta en marcha,0.85,2026-07,2026-07
+PR-077-H4,PR-077,P02,Entrega y cierre,1.0,2026-08,2026-08
+PR-078-H1,PR-078,P03,Diseño aprobado,0.2,2026-06,2026-06
+PR-078-H2,PR-078,P03,Adquisiciones liberadas,0.5,2026-08,2026-10
+PR-078-H3,PR-078,P03,Puesta en marcha,0.85,2026-12,
+PR-078-H4,PR-078,P03,Entrega y cierre,1.0,2027-02,
+PR-079-H1,PR-079,P04,Diseño aprobado,0.2,2026-05,2026-06
+PR-079-H2,PR-079,P04,Adquisiciones liberadas,0.5,2026-07,2026-08
+PR-079-H3,PR-079,P04,Puesta en marcha,0.85,2026-09,2026-11
+PR-079-H4,PR-079,P04,Entrega y cierre,1.0,2026-10,
+PR-080-H1,PR-080,P05,Diseño aprobado,0.2,2026-07,2026-07
+PR-080-H2,PR-080,P05,Adquisiciones liberadas,0.5,2026-10,2026-10
+PR-080-H3,PR-080,P05,Puesta en marcha,0.85,2027-02,
+PR-080-H4,PR-080,P05,Entrega y cierre,1.0,2027-04,
+PR-081-H1,PR-081,P01,Diseño aprobado,0.2,2026-08,2026-08
+PR-081-H2,PR-081,P01,Adquisiciones liberadas,0.5,2026-10,2026-11
+PR-081-H3,PR-081,P01,Puesta en marcha,0.85,2027-02,
+PR-081-H4,PR-081,P01,Entrega y cierre,1.0,2027-04,
+PR-082-H1,PR-082,P02,Diseño aprobado,0.2,2026-07,2026-07
+PR-082-H2,PR-082,P02,Adquisiciones liberadas,0.5,2026-09,2026-09
+PR-082-H3,PR-082,P02,Puesta en marcha,0.85,2026-12,2026-12
+PR-082-H4,PR-082,P02,Entrega y cierre,1.0,2027-01,
+PR-083-H1,PR-083,P03,Diseño aprobado,0.2,2026-08,2026-09
+PR-083-H2,PR-083,P03,Adquisiciones liberadas,0.5,2026-10,2026-11
+PR-083-H3,PR-083,P03,Puesta en marcha,0.85,2027-01,
+PR-083-H4,PR-083,P03,Entrega y cierre,1.0,2027-03,
+PR-084-H1,PR-084,P04,Diseño aprobado,0.2,2026-08,2026-07
+PR-084-H2,PR-084,P04,Adquisiciones liberadas,0.5,2026-10,2026-09
+PR-084-H3,PR-084,P04,Puesta en marcha,0.85,2027-01,2026-11
+PR-084-H4,PR-084,P04,Entrega y cierre,1.0,2027-02,2026-12
+PR-085-H1,PR-085,P05,Diseño aprobado,0.2,2026-10,2026-10
+PR-085-H2,PR-085,P05,Adquisiciones liberadas,0.5,2026-12,
+PR-085-H3,PR-085,P05,Puesta en marcha,0.85,2027-04,
+PR-085-H4,PR-085,P05,Entrega y cierre,1.0,2027-06,
+PR-086-H1,PR-086,P01,Diseño aprobado,0.2,2026-10,2026-10
+PR-086-H2,PR-086,P01,Adquisiciones liberadas,0.5,2027-01,
+PR-086-H3,PR-086,P01,Puesta en marcha,0.85,2027-05,
+PR-086-H4,PR-086,P01,Entrega y cierre,1.0,2027-07,
+PR-087-H1,PR-087,P02,Diseño aprobado,0.2,2026-09,2026-09
+PR-087-H2,PR-087,P02,Adquisiciones liberadas,0.5,2026-10,2026-11
+PR-087-H3,PR-087,P02,Puesta en marcha,0.85,2026-12,
+PR-087-H4,PR-087,P02,Entrega y cierre,1.0,2027-01,
+PR-088-H1,PR-088,P03,Diseño aprobado,0.2,2026-10,2026-10
+PR-088-H2,PR-088,P03,Adquisiciones liberadas,0.5,2027-01,2026-12
+PR-088-H3,PR-088,P03,Puesta en marcha,0.85,2027-04,
+PR-088-H4,PR-088,P03,Entrega y cierre,1.0,2027-06,
+PR-089-H1,PR-089,P04,Diseño aprobado,0.2,2026-10,2026-10
+PR-089-H2,PR-089,P04,Adquisiciones liberadas,0.5,2026-12,2026-11
+PR-089-H3,PR-089,P04,Puesta en marcha,0.85,2027-02,
+PR-089-H4,PR-089,P04,Entrega y cierre,1.0,2027-03,
+PR-090-H1,PR-090,P05,Diseño aprobado,0.2,2026-11,2026-11
+PR-090-H2,PR-090,P05,Adquisiciones liberadas,0.5,2027-01,
+PR-090-H3,PR-090,P05,Puesta en marcha,0.85,2027-04,
+PR-090-H4,PR-090,P05,Entrega y cierre,1.0,2027-05,
+PR-091-H1,PR-091,P01,Diseño aprobado,0.2,2026-12,2026-12
+PR-091-H2,PR-091,P01,Adquisiciones liberadas,0.5,2027-02,
+PR-091-H3,PR-091,P01,Puesta en marcha,0.85,2027-05,
+PR-091-H4,PR-091,P01,Entrega y cierre,1.0,2027-07,
+PR-092-H1,PR-092,P02,Diseño aprobado,0.2,2026-12,2026-12
+PR-092-H2,PR-092,P02,Adquisiciones liberadas,0.5,2027-03,
+PR-092-H3,PR-092,P02,Puesta en marcha,0.85,2027-06,
+PR-092-H4,PR-092,P02,Entrega y cierre,1.0,2027-08,
+PR-093-H1,PR-093,P03,Diseño aprobado,0.2,2027-02,
+PR-093-H2,PR-093,P03,Adquisiciones liberadas,0.5,2027-05,
+PR-093-H3,PR-093,P03,Puesta en marcha,0.85,2027-09,
+PR-093-H4,PR-093,P03,Entrega y cierre,1.0,2027-11,
+PR-094-H1,PR-094,P04,Diseño aprobado,0.2,2027-02,
+PR-094-H2,PR-094,P04,Adquisiciones liberadas,0.5,2027-05,
+PR-094-H3,PR-094,P04,Puesta en marcha,0.85,2027-09,
+PR-094-H4,PR-094,P04,Entrega y cierre,1.0,2027-11,
+PR-095-H1,PR-095,P05,Diseño aprobado,0.2,2027-02,
+PR-095-H2,PR-095,P05,Adquisiciones liberadas,0.5,2027-04,
+PR-095-H3,PR-095,P05,Puesta en marcha,0.85,2027-07,
+PR-095-H4,PR-095,P05,Entrega y cierre,1.0,2027-08,
+PR-096-H1,PR-096,P01,Diseño aprobado,0.2,2027-02,
+PR-096-H2,PR-096,P01,Adquisiciones liberadas,0.5,2027-04,
+PR-096-H3,PR-096,P01,Puesta en marcha,0.85,2027-07,
+PR-096-H4,PR-096,P01,Entrega y cierre,1.0,2027-08,

@@ -1,0 +1,73 @@
+{
+  "seed": 20261230,
+  "cutoff": "2026-12",
+  "projects": 96,
+  "snapshot_rows": 921,
+  "flow_rows": 961,
+  "risk_rows": 1690,
+  "milestones": 384,
+  "months": 48,
+  "latest": {
+    "bac_clp": 8671000000,
+    "pv_clp": 5223710878,
+    "ev_clp": 5008650877,
+    "ac_clp": 5667313995,
+    "eac_clp": 10095929865,
+    "etc_clp": 4428615870,
+    "vac_clp": -1424929865,
+    "sv_clp": -215060001,
+    "cv_clp": -658663118,
+    "overdue_milestones": 4,
+    "high_risks": 9,
+    "projects": 23,
+    "active": 20,
+    "closed": 3,
+    "cpi": 0.8837786085999281,
+    "spi": 0.9588300336632835,
+    "progress": 0.577632438819052,
+    "plan_progress": 0.6024346532118556,
+    "eac_variance": 0.16433281801406988
+  },
+  "forecast_model": {
+    "train_count": 53,
+    "test_count": 10,
+    "train_max_finish": "2025-12",
+    "test_min_snapshot": "2026-01",
+    "scores": {
+      "ridge": {
+        "mae_ratio": 0.03029434499999999,
+        "rmse_ratio": 0.03764149888892961,
+        "mae_clp": 12959611.047999997
+      },
+      "baseline": {
+        "mae_ratio": 0.025274293999999975,
+        "rmse_ratio": 0.02985863856974759,
+        "mae_clp": 8997458.835999994
+      }
+    },
+    "chosen": "baseline",
+    "range_note": "Cuantiles empíricos 10–90% de residuos del holdout; no intervalo predictivo calibrado."
+  },
+  "forecast_eligible": 11,
+  "checks": {
+    "unique_projects": true,
+    "unique_snapshots": true,
+    "unique_flow": true,
+    "snapshot_bounds": true,
+    "evm_identities": true,
+    "completed_ev_bac": true,
+    "observed_dates": true,
+    "risk_scores": true,
+    "forecast_temporal": true,
+    "sql_python_ledger": true
+  },
+  "files_sha256": {
+    "dim_project.csv": "6e196fc83ae005203642f1b035832550c90da734772d5aaaf65a5d64dc5608ce",
+    "fact_snapshot.csv": "4c7c879944d4ffdc849564d6cb4853ff268a78e7a69fd7fc095ba0a77f32388c",
+    "fact_monthly_flow.csv": "55df39b6d7d51da9196cb4ae09bd1162351f83577afa1361490e7f908692d614",
+    "fact_risk.csv": "46e354b98891f8213bf0b44ffe3b340d2a64ffc814b2e4435ce9c79b0708543a",
+    "fact_milestone.csv": "99967a0de100dbfec3efce7ffc0fe405aa2f0b91111d151214f871561b402d4f",
+    "forecast_backtest.csv": "565c5cfd6f32b1b311cf16e936ef52082a1c7ab964b71ed591260bfa1d3809f2",
+    "forecast_eac.csv": "0ba5f13b6b5e60e4dc5a46d9ec41105c2309dd4d056f53c482df34d5310a7ecf"
+  }
+}

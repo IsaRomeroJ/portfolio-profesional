@@ -1,2 +1,59 @@
-# portfolio-profesional
-Portafolio profesional de casos de estudio ficticios: ingeniería, control de gestión, PMO, Lean Six Sigma y analítica de datos — Isabel Romero.
+# Isabel Romero | Portafolio profesional
+
+Perfil multidisciplinario orientado a ingeniería, control de gestión, excelencia operacional, coordinación de proyectos, People Analytics, Business Intelligence y automatización.
+
+> **Casos de estudio ficticios, con finalidad formativa y demostrativa.** Todos los datos, escenarios, entidades, contratos, indicadores y resultados de los proyectos son sintéticos o simulados para ilustrar metodología y competencias técnicas. No corresponden a empresas, clientes, personas ni intervenciones laborales reales; no contienen información confidencial ni datos personales reales de terceros.
+
+## [Portafolio web — dashboards interactivos](https://isaromeroj.github.io/portfolio-profesional/)
+
+Cuatro líneas de proyecto emblemático, con énfasis en decisiones, evidencia y reproducibilidad.
+
+| Proyecto | Alcance | Estado |
+|---|---|---|
+| 01 · Optimización de un laboratorio minero | DMAIC, ingeniería, control estadístico, DOE, MSA, evaluación económica y BI | Desarrollado |
+| 02 · PMO & Business Intelligence | Gestión de cartera, presupuesto, EVM, planificación CPM, riesgos y predicción; proyecto Power BI nativo | Desarrollado |
+| 03 · Workforce Intelligence | People Analytics, control de dotación, R&S, costos, acreditación y predicción de demanda | Desarrollado |
+| 04 · Inclusion Intelligence | Gestión de inclusión laboral, accesibilidad, DMAIC, gestión de brechas, SQL y BI | Desarrollado |
+
+## 01 · Optimización de un laboratorio minero
+
+Caso integral con 7.176 lotes sintéticos. [Dashboard de gestión](proyectos/01-dmaic-laboratorio-minero/index.html) · [Dashboard avanzado de calidad Six Sigma](proyectos/01-dmaic-laboratorio-minero/quality-bi/index.html) · [Repositorio del proyecto](proyectos/01-dmaic-laboratorio-minero/README.md) · [Informe técnico](proyectos/01-dmaic-laboratorio-minero/docs/Informe_Tecnico_DMAIC.html) · [Notebook](proyectos/01-dmaic-laboratorio-minero/notebooks/Analisis_DMAIC.ipynb).
+
+## 02 · PMO & Business Intelligence
+
+Centro de control integral de 96 proyectos industriales ficticios, agrupados en cinco programas, con 48 meses de datos. Control presupuestario por valor ganado, riesgos e hitos, pronóstico de costo final con prueba cronológica y escenarios de eficiencia.
+
+- [Dashboard compacto PMO](proyectos/02-pmo-control-gestion/index.html) · [Planificación CPM y Gantt](proyectos/02-pmo-control-gestion/planificacion.html) · [Power BI Desktop nativo (PBIX)](proyectos/02-pmo-control-gestion/PMO_Intelligence.pbix) · [Proyecto PBIP editable](proyectos/02-pmo-control-gestion/PMO_PowerBI_Proyecto.zip) · [Metodología avanzada](proyectos/02-pmo-control-gestion/PLANIFICACION.md)
+- [Vista previa del control ejecutivo](proyectos/02-pmo-control-gestion/preview_dashboard.png) · [Riesgos e hitos](proyectos/02-pmo-control-gestion/preview_risk.png) · [Forecast y escenarios](proyectos/02-pmo-control-gestion/preview_forecast.png)
+- [Repositorio del caso PMO](proyectos/02-pmo-control-gestion/README.md) · [Informe técnico](proyectos/02-pmo-control-gestion/INFORME.md) · [Modelo dimensional y medidas DAX](proyectos/02-pmo-control-gestion/MODELO_BI.md)
+- [Python](proyectos/02-pmo-control-gestion/pmo_analytics.py) · [SQL](proyectos/02-pmo-control-gestion/analisis.sql) · [Validación](proyectos/02-pmo-control-gestion/validation.json)
+
+
+## 03 · Workforce Intelligence
+
+Caso integral de control de gestión de personas: seis contratos ficticios, 36 meses, 1.623 solicitudes de vacante y 216 observaciones contrato-mes.
+
+- [Dashboard compacto de gestión](proyectos/03-people-analytics/index.html)
+- [Vista previa del control ejecutivo](proyectos/03-people-analytics/preview_dashboard.png)
+- [Informe técnico, datos y código](proyectos/03-people-analytics/README.md)
+- [Metodología y plan de control](proyectos/03-people-analytics/INFORME.md) · [Modelo dimensional y medidas DAX](proyectos/03-people-analytics/MODELO_BI.md)
+- [Python](proyectos/03-people-analytics/people_analytics.py) · [SQL](proyectos/03-people-analytics/analisis.sql) · [Validación](proyectos/03-people-analytics/validation.json)
+
+## 04 · Inclusion Intelligence
+
+Centro de control de inclusión laboral y mejora continua, con cinco empleadores ficticios, 36 meses y 1.601 solicitudes sintéticas de ajuste. Cuotas de referencia por empleador, análisis DMAIC, seguimiento de barreras, matriz de acciones y escenario hipotético de 2%. No constituye determinación de cumplimiento legal.
+
+- [Dashboard compacto de inclusión](proyectos/04-inclusion-intelligence/index.html)
+- [Vista previa del control ejecutivo](proyectos/04-inclusion-intelligence/preview_dashboard.png) · [Mejora continua](proyectos/04-inclusion-intelligence/preview_dmaic.png) · [Plan de control](proyectos/04-inclusion-intelligence/preview_plan.png)
+- [Repositorio del caso Inclusion Intelligence](proyectos/04-inclusion-intelligence/README.md) · [Informe técnico](proyectos/04-inclusion-intelligence/INFORME.md) · [Modelo dimensional y medidas DAX](proyectos/04-inclusion-intelligence/MODELO_BI.md)
+- [Python](proyectos/04-inclusion-intelligence/inclusion_analytics.py) · [SQL](proyectos/04-inclusion-intelligence/analisis.sql) · [Validación SQLite](proyectos/04-inclusion-intelligence/sql_validation.json)
+
+## Revisión y ejecución
+
+Para consultar los dashboards sin conexión, descargar el repositorio (Code → Download ZIP), descomprimir y abrir `index.html` en el navegador. Las aplicaciones HTML funcionan sin servidor ni credenciales. Los proyectos contienen instrucciones para regenerar resultados y preparar sus modelos BI; los dashboards web no son archivos Power BI PBIX. El PMO incorpora además un PBIX nativo validado en Desktop y fuente PBIP editable.
+
+La formación profesional se presenta en el [índice](index.html). Este portafolio se concentra exclusivamente en los cuatro casos de estudio ficticios. No incluye datos personales reales de terceros ni información confidencial.
+
+## Derechos de autor
+
+© 2026 Isabel Romero. Todos los derechos reservados. Material de consulta y evaluación profesional. Véase el [aviso de derechos de autor](LICENSE).

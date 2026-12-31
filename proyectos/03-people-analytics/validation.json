@@ -1,0 +1,78 @@
+{
+  "seed": 20261230,
+  "cutoff": "2026-12-31",
+  "vacancies": 1623,
+  "months": 36,
+  "contracts": 6,
+  "workforce_rows": 216,
+  "latest": {
+    "hc_open": 821,
+    "hc_plan": 842,
+    "hires": 37,
+    "exits": 56,
+    "hc_close": 802,
+    "hc_avg": 811.5,
+    "scheduled_hours": 146070,
+    "absence_hours": 5127,
+    "overtime_hours": 5293,
+    "cost_clp": 1417631042,
+    "budget_clp": 1482710006,
+    "accredited": 782,
+    "requests": 41,
+    "filled": 37,
+    "within_sla": 23,
+    "sum_days": 707,
+    "backlog": 25,
+    "overdue": 1,
+    "screening": 4,
+    "interview": 7,
+    "exam": 9,
+    "docs": 5,
+    "staffing": 0.9524940617577197,
+    "sla": 0.6216216216216216,
+    "turnover": 0.06900800985828712,
+    "absence": 0.03509960977613473,
+    "accreditation": 0.9750623441396509,
+    "mean_days": 19.10810810810811,
+    "cost_ratio": 0.9561080968384589
+  },
+  "forecast_model": {
+    "train_count": 162,
+    "test_count": 36,
+    "train_end": "2026-06",
+    "test_start": "2026-07",
+    "test_end": "2026-12",
+    "scores": {
+      "ridge": {
+        "mae": 1.8184138888888886,
+        "rmse": 2.3267690329080795,
+        "wape": 0.25977341269841275
+      },
+      "naive": {
+        "mae": 2.4444444444444446,
+        "rmse": 3.1269438398822866,
+        "wape": 0.3492063492063492
+      }
+    },
+    "chosen": "ridge",
+    "interval_note": "Rango orientativo por cuantiles 10–90% de residuos del holdout compartido; no intervalo prospectivo calibrado."
+  },
+  "checks": {
+    "unique_vacancies": true,
+    "unique_month_contract": true,
+    "staff_balance": true,
+    "continuity": true,
+    "bounds": true,
+    "pipeline_recon": true,
+    "milestone_order": true,
+    "sql_python_reconciliation": true,
+    "chronological_holdout": true
+  },
+  "files_sha256": {
+    "fact_vacancies.csv": "364edbae516dfe3602c7ea99f37255ebff82704c4c1ec4b001c2ee32ce2bae91",
+    "fact_workforce_month.csv": "f330b5b03b2bf350f8682b9d222551a859a541e0d6460df985bf815932964c50",
+    "dim_contract.csv": "3b2d006cead98839cdbd1a5e2765e12df46529d034d6a68429b3b260e1ea2c2d",
+    "forecast_backtest.csv": "d68b04712c2c5d55c5a84b6bd1e9c54f019debfceae60aa5ff105cf6a20c012d",
+    "forecast_next_month.csv": "54ca753fa9b72d7e0051db28d36e34c9fb0d8bc98a5b2ca42b06a61116be3358"
+  }
+}

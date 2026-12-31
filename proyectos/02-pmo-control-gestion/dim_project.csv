@@ -1,0 +1,97 @@
+project_id,project_name,program,program_name,owner_role,priority,complexity,start_month,baseline_finish,planned_months,bac_clp,actual_finish_observed
+PR-001,Ampliación de capacidad 01,P01,Infraestructura,Jefatura de ingeniería,5,5,2023-01,2023-07,7,681000000,2023-08
+PR-002,Mejora de productividad 02,P02,Excelencia operacional,Jefatura de operaciones,3,2,2023-01,2023-12,12,534000000,2023-12
+PR-003,Integración de datos 03,P03,Digitalización,Líder de transformación,4,2,2023-02,2023-10,9,341000000,2023-11
+PR-004,Renovación de equipos 04,P04,Mantenimiento,Jefatura de mantenimiento,3,2,2023-02,2024-01,12,433000000,2023-12
+PR-005,Mejora de procesos críticos 05,P05,Calidad y continuidad,Jefatura de calidad,3,3,2023-03,2024-01,11,421000000,2023-12
+PR-006,Renovación de servicios auxiliares 06,P01,Infraestructura,Jefatura de ingeniería,5,4,2023-03,2023-08,6,275000000,2023-08
+PR-007,Mejora de productividad 07,P02,Excelencia operacional,Jefatura de operaciones,5,1,2023-04,2024-03,12,391000000,2024-04
+PR-008,Trazabilidad digital 08,P03,Digitalización,Líder de transformación,5,5,2023-04,2023-10,7,549000000,2023-12
+PR-009,Renovación de equipos 09,P04,Mantenimiento,Jefatura de mantenimiento,5,3,2023-05,2024-05,13,518000000,2024-06
+PR-010,Sistema de verificación 10,P05,Calidad y continuidad,Jefatura de calidad,5,2,2023-05,2023-10,6,331000000,2023-12
+PR-011,Renovación de servicios auxiliares 11,P01,Infraestructura,Jefatura de ingeniería,2,5,2023-06,2024-01,8,193000000,2024-04
+PR-012,Optimización de flujo 12,P02,Excelencia operacional,Jefatura de operaciones,2,3,2023-06,2024-05,12,192000000,2024-06
+PR-013,Trazabilidad digital 13,P03,Digitalización,Líder de transformación,3,5,2023-07,2023-12,6,524000000,2023-12
+PR-014,Plan de confiabilidad 14,P04,Mantenimiento,Jefatura de mantenimiento,2,5,2023-07,2024-03,9,178000000,2024-06
+PR-015,Sistema de verificación 15,P05,Calidad y continuidad,Jefatura de calidad,3,5,2023-08,2024-08,13,746000000,2024-04
+PR-016,Optimización de canalizaciones 16,P01,Infraestructura,Jefatura de ingeniería,2,2,2023-08,2024-05,10,664000000,2024-02
+PR-017,Optimización de flujo 17,P02,Excelencia operacional,Jefatura de operaciones,2,4,2023-09,2024-07,11,131000000,2024-04
+PR-018,Plataforma de monitoreo 18,P03,Digitalización,Líder de transformación,4,5,2023-09,2024-08,12,178000000,2024-06
+PR-019,Plan de confiabilidad 19,P04,Mantenimiento,Jefatura de mantenimiento,2,1,2023-10,2024-08,11,496000000,2024-07
+PR-020,Continuidad de servicio 20,P05,Calidad y continuidad,Jefatura de calidad,3,1,2023-10,2024-05,8,613000000,2024-06
+PR-021,Optimización de canalizaciones 21,P01,Infraestructura,Jefatura de ingeniería,3,2,2023-11,2024-05,7,211000000,2024-04
+PR-022,Reducción de tiempos de ciclo 22,P02,Excelencia operacional,Jefatura de operaciones,3,5,2023-11,2024-11,13,711000000,2024-11
+PR-023,Plataforma de monitoreo 23,P03,Digitalización,Líder de transformación,5,2,2023-12,2024-06,7,473000000,2024-07
+PR-024,Mejora de disponibilidad 24,P04,Mantenimiento,Jefatura de mantenimiento,5,2,2023-12,2024-10,11,278000000,2024-10
+PR-025,Continuidad de servicio 25,P05,Calidad y continuidad,Jefatura de calidad,3,2,2024-01,2025-01,13,283000000,2025-04
+PR-026,Modernización de instalaciones 26,P01,Infraestructura,Jefatura de ingeniería,5,1,2024-01,2024-10,10,369000000,2025-01
+PR-027,Reducción de tiempos de ciclo 27,P02,Excelencia operacional,Jefatura de operaciones,5,4,2024-02,2025-01,12,682000000,2025-04
+PR-028,Automatización de reportabilidad 28,P03,Digitalización,Líder de transformación,2,2,2024-02,2024-07,6,506000000,2024-08
+PR-029,Mejora de disponibilidad 29,P04,Mantenimiento,Jefatura de mantenimiento,3,5,2024-03,2025-03,13,719000000,2025-02
+PR-030,Control de calidad operacional 30,P05,Calidad y continuidad,Jefatura de calidad,5,3,2024-03,2024-12,10,248000000,2025-05
+PR-031,Modernización de instalaciones 31,P01,Infraestructura,Jefatura de ingeniería,2,2,2024-04,2025-01,10,553000000,2025-03
+PR-032,Estandarización de operaciones 32,P02,Excelencia operacional,Jefatura de operaciones,2,3,2024-04,2025-04,13,320000000,2025-08
+PR-033,Automatización de reportabilidad 33,P03,Digitalización,Líder de transformación,5,2,2024-05,2025-05,13,395000000,2025-04
+PR-034,Gestión de mantenimiento mayor 34,P04,Mantenimiento,Jefatura de mantenimiento,2,1,2024-05,2025-04,12,122000000,2024-11
+PR-035,Control de calidad operacional 35,P05,Calidad y continuidad,Jefatura de calidad,2,4,2024-06,2025-06,13,135000000,2025-11
+PR-036,Ampliación de capacidad 36,P01,Infraestructura,Jefatura de ingeniería,4,3,2024-06,2025-01,8,747000000,2025-02
+PR-037,Estandarización de operaciones 37,P02,Excelencia operacional,Jefatura de operaciones,4,5,2024-07,2025-05,11,337000000,2025-06
+PR-038,Integración de datos 38,P03,Digitalización,Líder de transformación,5,4,2024-07,2025-03,9,170000000,2025-04
+PR-039,Gestión de mantenimiento mayor 39,P04,Mantenimiento,Jefatura de mantenimiento,4,4,2024-08,2025-05,10,192000000,2025-05
+PR-040,Mejora de procesos críticos 40,P05,Calidad y continuidad,Jefatura de calidad,4,1,2024-08,2025-04,9,671000000,2025-02
+PR-041,Ampliación de capacidad 41,P01,Infraestructura,Jefatura de ingeniería,3,2,2024-09,2025-08,12,730000000,2025-04
+PR-042,Mejora de productividad 42,P02,Excelencia operacional,Jefatura de operaciones,2,5,2024-09,2025-07,11,236000000,2025-07
+PR-043,Integración de datos 43,P03,Digitalización,Líder de transformación,3,3,2024-10,2025-08,11,639000000,2025-08
+PR-044,Renovación de equipos 44,P04,Mantenimiento,Jefatura de mantenimiento,4,2,2024-10,2025-07,10,194000000,2025-10
+PR-045,Mejora de procesos críticos 45,P05,Calidad y continuidad,Jefatura de calidad,5,1,2024-11,2025-11,13,698000000,2025-10
+PR-046,Renovación de servicios auxiliares 46,P01,Infraestructura,Jefatura de ingeniería,2,2,2024-11,2025-11,13,743000000,2025-09
+PR-047,Mejora de productividad 47,P02,Excelencia operacional,Jefatura de operaciones,4,2,2024-12,2025-05,6,139000000,2025-06
+PR-048,Trazabilidad digital 48,P03,Digitalización,Líder de transformación,4,4,2024-12,2025-10,11,369000000,2026-01
+PR-049,Renovación de equipos 49,P04,Mantenimiento,Jefatura de mantenimiento,5,4,2025-01,2025-10,10,659000000,2025-12
+PR-050,Sistema de verificación 50,P05,Calidad y continuidad,Jefatura de calidad,4,5,2025-01,2026-01,13,246000000,2026-06
+PR-051,Renovación de servicios auxiliares 51,P01,Infraestructura,Jefatura de ingeniería,2,1,2025-02,2025-12,11,660000000,2026-02
+PR-052,Optimización de flujo 52,P02,Excelencia operacional,Jefatura de operaciones,4,2,2025-02,2025-08,7,478000000,2025-09
+PR-053,Trazabilidad digital 53,P03,Digitalización,Líder de transformación,5,2,2025-03,2026-03,13,164000000,2026-07
+PR-054,Plan de confiabilidad 54,P04,Mantenimiento,Jefatura de mantenimiento,3,4,2025-03,2025-10,8,717000000,2025-10
+PR-055,Sistema de verificación 55,P05,Calidad y continuidad,Jefatura de calidad,2,1,2025-04,2026-02,11,201000000,2025-12
+PR-056,Optimización de canalizaciones 56,P01,Infraestructura,Jefatura de ingeniería,2,3,2025-04,2025-11,8,556000000,2025-12
+PR-057,Optimización de flujo 57,P02,Excelencia operacional,Jefatura de operaciones,3,1,2025-05,2026-04,12,476000000,2026-04
+PR-058,Plataforma de monitoreo 58,P03,Digitalización,Líder de transformación,4,2,2025-05,2026-02,10,217000000,2026-03
+PR-059,Plan de confiabilidad 59,P04,Mantenimiento,Jefatura de mantenimiento,5,4,2025-06,2026-05,12,656000000,2026-07
+PR-060,Continuidad de servicio 60,P05,Calidad y continuidad,Jefatura de calidad,2,1,2025-06,2026-03,10,402000000,2026-03
+PR-061,Optimización de canalizaciones 61,P01,Infraestructura,Jefatura de ingeniería,5,3,2025-07,2026-01,7,331000000,2026-03
+PR-062,Reducción de tiempos de ciclo 62,P02,Excelencia operacional,Jefatura de operaciones,4,2,2025-07,2025-12,6,363000000,2025-10
+PR-063,Plataforma de monitoreo 63,P03,Digitalización,Líder de transformación,5,4,2025-08,2026-02,7,696000000,2026-03
+PR-064,Mejora de disponibilidad 64,P04,Mantenimiento,Jefatura de mantenimiento,2,2,2025-08,2026-05,10,703000000,2026-05
+PR-065,Continuidad de servicio 65,P05,Calidad y continuidad,Jefatura de calidad,2,1,2025-09,2026-07,11,713000000,2026-07
+PR-066,Modernización de instalaciones 66,P01,Infraestructura,Jefatura de ingeniería,3,4,2025-09,2026-04,8,157000000,2026-08
+PR-067,Reducción de tiempos de ciclo 67,P02,Excelencia operacional,Jefatura de operaciones,5,3,2025-10,2026-03,6,695000000,2026-04
+PR-068,Automatización de reportabilidad 68,P03,Digitalización,Líder de transformación,4,1,2025-10,2026-05,8,171000000,2026-06
+PR-069,Mejora de disponibilidad 69,P04,Mantenimiento,Jefatura de mantenimiento,4,4,2025-11,2026-10,12,687000000,
+PR-070,Control de calidad operacional 70,P05,Calidad y continuidad,Jefatura de calidad,5,2,2025-11,2026-11,13,419000000,2026-10
+PR-071,Modernización de instalaciones 71,P01,Infraestructura,Jefatura de ingeniería,2,4,2025-12,2026-11,12,152000000,2026-12
+PR-072,Estandarización de operaciones 72,P02,Excelencia operacional,Jefatura de operaciones,4,4,2025-12,2026-11,12,146000000,
+PR-073,Automatización de reportabilidad 73,P03,Digitalización,Líder de transformación,5,1,2026-01,2026-12,12,412000000,2026-09
+PR-074,Gestión de mantenimiento mayor 74,P04,Mantenimiento,Jefatura de mantenimiento,3,5,2026-01,2026-10,10,180000000,2026-10
+PR-075,Control de calidad operacional 75,P05,Calidad y continuidad,Jefatura de calidad,2,1,2026-02,2026-11,10,600000000,2026-12
+PR-076,Ampliación de capacidad 76,P01,Infraestructura,Jefatura de ingeniería,5,3,2026-02,2026-10,9,316000000,2026-10
+PR-077,Estandarización de operaciones 77,P02,Excelencia operacional,Jefatura de operaciones,3,1,2026-03,2026-08,6,378000000,2026-08
+PR-078,Integración de datos 78,P03,Digitalización,Líder de transformación,2,3,2026-03,2027-02,12,124000000,
+PR-079,Gestión de mantenimiento mayor 79,P04,Mantenimiento,Jefatura de mantenimiento,3,5,2026-04,2026-10,7,729000000,
+PR-080,Mejora de procesos críticos 80,P05,Calidad y continuidad,Jefatura de calidad,5,5,2026-04,2027-04,13,269000000,
+PR-081,Ampliación de capacidad 81,P01,Infraestructura,Jefatura de ingeniería,5,3,2026-05,2027-04,12,554000000,
+PR-082,Mejora de productividad 82,P02,Excelencia operacional,Jefatura de operaciones,5,3,2026-05,2027-01,9,469000000,
+PR-083,Integración de datos 83,P03,Digitalización,Líder de transformación,5,5,2026-06,2027-03,10,208000000,
+PR-084,Renovación de equipos 84,P04,Mantenimiento,Jefatura de mantenimiento,2,1,2026-06,2027-02,9,418000000,2026-12
+PR-085,Mejora de procesos críticos 85,P05,Calidad y continuidad,Jefatura de calidad,4,4,2026-07,2027-06,12,291000000,
+PR-086,Renovación de servicios auxiliares 86,P01,Infraestructura,Jefatura de ingeniería,2,2,2026-07,2027-07,13,499000000,
+PR-087,Mejora de productividad 87,P02,Excelencia operacional,Jefatura de operaciones,4,4,2026-08,2027-01,6,216000000,
+PR-088,Trazabilidad digital 88,P03,Digitalización,Líder de transformación,5,1,2026-08,2027-06,11,248000000,
+PR-089,Renovación de equipos 89,P04,Mantenimiento,Jefatura de mantenimiento,3,4,2026-09,2027-03,7,393000000,
+PR-090,Sistema de verificación 90,P05,Calidad y continuidad,Jefatura de calidad,2,5,2026-09,2027-05,9,257000000,
+PR-091,Renovación de servicios auxiliares 91,P01,Infraestructura,Jefatura de ingeniería,4,2,2026-10,2027-07,10,124000000,
+PR-092,Optimización de flujo 92,P02,Excelencia operacional,Jefatura de operaciones,5,2,2026-10,2027-08,11,265000000,
+PR-093,Trazabilidad digital 93,P03,Digitalización,Líder de transformación,4,2,2026-11,2027-11,13,125000000,
+PR-094,Plan de confiabilidad 94,P04,Mantenimiento,Jefatura de mantenimiento,5,1,2026-11,2027-11,13,622000000,
+PR-095,Sistema de verificación 95,P05,Calidad y continuidad,Jefatura de calidad,3,3,2026-12,2027-08,9,624000000,
+PR-096,Optimización de canalizaciones 96,P01,Infraestructura,Jefatura de ingeniería,5,4,2026-12,2027-08,9,651000000,

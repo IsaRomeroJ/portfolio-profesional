@@ -1,0 +1,1691 @@
+month,risk_id,project_id,program,category,likelihood,impact,score,owner_role,response
+2023-01,PR-001-COSTO,PR-001,P01,Costo,4,5,20,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-01,PR-001-PLAZO,PR-001,P01,Plazo,3,5,15,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-01,PR-002-COSTO,PR-002,P02,Costo,3,2,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-01,PR-002-PLAZO,PR-002,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-02,PR-001-COSTO,PR-001,P01,Costo,4,5,20,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-02,PR-001-PLAZO,PR-001,P01,Plazo,3,5,15,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-02,PR-002-COSTO,PR-002,P02,Costo,3,2,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-02,PR-002-PLAZO,PR-002,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-02,PR-003-COSTO,PR-003,P03,Costo,3,3,9,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-02,PR-003-PLAZO,PR-003,P03,Plazo,3,3,9,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-02,PR-004-COSTO,PR-004,P04,Costo,3,2,6,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-02,PR-004-PLAZO,PR-004,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-03,PR-001-COSTO,PR-001,P01,Costo,4,5,20,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-03,PR-001-PLAZO,PR-001,P01,Plazo,3,5,15,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-03,PR-002-COSTO,PR-002,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-03,PR-002-PLAZO,PR-002,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-03,PR-003-COSTO,PR-003,P03,Costo,3,3,9,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-03,PR-003-PLAZO,PR-003,P03,Plazo,3,3,9,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-03,PR-004-COSTO,PR-004,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-03,PR-004-PLAZO,PR-004,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-03,PR-005-COSTO,PR-005,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-03,PR-005-PLAZO,PR-005,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-03,PR-006-COSTO,PR-006,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-03,PR-006-PLAZO,PR-006,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-04,PR-001-COSTO,PR-001,P01,Costo,4,5,20,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-04,PR-001-PLAZO,PR-001,P01,Plazo,3,5,15,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-04,PR-002-COSTO,PR-002,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-04,PR-002-PLAZO,PR-002,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-04,PR-003-COSTO,PR-003,P03,Costo,3,3,9,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-04,PR-003-PLAZO,PR-003,P03,Plazo,3,3,9,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-04,PR-004-COSTO,PR-004,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-04,PR-004-PLAZO,PR-004,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-04,PR-005-COSTO,PR-005,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-04,PR-005-PLAZO,PR-005,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-04,PR-006-COSTO,PR-006,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-04,PR-006-PLAZO,PR-006,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-04,PR-007-COSTO,PR-007,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-04,PR-007-PLAZO,PR-007,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-04,PR-008-COSTO,PR-008,P03,Costo,4,5,20,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-04,PR-008-PLAZO,PR-008,P03,Plazo,4,5,20,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-05,PR-001-COSTO,PR-001,P01,Costo,4,5,20,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-05,PR-001-PLAZO,PR-001,P01,Plazo,3,5,15,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-05,PR-002-COSTO,PR-002,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-05,PR-002-PLAZO,PR-002,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-05,PR-003-COSTO,PR-003,P03,Costo,3,3,9,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-05,PR-003-PLAZO,PR-003,P03,Plazo,3,3,9,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-05,PR-004-COSTO,PR-004,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-05,PR-004-PLAZO,PR-004,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-05,PR-005-COSTO,PR-005,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-05,PR-005-PLAZO,PR-005,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-05,PR-006-COSTO,PR-006,P01,Costo,4,4,16,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-05,PR-006-PLAZO,PR-006,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-05,PR-007-COSTO,PR-007,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-05,PR-007-PLAZO,PR-007,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-05,PR-008-COSTO,PR-008,P03,Costo,4,5,20,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-05,PR-008-PLAZO,PR-008,P03,Plazo,4,5,20,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-05,PR-009-COSTO,PR-009,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-05,PR-009-PLAZO,PR-009,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-05,PR-010-COSTO,PR-010,P05,Costo,2,4,8,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-05,PR-010-PLAZO,PR-010,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-06,PR-001-COSTO,PR-001,P01,Costo,4,5,20,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-06,PR-001-PLAZO,PR-001,P01,Plazo,3,5,15,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-06,PR-002-COSTO,PR-002,P02,Costo,3,2,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-06,PR-002-PLAZO,PR-002,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-06,PR-003-COSTO,PR-003,P03,Costo,3,3,9,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-06,PR-003-PLAZO,PR-003,P03,Plazo,3,3,9,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-06,PR-004-COSTO,PR-004,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-06,PR-004-PLAZO,PR-004,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-06,PR-005-COSTO,PR-005,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-06,PR-005-PLAZO,PR-005,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-06,PR-006-COSTO,PR-006,P01,Costo,4,4,16,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-06,PR-006-PLAZO,PR-006,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-06,PR-007-COSTO,PR-007,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-06,PR-007-PLAZO,PR-007,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-06,PR-008-COSTO,PR-008,P03,Costo,3,5,15,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-06,PR-008-PLAZO,PR-008,P03,Plazo,4,5,20,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-06,PR-009-COSTO,PR-009,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-06,PR-009-PLAZO,PR-009,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-06,PR-010-COSTO,PR-010,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-06,PR-010-PLAZO,PR-010,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-06,PR-011-COSTO,PR-011,P01,Costo,4,4,16,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-06,PR-011-PLAZO,PR-011,P01,Plazo,4,4,16,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-06,PR-012-COSTO,PR-012,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-06,PR-012-PLAZO,PR-012,P02,Plazo,3,2,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-07,PR-001-COSTO,PR-001,P01,Costo,4,5,20,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-07,PR-001-PLAZO,PR-001,P01,Plazo,3,5,15,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-07,PR-002-COSTO,PR-002,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-07,PR-002-PLAZO,PR-002,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-07,PR-003-COSTO,PR-003,P03,Costo,3,3,9,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-07,PR-003-PLAZO,PR-003,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-07,PR-004-COSTO,PR-004,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-07,PR-004-PLAZO,PR-004,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-07,PR-005-COSTO,PR-005,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-07,PR-005-PLAZO,PR-005,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-07,PR-006-COSTO,PR-006,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-07,PR-006-PLAZO,PR-006,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-07,PR-007-COSTO,PR-007,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-07,PR-007-PLAZO,PR-007,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-07,PR-008-COSTO,PR-008,P03,Costo,4,5,20,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-07,PR-008-PLAZO,PR-008,P03,Plazo,4,5,20,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-07,PR-009-COSTO,PR-009,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-07,PR-009-PLAZO,PR-009,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-07,PR-010-COSTO,PR-010,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-07,PR-010-PLAZO,PR-010,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-07,PR-011-COSTO,PR-011,P01,Costo,4,4,16,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-07,PR-011-PLAZO,PR-011,P01,Plazo,5,4,20,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-07,PR-012-COSTO,PR-012,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-07,PR-012-PLAZO,PR-012,P02,Plazo,3,2,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-07,PR-013-COSTO,PR-013,P03,Costo,4,4,16,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-07,PR-013-PLAZO,PR-013,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-07,PR-014-COSTO,PR-014,P04,Costo,4,4,16,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-07,PR-014-PLAZO,PR-014,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-08,PR-002-COSTO,PR-002,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-08,PR-002-PLAZO,PR-002,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-08,PR-003-COSTO,PR-003,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-08,PR-003-PLAZO,PR-003,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-08,PR-004-COSTO,PR-004,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-08,PR-004-PLAZO,PR-004,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-08,PR-005-COSTO,PR-005,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-08,PR-005-PLAZO,PR-005,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-08,PR-007-COSTO,PR-007,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-08,PR-007-PLAZO,PR-007,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-08,PR-008-COSTO,PR-008,P03,Costo,4,5,20,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-08,PR-008-PLAZO,PR-008,P03,Plazo,4,5,20,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-08,PR-009-COSTO,PR-009,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-08,PR-009-PLAZO,PR-009,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-08,PR-010-COSTO,PR-010,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-08,PR-010-PLAZO,PR-010,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-08,PR-011-COSTO,PR-011,P01,Costo,4,4,16,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-08,PR-011-PLAZO,PR-011,P01,Plazo,5,4,20,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-08,PR-012-COSTO,PR-012,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-08,PR-012-PLAZO,PR-012,P02,Plazo,3,2,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-08,PR-013-COSTO,PR-013,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-08,PR-013-PLAZO,PR-013,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-08,PR-014-COSTO,PR-014,P04,Costo,4,4,16,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-08,PR-014-PLAZO,PR-014,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-08,PR-015-COSTO,PR-015,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-08,PR-015-PLAZO,PR-015,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-08,PR-016-COSTO,PR-016,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-08,PR-016-PLAZO,PR-016,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-09,PR-002-COSTO,PR-002,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-002-PLAZO,PR-002,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-09,PR-003-COSTO,PR-003,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-003-PLAZO,PR-003,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-09,PR-004-COSTO,PR-004,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-004-PLAZO,PR-004,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-09,PR-005-COSTO,PR-005,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-005-PLAZO,PR-005,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-09,PR-007-COSTO,PR-007,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-007-PLAZO,PR-007,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-09,PR-008-COSTO,PR-008,P03,Costo,4,5,20,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-008-PLAZO,PR-008,P03,Plazo,4,5,20,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-09,PR-009-COSTO,PR-009,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-009-PLAZO,PR-009,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-09,PR-010-COSTO,PR-010,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-010-PLAZO,PR-010,P05,Plazo,3,4,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-09,PR-011-COSTO,PR-011,P01,Costo,4,4,16,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-011-PLAZO,PR-011,P01,Plazo,5,4,20,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-09,PR-012-COSTO,PR-012,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-012-PLAZO,PR-012,P02,Plazo,3,2,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-09,PR-013-COSTO,PR-013,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-013-PLAZO,PR-013,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-09,PR-014-COSTO,PR-014,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-014-PLAZO,PR-014,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-09,PR-015-COSTO,PR-015,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-015-PLAZO,PR-015,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-09,PR-016-COSTO,PR-016,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-016-PLAZO,PR-016,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-09,PR-017-COSTO,PR-017,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-017-PLAZO,PR-017,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-09,PR-018-COSTO,PR-018,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-09,PR-018-PLAZO,PR-018,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-10,PR-002-COSTO,PR-002,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-002-PLAZO,PR-002,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-10,PR-003-COSTO,PR-003,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-003-PLAZO,PR-003,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-10,PR-004-COSTO,PR-004,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-004-PLAZO,PR-004,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-10,PR-005-COSTO,PR-005,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-005-PLAZO,PR-005,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-10,PR-007-COSTO,PR-007,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-007-PLAZO,PR-007,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-10,PR-008-COSTO,PR-008,P03,Costo,3,5,15,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-008-PLAZO,PR-008,P03,Plazo,3,5,15,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-10,PR-009-COSTO,PR-009,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-009-PLAZO,PR-009,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-10,PR-010-COSTO,PR-010,P05,Costo,2,4,8,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-010-PLAZO,PR-010,P05,Plazo,3,4,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-10,PR-011-COSTO,PR-011,P01,Costo,4,4,16,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-011-PLAZO,PR-011,P01,Plazo,4,4,16,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-10,PR-012-COSTO,PR-012,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-012-PLAZO,PR-012,P02,Plazo,3,2,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-10,PR-013-COSTO,PR-013,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-013-PLAZO,PR-013,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-10,PR-014-COSTO,PR-014,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-014-PLAZO,PR-014,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-10,PR-015-COSTO,PR-015,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-015-PLAZO,PR-015,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-10,PR-016-COSTO,PR-016,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-016-PLAZO,PR-016,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-10,PR-017-COSTO,PR-017,P02,Costo,3,3,9,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-017-PLAZO,PR-017,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-10,PR-018-COSTO,PR-018,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-018-PLAZO,PR-018,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-10,PR-019-COSTO,PR-019,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-019-PLAZO,PR-019,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-10,PR-020-COSTO,PR-020,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-10,PR-020-PLAZO,PR-020,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-11,PR-002-COSTO,PR-002,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-002-PLAZO,PR-002,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-11,PR-004-COSTO,PR-004,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-004-PLAZO,PR-004,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-11,PR-005-COSTO,PR-005,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-005-PLAZO,PR-005,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-11,PR-007-COSTO,PR-007,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-007-PLAZO,PR-007,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-11,PR-008-COSTO,PR-008,P03,Costo,3,5,15,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-008-PLAZO,PR-008,P03,Plazo,3,5,15,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-11,PR-009-COSTO,PR-009,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-009-PLAZO,PR-009,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-11,PR-010-COSTO,PR-010,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-010-PLAZO,PR-010,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-11,PR-011-COSTO,PR-011,P01,Costo,4,4,16,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-011-PLAZO,PR-011,P01,Plazo,4,4,16,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-11,PR-012-COSTO,PR-012,P02,Costo,3,2,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-012-PLAZO,PR-012,P02,Plazo,3,2,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-11,PR-013-COSTO,PR-013,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-013-PLAZO,PR-013,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-11,PR-014-COSTO,PR-014,P04,Costo,4,4,16,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-014-PLAZO,PR-014,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-11,PR-015-COSTO,PR-015,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-015-PLAZO,PR-015,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-11,PR-016-COSTO,PR-016,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-016-PLAZO,PR-016,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-11,PR-017-COSTO,PR-017,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-017-PLAZO,PR-017,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-11,PR-018-COSTO,PR-018,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-018-PLAZO,PR-018,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-11,PR-019-COSTO,PR-019,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-019-PLAZO,PR-019,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-11,PR-020-COSTO,PR-020,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-020-PLAZO,PR-020,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-11,PR-021-COSTO,PR-021,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-021-PLAZO,PR-021,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-11,PR-022-COSTO,PR-022,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-11,PR-022-PLAZO,PR-022,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-12,PR-007-COSTO,PR-007,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-007-PLAZO,PR-007,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-12,PR-009-COSTO,PR-009,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-009-PLAZO,PR-009,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-12,PR-011-COSTO,PR-011,P01,Costo,4,4,16,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-011-PLAZO,PR-011,P01,Plazo,4,4,16,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-12,PR-012-COSTO,PR-012,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-012-PLAZO,PR-012,P02,Plazo,3,2,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-12,PR-014-COSTO,PR-014,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-014-PLAZO,PR-014,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-12,PR-015-COSTO,PR-015,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-015-PLAZO,PR-015,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-12,PR-016-COSTO,PR-016,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-016-PLAZO,PR-016,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-12,PR-017-COSTO,PR-017,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-017-PLAZO,PR-017,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-12,PR-018-COSTO,PR-018,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-018-PLAZO,PR-018,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-12,PR-019-COSTO,PR-019,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-019-PLAZO,PR-019,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2023-12,PR-020-COSTO,PR-020,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-020-PLAZO,PR-020,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2023-12,PR-021-COSTO,PR-021,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-021-PLAZO,PR-021,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2023-12,PR-022-COSTO,PR-022,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-022-PLAZO,PR-022,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2023-12,PR-023-COSTO,PR-023,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-023-PLAZO,PR-023,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2023-12,PR-024-COSTO,PR-024,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2023-12,PR-024-PLAZO,PR-024,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-01,PR-007-COSTO,PR-007,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-007-PLAZO,PR-007,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-01,PR-009-COSTO,PR-009,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-009-PLAZO,PR-009,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-01,PR-011-COSTO,PR-011,P01,Costo,4,4,16,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-011-PLAZO,PR-011,P01,Plazo,4,4,16,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-01,PR-012-COSTO,PR-012,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-012-PLAZO,PR-012,P02,Plazo,3,2,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-01,PR-014-COSTO,PR-014,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-014-PLAZO,PR-014,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-01,PR-015-COSTO,PR-015,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-015-PLAZO,PR-015,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-01,PR-016-COSTO,PR-016,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-016-PLAZO,PR-016,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-01,PR-017-COSTO,PR-017,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-017-PLAZO,PR-017,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-01,PR-018-COSTO,PR-018,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-018-PLAZO,PR-018,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-01,PR-019-COSTO,PR-019,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-019-PLAZO,PR-019,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-01,PR-020-COSTO,PR-020,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-020-PLAZO,PR-020,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-01,PR-021-COSTO,PR-021,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-021-PLAZO,PR-021,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-01,PR-022-COSTO,PR-022,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-022-PLAZO,PR-022,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-01,PR-023-COSTO,PR-023,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-023-PLAZO,PR-023,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-01,PR-024-COSTO,PR-024,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-024-PLAZO,PR-024,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-01,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-025-PLAZO,PR-025,P05,Plazo,3,2,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-01,PR-026-COSTO,PR-026,P01,Costo,2,3,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-01,PR-026-PLAZO,PR-026,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-02,PR-007-COSTO,PR-007,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-007-PLAZO,PR-007,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-02,PR-009-COSTO,PR-009,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-009-PLAZO,PR-009,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-02,PR-011-COSTO,PR-011,P01,Costo,4,4,16,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-011-PLAZO,PR-011,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-02,PR-012-COSTO,PR-012,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-012-PLAZO,PR-012,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-02,PR-014-COSTO,PR-014,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-014-PLAZO,PR-014,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-02,PR-015-COSTO,PR-015,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-015-PLAZO,PR-015,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-02,PR-017-COSTO,PR-017,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-017-PLAZO,PR-017,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-02,PR-018-COSTO,PR-018,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-018-PLAZO,PR-018,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-02,PR-019-COSTO,PR-019,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-019-PLAZO,PR-019,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-02,PR-020-COSTO,PR-020,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-020-PLAZO,PR-020,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-02,PR-021-COSTO,PR-021,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-021-PLAZO,PR-021,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-02,PR-022-COSTO,PR-022,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-022-PLAZO,PR-022,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-02,PR-023-COSTO,PR-023,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-023-PLAZO,PR-023,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-02,PR-024-COSTO,PR-024,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-024-PLAZO,PR-024,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-02,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-025-PLAZO,PR-025,P05,Plazo,3,2,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-02,PR-026-COSTO,PR-026,P01,Costo,2,3,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-026-PLAZO,PR-026,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-02,PR-027-COSTO,PR-027,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-027-PLAZO,PR-027,P02,Plazo,4,4,16,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-02,PR-028-COSTO,PR-028,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-02,PR-028-PLAZO,PR-028,P03,Plazo,3,2,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-03,PR-007-COSTO,PR-007,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-007-PLAZO,PR-007,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-03,PR-009-COSTO,PR-009,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-009-PLAZO,PR-009,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-03,PR-011-COSTO,PR-011,P01,Costo,4,4,16,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-011-PLAZO,PR-011,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-03,PR-012-COSTO,PR-012,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-012-PLAZO,PR-012,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-03,PR-014-COSTO,PR-014,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-014-PLAZO,PR-014,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-03,PR-015-COSTO,PR-015,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-015-PLAZO,PR-015,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-03,PR-017-COSTO,PR-017,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-017-PLAZO,PR-017,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-03,PR-018-COSTO,PR-018,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-018-PLAZO,PR-018,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-03,PR-019-COSTO,PR-019,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-019-PLAZO,PR-019,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-03,PR-020-COSTO,PR-020,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-020-PLAZO,PR-020,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-03,PR-021-COSTO,PR-021,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-021-PLAZO,PR-021,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-03,PR-022-COSTO,PR-022,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-022-PLAZO,PR-022,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-03,PR-023-COSTO,PR-023,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-023-PLAZO,PR-023,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-03,PR-024-COSTO,PR-024,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-024-PLAZO,PR-024,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-03,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-025-PLAZO,PR-025,P05,Plazo,3,2,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-03,PR-026-COSTO,PR-026,P01,Costo,2,3,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-026-PLAZO,PR-026,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-03,PR-027-COSTO,PR-027,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-027-PLAZO,PR-027,P02,Plazo,4,4,16,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-03,PR-028-COSTO,PR-028,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-028-PLAZO,PR-028,P03,Plazo,3,2,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-03,PR-029-COSTO,PR-029,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-029-PLAZO,PR-029,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-03,PR-030-COSTO,PR-030,P05,Costo,4,4,16,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-03,PR-030-PLAZO,PR-030,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-04,PR-009-COSTO,PR-009,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-009-PLAZO,PR-009,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-04,PR-012-COSTO,PR-012,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-012-PLAZO,PR-012,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-04,PR-014-COSTO,PR-014,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-014-PLAZO,PR-014,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-04,PR-018-COSTO,PR-018,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-018-PLAZO,PR-018,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-04,PR-019-COSTO,PR-019,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-019-PLAZO,PR-019,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-04,PR-020-COSTO,PR-020,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-020-PLAZO,PR-020,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-04,PR-022-COSTO,PR-022,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-022-PLAZO,PR-022,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-04,PR-023-COSTO,PR-023,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-023-PLAZO,PR-023,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-04,PR-024-COSTO,PR-024,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-024-PLAZO,PR-024,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-04,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-025-PLAZO,PR-025,P05,Plazo,3,2,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-04,PR-026-COSTO,PR-026,P01,Costo,2,3,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-026-PLAZO,PR-026,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-04,PR-027-COSTO,PR-027,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-027-PLAZO,PR-027,P02,Plazo,4,4,16,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-04,PR-028-COSTO,PR-028,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-028-PLAZO,PR-028,P03,Plazo,3,2,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-04,PR-029-COSTO,PR-029,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-029-PLAZO,PR-029,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-04,PR-030-COSTO,PR-030,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-030-PLAZO,PR-030,P05,Plazo,5,4,20,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-04,PR-031-COSTO,PR-031,P01,Costo,3,2,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-031-PLAZO,PR-031,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-04,PR-032-COSTO,PR-032,P02,Costo,3,2,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-04,PR-032-PLAZO,PR-032,P02,Plazo,4,2,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-05,PR-009-COSTO,PR-009,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-009-PLAZO,PR-009,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-05,PR-012-COSTO,PR-012,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-012-PLAZO,PR-012,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-05,PR-014-COSTO,PR-014,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-014-PLAZO,PR-014,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-05,PR-018-COSTO,PR-018,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-018-PLAZO,PR-018,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-05,PR-019-COSTO,PR-019,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-019-PLAZO,PR-019,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-05,PR-020-COSTO,PR-020,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-020-PLAZO,PR-020,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-05,PR-022-COSTO,PR-022,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-022-PLAZO,PR-022,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-05,PR-023-COSTO,PR-023,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-023-PLAZO,PR-023,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-05,PR-024-COSTO,PR-024,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-024-PLAZO,PR-024,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-05,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-025-PLAZO,PR-025,P05,Plazo,3,2,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-05,PR-026-COSTO,PR-026,P01,Costo,2,3,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-026-PLAZO,PR-026,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-05,PR-027-COSTO,PR-027,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-027-PLAZO,PR-027,P02,Plazo,4,4,16,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-05,PR-028-COSTO,PR-028,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-028-PLAZO,PR-028,P03,Plazo,3,2,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-05,PR-029-COSTO,PR-029,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-029-PLAZO,PR-029,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-05,PR-030-COSTO,PR-030,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-030-PLAZO,PR-030,P05,Plazo,5,4,20,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-05,PR-031-COSTO,PR-031,P01,Costo,3,2,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-031-PLAZO,PR-031,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-05,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-032-PLAZO,PR-032,P02,Plazo,4,2,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-05,PR-033-COSTO,PR-033,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-033-PLAZO,PR-033,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-05,PR-034-COSTO,PR-034,P04,Costo,3,2,6,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-05,PR-034-PLAZO,PR-034,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-06,PR-019-COSTO,PR-019,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-019-PLAZO,PR-019,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-06,PR-022-COSTO,PR-022,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-022-PLAZO,PR-022,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-06,PR-023-COSTO,PR-023,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-023-PLAZO,PR-023,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-06,PR-024-COSTO,PR-024,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-024-PLAZO,PR-024,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-06,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-025-PLAZO,PR-025,P05,Plazo,3,2,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-06,PR-026-COSTO,PR-026,P01,Costo,2,3,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-026-PLAZO,PR-026,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-06,PR-027-COSTO,PR-027,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-027-PLAZO,PR-027,P02,Plazo,4,4,16,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-06,PR-028-COSTO,PR-028,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-028-PLAZO,PR-028,P03,Plazo,3,2,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-06,PR-029-COSTO,PR-029,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-029-PLAZO,PR-029,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-06,PR-030-COSTO,PR-030,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-030-PLAZO,PR-030,P05,Plazo,5,4,20,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-06,PR-031-COSTO,PR-031,P01,Costo,3,2,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-031-PLAZO,PR-031,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-06,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-032-PLAZO,PR-032,P02,Plazo,4,2,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-06,PR-033-COSTO,PR-033,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-033-PLAZO,PR-033,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-06,PR-034-COSTO,PR-034,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-034-PLAZO,PR-034,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-06,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-035-PLAZO,PR-035,P05,Plazo,4,3,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-06,PR-036-COSTO,PR-036,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-06,PR-036-PLAZO,PR-036,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-07,PR-022-COSTO,PR-022,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-022-PLAZO,PR-022,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-07,PR-024-COSTO,PR-024,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-024-PLAZO,PR-024,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-07,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-025-PLAZO,PR-025,P05,Plazo,3,2,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-07,PR-026-COSTO,PR-026,P01,Costo,2,3,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-026-PLAZO,PR-026,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-07,PR-027-COSTO,PR-027,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-027-PLAZO,PR-027,P02,Plazo,4,4,16,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-07,PR-028-COSTO,PR-028,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-028-PLAZO,PR-028,P03,Plazo,2,2,4,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-07,PR-029-COSTO,PR-029,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-029-PLAZO,PR-029,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-07,PR-030-COSTO,PR-030,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-030-PLAZO,PR-030,P05,Plazo,5,4,20,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-07,PR-031-COSTO,PR-031,P01,Costo,3,2,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-031-PLAZO,PR-031,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-07,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-032-PLAZO,PR-032,P02,Plazo,4,2,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-07,PR-033-COSTO,PR-033,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-033-PLAZO,PR-033,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-07,PR-034-COSTO,PR-034,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-034-PLAZO,PR-034,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-07,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-035-PLAZO,PR-035,P05,Plazo,4,3,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-07,PR-036-COSTO,PR-036,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-036-PLAZO,PR-036,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-07,PR-037-COSTO,PR-037,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-037-PLAZO,PR-037,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-07,PR-038-COSTO,PR-038,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-07,PR-038-PLAZO,PR-038,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-08,PR-022-COSTO,PR-022,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-022-PLAZO,PR-022,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-08,PR-024-COSTO,PR-024,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-024-PLAZO,PR-024,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-08,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-025-PLAZO,PR-025,P05,Plazo,3,2,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-08,PR-026-COSTO,PR-026,P01,Costo,2,3,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-026-PLAZO,PR-026,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-08,PR-027-COSTO,PR-027,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-027-PLAZO,PR-027,P02,Plazo,4,4,16,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-08,PR-029-COSTO,PR-029,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-029-PLAZO,PR-029,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-08,PR-030-COSTO,PR-030,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-030-PLAZO,PR-030,P05,Plazo,5,4,20,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-08,PR-031-COSTO,PR-031,P01,Costo,3,2,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-031-PLAZO,PR-031,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-08,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-032-PLAZO,PR-032,P02,Plazo,4,2,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-08,PR-033-COSTO,PR-033,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-033-PLAZO,PR-033,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-08,PR-034-COSTO,PR-034,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-034-PLAZO,PR-034,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-08,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-035-PLAZO,PR-035,P05,Plazo,4,3,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-08,PR-036-COSTO,PR-036,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-036-PLAZO,PR-036,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-08,PR-037-COSTO,PR-037,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-037-PLAZO,PR-037,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-08,PR-038-COSTO,PR-038,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-038-PLAZO,PR-038,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-08,PR-039-COSTO,PR-039,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-039-PLAZO,PR-039,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-08,PR-040-COSTO,PR-040,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-08,PR-040-PLAZO,PR-040,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-09,PR-022-COSTO,PR-022,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-022-PLAZO,PR-022,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-09,PR-024-COSTO,PR-024,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-024-PLAZO,PR-024,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-09,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-025-PLAZO,PR-025,P05,Plazo,3,2,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-09,PR-026-COSTO,PR-026,P01,Costo,2,3,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-026-PLAZO,PR-026,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-09,PR-027-COSTO,PR-027,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-027-PLAZO,PR-027,P02,Plazo,4,4,16,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-09,PR-029-COSTO,PR-029,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-029-PLAZO,PR-029,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-09,PR-030-COSTO,PR-030,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-030-PLAZO,PR-030,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-09,PR-031-COSTO,PR-031,P01,Costo,3,2,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-031-PLAZO,PR-031,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-09,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-032-PLAZO,PR-032,P02,Plazo,4,2,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-09,PR-033-COSTO,PR-033,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-033-PLAZO,PR-033,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-09,PR-034-COSTO,PR-034,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-034-PLAZO,PR-034,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-09,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-035-PLAZO,PR-035,P05,Plazo,4,3,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-09,PR-036-COSTO,PR-036,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-036-PLAZO,PR-036,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-09,PR-037-COSTO,PR-037,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-037-PLAZO,PR-037,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-09,PR-038-COSTO,PR-038,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-038-PLAZO,PR-038,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-09,PR-039-COSTO,PR-039,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-039-PLAZO,PR-039,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-09,PR-040-COSTO,PR-040,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-040-PLAZO,PR-040,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-09,PR-041-COSTO,PR-041,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-041-PLAZO,PR-041,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-09,PR-042-COSTO,PR-042,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-09,PR-042-PLAZO,PR-042,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-10,PR-022-COSTO,PR-022,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-022-PLAZO,PR-022,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-10,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-025-PLAZO,PR-025,P05,Plazo,3,2,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-10,PR-026-COSTO,PR-026,P01,Costo,2,3,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-026-PLAZO,PR-026,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-10,PR-027-COSTO,PR-027,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-027-PLAZO,PR-027,P02,Plazo,4,4,16,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-10,PR-029-COSTO,PR-029,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-029-PLAZO,PR-029,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-10,PR-030-COSTO,PR-030,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-030-PLAZO,PR-030,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-10,PR-031-COSTO,PR-031,P01,Costo,3,2,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-031-PLAZO,PR-031,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-10,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-032-PLAZO,PR-032,P02,Plazo,4,2,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-10,PR-033-COSTO,PR-033,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-033-PLAZO,PR-033,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-10,PR-034-COSTO,PR-034,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-034-PLAZO,PR-034,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-10,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-035-PLAZO,PR-035,P05,Plazo,4,3,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-10,PR-036-COSTO,PR-036,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-036-PLAZO,PR-036,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-10,PR-037-COSTO,PR-037,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-037-PLAZO,PR-037,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-10,PR-038-COSTO,PR-038,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-038-PLAZO,PR-038,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-10,PR-039-COSTO,PR-039,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-039-PLAZO,PR-039,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-10,PR-040-COSTO,PR-040,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-040-PLAZO,PR-040,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-10,PR-041-COSTO,PR-041,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-041-PLAZO,PR-041,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-10,PR-042-COSTO,PR-042,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-042-PLAZO,PR-042,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-10,PR-043-COSTO,PR-043,P03,Costo,3,3,9,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-043-PLAZO,PR-043,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-10,PR-044-COSTO,PR-044,P04,Costo,2,3,6,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-10,PR-044-PLAZO,PR-044,P04,Plazo,3,3,9,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-11,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-025-PLAZO,PR-025,P05,Plazo,3,2,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-11,PR-026-COSTO,PR-026,P01,Costo,2,3,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-026-PLAZO,PR-026,P01,Plazo,2,3,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-11,PR-027-COSTO,PR-027,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-027-PLAZO,PR-027,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-11,PR-029-COSTO,PR-029,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-029-PLAZO,PR-029,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-11,PR-030-COSTO,PR-030,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-030-PLAZO,PR-030,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-11,PR-031-COSTO,PR-031,P01,Costo,3,2,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-031-PLAZO,PR-031,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-11,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-032-PLAZO,PR-032,P02,Plazo,4,2,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-11,PR-033-COSTO,PR-033,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-033-PLAZO,PR-033,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-11,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-035-PLAZO,PR-035,P05,Plazo,4,3,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-11,PR-036-COSTO,PR-036,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-036-PLAZO,PR-036,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-11,PR-037-COSTO,PR-037,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-037-PLAZO,PR-037,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-11,PR-038-COSTO,PR-038,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-038-PLAZO,PR-038,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-11,PR-039-COSTO,PR-039,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-039-PLAZO,PR-039,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-11,PR-040-COSTO,PR-040,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-040-PLAZO,PR-040,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-11,PR-041-COSTO,PR-041,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-041-PLAZO,PR-041,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-11,PR-042-COSTO,PR-042,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-042-PLAZO,PR-042,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-11,PR-043-COSTO,PR-043,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-043-PLAZO,PR-043,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-11,PR-044-COSTO,PR-044,P04,Costo,2,3,6,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-044-PLAZO,PR-044,P04,Plazo,4,3,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-11,PR-045-COSTO,PR-045,P05,Costo,2,3,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-045-PLAZO,PR-045,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-11,PR-046-COSTO,PR-046,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-11,PR-046-PLAZO,PR-046,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-12,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-025-PLAZO,PR-025,P05,Plazo,3,2,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-12,PR-026-COSTO,PR-026,P01,Costo,2,3,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-026-PLAZO,PR-026,P01,Plazo,2,3,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-12,PR-027-COSTO,PR-027,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-027-PLAZO,PR-027,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-12,PR-029-COSTO,PR-029,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-029-PLAZO,PR-029,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-12,PR-030-COSTO,PR-030,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-030-PLAZO,PR-030,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-12,PR-031-COSTO,PR-031,P01,Costo,3,2,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-031-PLAZO,PR-031,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-12,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-032-PLAZO,PR-032,P02,Plazo,4,2,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-12,PR-033-COSTO,PR-033,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-033-PLAZO,PR-033,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-12,PR-035-COSTO,PR-035,P05,Costo,2,3,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-035-PLAZO,PR-035,P05,Plazo,4,3,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-12,PR-036-COSTO,PR-036,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-036-PLAZO,PR-036,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-12,PR-037-COSTO,PR-037,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-037-PLAZO,PR-037,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-12,PR-038-COSTO,PR-038,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-038-PLAZO,PR-038,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-12,PR-039-COSTO,PR-039,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-039-PLAZO,PR-039,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-12,PR-040-COSTO,PR-040,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-040-PLAZO,PR-040,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-12,PR-041-COSTO,PR-041,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-041-PLAZO,PR-041,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-12,PR-042-COSTO,PR-042,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-042-PLAZO,PR-042,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-12,PR-043-COSTO,PR-043,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-043-PLAZO,PR-043,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2024-12,PR-044-COSTO,PR-044,P04,Costo,2,3,6,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-044-PLAZO,PR-044,P04,Plazo,4,3,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2024-12,PR-045-COSTO,PR-045,P05,Costo,2,3,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-045-PLAZO,PR-045,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2024-12,PR-046-COSTO,PR-046,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-046-PLAZO,PR-046,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2024-12,PR-047-COSTO,PR-047,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-047-PLAZO,PR-047,P02,Plazo,3,3,9,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2024-12,PR-048-COSTO,PR-048,P03,Costo,4,4,16,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2024-12,PR-048-PLAZO,PR-048,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-01,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-025-PLAZO,PR-025,P05,Plazo,3,2,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-01,PR-027-COSTO,PR-027,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-027-PLAZO,PR-027,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-01,PR-029-COSTO,PR-029,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-029-PLAZO,PR-029,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-01,PR-030-COSTO,PR-030,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-030-PLAZO,PR-030,P05,Plazo,3,4,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-01,PR-031-COSTO,PR-031,P01,Costo,3,2,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-031-PLAZO,PR-031,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-01,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-032-PLAZO,PR-032,P02,Plazo,4,2,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-01,PR-033-COSTO,PR-033,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-033-PLAZO,PR-033,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-01,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-035-PLAZO,PR-035,P05,Plazo,4,3,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-01,PR-036-COSTO,PR-036,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-036-PLAZO,PR-036,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-01,PR-037-COSTO,PR-037,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-037-PLAZO,PR-037,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-01,PR-038-COSTO,PR-038,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-038-PLAZO,PR-038,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-01,PR-039-COSTO,PR-039,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-039-PLAZO,PR-039,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-01,PR-040-COSTO,PR-040,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-040-PLAZO,PR-040,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-01,PR-041-COSTO,PR-041,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-041-PLAZO,PR-041,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-01,PR-042-COSTO,PR-042,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-042-PLAZO,PR-042,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-01,PR-043-COSTO,PR-043,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-043-PLAZO,PR-043,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-01,PR-044-COSTO,PR-044,P04,Costo,2,3,6,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-044-PLAZO,PR-044,P04,Plazo,4,3,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-01,PR-045-COSTO,PR-045,P05,Costo,2,3,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-045-PLAZO,PR-045,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-01,PR-046-COSTO,PR-046,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-046-PLAZO,PR-046,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-01,PR-047-COSTO,PR-047,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-047-PLAZO,PR-047,P02,Plazo,3,3,9,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-01,PR-048-COSTO,PR-048,P03,Costo,4,4,16,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-048-PLAZO,PR-048,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-01,PR-049-COSTO,PR-049,P04,Costo,4,4,16,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-049-PLAZO,PR-049,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-01,PR-050-COSTO,PR-050,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-01,PR-050-PLAZO,PR-050,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-02,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-025-PLAZO,PR-025,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-02,PR-027-COSTO,PR-027,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-027-PLAZO,PR-027,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-02,PR-030-COSTO,PR-030,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-030-PLAZO,PR-030,P05,Plazo,3,4,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-02,PR-031-COSTO,PR-031,P01,Costo,3,2,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-031-PLAZO,PR-031,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-02,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-032-PLAZO,PR-032,P02,Plazo,3,2,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-02,PR-033-COSTO,PR-033,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-033-PLAZO,PR-033,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-02,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-035-PLAZO,PR-035,P05,Plazo,4,3,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-02,PR-037-COSTO,PR-037,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-037-PLAZO,PR-037,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-02,PR-038-COSTO,PR-038,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-038-PLAZO,PR-038,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-02,PR-039-COSTO,PR-039,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-039-PLAZO,PR-039,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-02,PR-041-COSTO,PR-041,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-041-PLAZO,PR-041,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-02,PR-042-COSTO,PR-042,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-042-PLAZO,PR-042,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-02,PR-043-COSTO,PR-043,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-043-PLAZO,PR-043,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-02,PR-044-COSTO,PR-044,P04,Costo,2,3,6,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-044-PLAZO,PR-044,P04,Plazo,4,3,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-02,PR-045-COSTO,PR-045,P05,Costo,2,3,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-045-PLAZO,PR-045,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-02,PR-046-COSTO,PR-046,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-046-PLAZO,PR-046,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-02,PR-047-COSTO,PR-047,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-047-PLAZO,PR-047,P02,Plazo,3,3,9,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-02,PR-048-COSTO,PR-048,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-048-PLAZO,PR-048,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-02,PR-049-COSTO,PR-049,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-049-PLAZO,PR-049,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-02,PR-050-COSTO,PR-050,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-050-PLAZO,PR-050,P05,Plazo,5,4,20,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-02,PR-051-COSTO,PR-051,P01,Costo,3,2,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-051-PLAZO,PR-051,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-02,PR-052-COSTO,PR-052,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-02,PR-052-PLAZO,PR-052,P02,Plazo,3,3,9,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-03,PR-025-COSTO,PR-025,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-025-PLAZO,PR-025,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-03,PR-027-COSTO,PR-027,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-027-PLAZO,PR-027,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-03,PR-030-COSTO,PR-030,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-030-PLAZO,PR-030,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-03,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-032-PLAZO,PR-032,P02,Plazo,3,2,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-03,PR-033-COSTO,PR-033,P03,Costo,2,4,8,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-033-PLAZO,PR-033,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-03,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-035-PLAZO,PR-035,P05,Plazo,4,3,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-03,PR-037-COSTO,PR-037,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-037-PLAZO,PR-037,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-03,PR-038-COSTO,PR-038,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-038-PLAZO,PR-038,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-03,PR-039-COSTO,PR-039,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-039-PLAZO,PR-039,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-03,PR-041-COSTO,PR-041,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-041-PLAZO,PR-041,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-03,PR-042-COSTO,PR-042,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-042-PLAZO,PR-042,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-03,PR-043-COSTO,PR-043,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-043-PLAZO,PR-043,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-03,PR-044-COSTO,PR-044,P04,Costo,2,3,6,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-044-PLAZO,PR-044,P04,Plazo,4,3,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-03,PR-045-COSTO,PR-045,P05,Costo,2,3,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-045-PLAZO,PR-045,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-03,PR-046-COSTO,PR-046,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-046-PLAZO,PR-046,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-03,PR-047-COSTO,PR-047,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-047-PLAZO,PR-047,P02,Plazo,3,3,9,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-03,PR-048-COSTO,PR-048,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-048-PLAZO,PR-048,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-03,PR-049-COSTO,PR-049,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-049-PLAZO,PR-049,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-03,PR-050-COSTO,PR-050,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-050-PLAZO,PR-050,P05,Plazo,5,4,20,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-03,PR-051-COSTO,PR-051,P01,Costo,3,2,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-051-PLAZO,PR-051,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-03,PR-052-COSTO,PR-052,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-052-PLAZO,PR-052,P02,Plazo,3,3,9,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-03,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-053-PLAZO,PR-053,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-03,PR-054-COSTO,PR-054,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-03,PR-054-PLAZO,PR-054,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-04,PR-030-COSTO,PR-030,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-030-PLAZO,PR-030,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-04,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-032-PLAZO,PR-032,P02,Plazo,3,2,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-04,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-035-PLAZO,PR-035,P05,Plazo,4,3,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-04,PR-037-COSTO,PR-037,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-037-PLAZO,PR-037,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-04,PR-039-COSTO,PR-039,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-039-PLAZO,PR-039,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-04,PR-042-COSTO,PR-042,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-042-PLAZO,PR-042,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-04,PR-043-COSTO,PR-043,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-043-PLAZO,PR-043,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-04,PR-044-COSTO,PR-044,P04,Costo,2,3,6,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-044-PLAZO,PR-044,P04,Plazo,3,3,9,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-04,PR-045-COSTO,PR-045,P05,Costo,2,3,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-045-PLAZO,PR-045,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-04,PR-046-COSTO,PR-046,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-046-PLAZO,PR-046,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-04,PR-047-COSTO,PR-047,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-047-PLAZO,PR-047,P02,Plazo,3,3,9,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-04,PR-048-COSTO,PR-048,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-048-PLAZO,PR-048,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-04,PR-049-COSTO,PR-049,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-049-PLAZO,PR-049,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-04,PR-050-COSTO,PR-050,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-050-PLAZO,PR-050,P05,Plazo,5,4,20,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-04,PR-051-COSTO,PR-051,P01,Costo,3,2,6,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-051-PLAZO,PR-051,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-04,PR-052-COSTO,PR-052,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-052-PLAZO,PR-052,P02,Plazo,3,3,9,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-04,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-053-PLAZO,PR-053,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-04,PR-054-COSTO,PR-054,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-054-PLAZO,PR-054,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-04,PR-055-COSTO,PR-055,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-055-PLAZO,PR-055,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-04,PR-056-COSTO,PR-056,P01,Costo,4,2,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-04,PR-056-PLAZO,PR-056,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-05,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-032-PLAZO,PR-032,P02,Plazo,3,2,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-05,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-035-PLAZO,PR-035,P05,Plazo,4,3,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-05,PR-037-COSTO,PR-037,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-037-PLAZO,PR-037,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-05,PR-042-COSTO,PR-042,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-042-PLAZO,PR-042,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-05,PR-043-COSTO,PR-043,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-043-PLAZO,PR-043,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-05,PR-044-COSTO,PR-044,P04,Costo,2,3,6,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-044-PLAZO,PR-044,P04,Plazo,3,3,9,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-05,PR-045-COSTO,PR-045,P05,Costo,2,3,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-045-PLAZO,PR-045,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-05,PR-046-COSTO,PR-046,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-046-PLAZO,PR-046,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-05,PR-047-COSTO,PR-047,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-047-PLAZO,PR-047,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-05,PR-048-COSTO,PR-048,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-048-PLAZO,PR-048,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-05,PR-049-COSTO,PR-049,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-049-PLAZO,PR-049,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-05,PR-050-COSTO,PR-050,P05,Costo,4,4,16,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-050-PLAZO,PR-050,P05,Plazo,5,4,20,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-05,PR-051-COSTO,PR-051,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-051-PLAZO,PR-051,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-05,PR-052-COSTO,PR-052,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-052-PLAZO,PR-052,P02,Plazo,3,3,9,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-05,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-053-PLAZO,PR-053,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-05,PR-054-COSTO,PR-054,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-054-PLAZO,PR-054,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-05,PR-055-COSTO,PR-055,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-055-PLAZO,PR-055,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-05,PR-056-COSTO,PR-056,P01,Costo,4,2,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-056-PLAZO,PR-056,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-05,PR-057-COSTO,PR-057,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-057-PLAZO,PR-057,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-05,PR-058-COSTO,PR-058,P03,Costo,3,3,9,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-05,PR-058-PLAZO,PR-058,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-06,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-032-PLAZO,PR-032,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-06,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-035-PLAZO,PR-035,P05,Plazo,4,3,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-06,PR-042-COSTO,PR-042,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-042-PLAZO,PR-042,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-06,PR-043-COSTO,PR-043,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-043-PLAZO,PR-043,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-06,PR-044-COSTO,PR-044,P04,Costo,2,3,6,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-044-PLAZO,PR-044,P04,Plazo,3,3,9,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-06,PR-045-COSTO,PR-045,P05,Costo,2,3,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-045-PLAZO,PR-045,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-06,PR-046-COSTO,PR-046,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-046-PLAZO,PR-046,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-06,PR-048-COSTO,PR-048,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-048-PLAZO,PR-048,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-06,PR-049-COSTO,PR-049,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-049-PLAZO,PR-049,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-06,PR-050-COSTO,PR-050,P05,Costo,4,4,16,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-050-PLAZO,PR-050,P05,Plazo,5,4,20,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-06,PR-051-COSTO,PR-051,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-051-PLAZO,PR-051,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-06,PR-052-COSTO,PR-052,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-052-PLAZO,PR-052,P02,Plazo,3,3,9,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-06,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-053-PLAZO,PR-053,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-06,PR-054-COSTO,PR-054,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-054-PLAZO,PR-054,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-06,PR-055-COSTO,PR-055,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-055-PLAZO,PR-055,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-06,PR-056-COSTO,PR-056,P01,Costo,4,2,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-056-PLAZO,PR-056,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-06,PR-057-COSTO,PR-057,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-057-PLAZO,PR-057,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-06,PR-058-COSTO,PR-058,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-058-PLAZO,PR-058,P03,Plazo,3,3,9,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-06,PR-059-COSTO,PR-059,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-059-PLAZO,PR-059,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-06,PR-060-COSTO,PR-060,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-06,PR-060-PLAZO,PR-060,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-07,PR-032-COSTO,PR-032,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-032-PLAZO,PR-032,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-07,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-035-PLAZO,PR-035,P05,Plazo,3,3,9,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-07,PR-043-COSTO,PR-043,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-043-PLAZO,PR-043,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-07,PR-044-COSTO,PR-044,P04,Costo,2,3,6,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-044-PLAZO,PR-044,P04,Plazo,3,3,9,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-07,PR-045-COSTO,PR-045,P05,Costo,2,3,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-045-PLAZO,PR-045,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-07,PR-046-COSTO,PR-046,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-046-PLAZO,PR-046,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-07,PR-048-COSTO,PR-048,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-048-PLAZO,PR-048,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-07,PR-049-COSTO,PR-049,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-049-PLAZO,PR-049,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-07,PR-050-COSTO,PR-050,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-050-PLAZO,PR-050,P05,Plazo,5,4,20,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-07,PR-051-COSTO,PR-051,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-051-PLAZO,PR-051,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-07,PR-052-COSTO,PR-052,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-052-PLAZO,PR-052,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-07,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-053-PLAZO,PR-053,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-07,PR-054-COSTO,PR-054,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-054-PLAZO,PR-054,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-07,PR-055-COSTO,PR-055,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-055-PLAZO,PR-055,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-07,PR-056-COSTO,PR-056,P01,Costo,4,2,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-056-PLAZO,PR-056,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-07,PR-057-COSTO,PR-057,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-057-PLAZO,PR-057,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-07,PR-058-COSTO,PR-058,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-058-PLAZO,PR-058,P03,Plazo,3,3,9,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-07,PR-059-COSTO,PR-059,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-059-PLAZO,PR-059,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-07,PR-060-COSTO,PR-060,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-060-PLAZO,PR-060,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-07,PR-061-COSTO,PR-061,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-061-PLAZO,PR-061,P01,Plazo,4,4,16,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-07,PR-062-COSTO,PR-062,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-07,PR-062-PLAZO,PR-062,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-08,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-035-PLAZO,PR-035,P05,Plazo,3,3,9,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-08,PR-044-COSTO,PR-044,P04,Costo,2,3,6,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-044-PLAZO,PR-044,P04,Plazo,2,3,6,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-08,PR-045-COSTO,PR-045,P05,Costo,2,3,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-045-PLAZO,PR-045,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-08,PR-046-COSTO,PR-046,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-046-PLAZO,PR-046,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-08,PR-048-COSTO,PR-048,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-048-PLAZO,PR-048,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-08,PR-049-COSTO,PR-049,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-049-PLAZO,PR-049,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-08,PR-050-COSTO,PR-050,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-050-PLAZO,PR-050,P05,Plazo,5,4,20,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-08,PR-051-COSTO,PR-051,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-051-PLAZO,PR-051,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-08,PR-052-COSTO,PR-052,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-052-PLAZO,PR-052,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-08,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-053-PLAZO,PR-053,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-08,PR-054-COSTO,PR-054,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-054-PLAZO,PR-054,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-08,PR-055-COSTO,PR-055,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-055-PLAZO,PR-055,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-08,PR-056-COSTO,PR-056,P01,Costo,4,2,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-056-PLAZO,PR-056,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-08,PR-057-COSTO,PR-057,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-057-PLAZO,PR-057,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-08,PR-058-COSTO,PR-058,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-058-PLAZO,PR-058,P03,Plazo,3,3,9,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-08,PR-059-COSTO,PR-059,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-059-PLAZO,PR-059,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-08,PR-060-COSTO,PR-060,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-060-PLAZO,PR-060,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-08,PR-061-COSTO,PR-061,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-061-PLAZO,PR-061,P01,Plazo,4,4,16,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-08,PR-062-COSTO,PR-062,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-062-PLAZO,PR-062,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-08,PR-063-COSTO,PR-063,P03,Costo,4,4,16,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-063-PLAZO,PR-063,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-08,PR-064-COSTO,PR-064,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-08,PR-064-PLAZO,PR-064,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-09,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-035-PLAZO,PR-035,P05,Plazo,3,3,9,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-09,PR-044-COSTO,PR-044,P04,Costo,2,3,6,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-044-PLAZO,PR-044,P04,Plazo,2,3,6,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-09,PR-045-COSTO,PR-045,P05,Costo,2,3,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-045-PLAZO,PR-045,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-09,PR-048-COSTO,PR-048,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-048-PLAZO,PR-048,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-09,PR-049-COSTO,PR-049,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-049-PLAZO,PR-049,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-09,PR-050-COSTO,PR-050,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-050-PLAZO,PR-050,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-09,PR-051-COSTO,PR-051,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-051-PLAZO,PR-051,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-09,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-053-PLAZO,PR-053,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-09,PR-054-COSTO,PR-054,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-054-PLAZO,PR-054,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-09,PR-055-COSTO,PR-055,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-055-PLAZO,PR-055,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-09,PR-056-COSTO,PR-056,P01,Costo,4,2,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-056-PLAZO,PR-056,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-09,PR-057-COSTO,PR-057,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-057-PLAZO,PR-057,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-09,PR-058-COSTO,PR-058,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-058-PLAZO,PR-058,P03,Plazo,3,3,9,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-09,PR-059-COSTO,PR-059,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-059-PLAZO,PR-059,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-09,PR-060-COSTO,PR-060,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-060-PLAZO,PR-060,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-09,PR-061-COSTO,PR-061,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-061-PLAZO,PR-061,P01,Plazo,4,4,16,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-09,PR-062-COSTO,PR-062,P02,Costo,2,3,6,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-062-PLAZO,PR-062,P02,Plazo,2,3,6,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-09,PR-063-COSTO,PR-063,P03,Costo,4,4,16,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-063-PLAZO,PR-063,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-09,PR-064-COSTO,PR-064,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-064-PLAZO,PR-064,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-09,PR-065-COSTO,PR-065,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-065-PLAZO,PR-065,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-09,PR-066-COSTO,PR-066,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-09,PR-066-PLAZO,PR-066,P01,Plazo,5,4,20,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-10,PR-035-COSTO,PR-035,P05,Costo,3,3,9,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-035-PLAZO,PR-035,P05,Plazo,2,3,6,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-10,PR-048-COSTO,PR-048,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-048-PLAZO,PR-048,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-10,PR-049-COSTO,PR-049,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-049-PLAZO,PR-049,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-10,PR-050-COSTO,PR-050,P05,Costo,4,4,16,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-050-PLAZO,PR-050,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-10,PR-051-COSTO,PR-051,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-051-PLAZO,PR-051,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-10,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-053-PLAZO,PR-053,P03,Plazo,4,4,16,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-10,PR-055-COSTO,PR-055,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-055-PLAZO,PR-055,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-10,PR-056-COSTO,PR-056,P01,Costo,4,2,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-056-PLAZO,PR-056,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-10,PR-057-COSTO,PR-057,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-057-PLAZO,PR-057,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-10,PR-058-COSTO,PR-058,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-058-PLAZO,PR-058,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-10,PR-059-COSTO,PR-059,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-059-PLAZO,PR-059,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-10,PR-060-COSTO,PR-060,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-060-PLAZO,PR-060,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-10,PR-061-COSTO,PR-061,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-061-PLAZO,PR-061,P01,Plazo,4,4,16,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-10,PR-063-COSTO,PR-063,P03,Costo,4,4,16,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-063-PLAZO,PR-063,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-10,PR-064-COSTO,PR-064,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-064-PLAZO,PR-064,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-10,PR-065-COSTO,PR-065,P05,Costo,3,2,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-065-PLAZO,PR-065,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-10,PR-066-COSTO,PR-066,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-066-PLAZO,PR-066,P01,Plazo,5,4,20,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-10,PR-067-COSTO,PR-067,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-067-PLAZO,PR-067,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-10,PR-068-COSTO,PR-068,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-10,PR-068-PLAZO,PR-068,P03,Plazo,2,2,4,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-11,PR-048-COSTO,PR-048,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-048-PLAZO,PR-048,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-11,PR-049-COSTO,PR-049,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-049-PLAZO,PR-049,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-11,PR-050-COSTO,PR-050,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-050-PLAZO,PR-050,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-11,PR-051-COSTO,PR-051,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-051-PLAZO,PR-051,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-11,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-053-PLAZO,PR-053,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-11,PR-055-COSTO,PR-055,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-055-PLAZO,PR-055,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-11,PR-056-COSTO,PR-056,P01,Costo,4,2,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-056-PLAZO,PR-056,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-11,PR-057-COSTO,PR-057,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-057-PLAZO,PR-057,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-11,PR-058-COSTO,PR-058,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-058-PLAZO,PR-058,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-11,PR-059-COSTO,PR-059,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-059-PLAZO,PR-059,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-11,PR-060-COSTO,PR-060,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-060-PLAZO,PR-060,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-11,PR-061-COSTO,PR-061,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-061-PLAZO,PR-061,P01,Plazo,4,4,16,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-11,PR-063-COSTO,PR-063,P03,Costo,4,4,16,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-063-PLAZO,PR-063,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-11,PR-064-COSTO,PR-064,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-064-PLAZO,PR-064,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-11,PR-065-COSTO,PR-065,P05,Costo,3,2,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-065-PLAZO,PR-065,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-11,PR-066-COSTO,PR-066,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-066-PLAZO,PR-066,P01,Plazo,5,4,20,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-11,PR-067-COSTO,PR-067,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-067-PLAZO,PR-067,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-11,PR-068-COSTO,PR-068,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-068-PLAZO,PR-068,P03,Plazo,2,2,4,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-11,PR-069-COSTO,PR-069,P04,Costo,4,4,16,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-069-PLAZO,PR-069,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-11,PR-070-COSTO,PR-070,P05,Costo,2,4,8,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-11,PR-070-PLAZO,PR-070,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-12,PR-048-COSTO,PR-048,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-048-PLAZO,PR-048,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-12,PR-050-COSTO,PR-050,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-050-PLAZO,PR-050,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-12,PR-051-COSTO,PR-051,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-051-PLAZO,PR-051,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-12,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-053-PLAZO,PR-053,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-12,PR-057-COSTO,PR-057,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-057-PLAZO,PR-057,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-12,PR-058-COSTO,PR-058,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-058-PLAZO,PR-058,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-12,PR-059-COSTO,PR-059,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-059-PLAZO,PR-059,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-12,PR-060-COSTO,PR-060,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-060-PLAZO,PR-060,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-12,PR-061-COSTO,PR-061,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-061-PLAZO,PR-061,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-12,PR-063-COSTO,PR-063,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-063-PLAZO,PR-063,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-12,PR-064-COSTO,PR-064,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-064-PLAZO,PR-064,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-12,PR-065-COSTO,PR-065,P05,Costo,3,2,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-065-PLAZO,PR-065,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-12,PR-066-COSTO,PR-066,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-066-PLAZO,PR-066,P01,Plazo,5,4,20,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-12,PR-067-COSTO,PR-067,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-067-PLAZO,PR-067,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2025-12,PR-068-COSTO,PR-068,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-068-PLAZO,PR-068,P03,Plazo,2,2,4,Líder de transformación,Reprogramar ruta crítica y dependencias
+2025-12,PR-069-COSTO,PR-069,P04,Costo,4,4,16,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-069-PLAZO,PR-069,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2025-12,PR-070-COSTO,PR-070,P05,Costo,2,4,8,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-070-PLAZO,PR-070,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2025-12,PR-071-COSTO,PR-071,P01,Costo,4,3,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-071-PLAZO,PR-071,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2025-12,PR-072-COSTO,PR-072,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2025-12,PR-072-PLAZO,PR-072,P02,Plazo,5,4,20,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-01,PR-050-COSTO,PR-050,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-050-PLAZO,PR-050,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-01,PR-051-COSTO,PR-051,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-051-PLAZO,PR-051,P01,Plazo,2,2,4,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-01,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-053-PLAZO,PR-053,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-01,PR-057-COSTO,PR-057,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-057-PLAZO,PR-057,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-01,PR-058-COSTO,PR-058,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-058-PLAZO,PR-058,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-01,PR-059-COSTO,PR-059,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-059-PLAZO,PR-059,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-01,PR-060-COSTO,PR-060,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-060-PLAZO,PR-060,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-01,PR-061-COSTO,PR-061,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-061-PLAZO,PR-061,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-01,PR-063-COSTO,PR-063,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-063-PLAZO,PR-063,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-01,PR-064-COSTO,PR-064,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-064-PLAZO,PR-064,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-01,PR-065-COSTO,PR-065,P05,Costo,3,2,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-065-PLAZO,PR-065,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-01,PR-066-COSTO,PR-066,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-066-PLAZO,PR-066,P01,Plazo,5,4,20,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-01,PR-067-COSTO,PR-067,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-067-PLAZO,PR-067,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-01,PR-068-COSTO,PR-068,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-068-PLAZO,PR-068,P03,Plazo,2,2,4,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-01,PR-069-COSTO,PR-069,P04,Costo,4,4,16,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-069-PLAZO,PR-069,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-01,PR-070-COSTO,PR-070,P05,Costo,2,4,8,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-070-PLAZO,PR-070,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-01,PR-071-COSTO,PR-071,P01,Costo,4,3,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-071-PLAZO,PR-071,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-01,PR-072-COSTO,PR-072,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-072-PLAZO,PR-072,P02,Plazo,5,4,20,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-01,PR-073-COSTO,PR-073,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-073-PLAZO,PR-073,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-01,PR-074-COSTO,PR-074,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-01,PR-074-PLAZO,PR-074,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-02,PR-050-COSTO,PR-050,P05,Costo,4,4,16,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-050-PLAZO,PR-050,P05,Plazo,3,4,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-02,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-053-PLAZO,PR-053,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-02,PR-057-COSTO,PR-057,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-057-PLAZO,PR-057,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-02,PR-058-COSTO,PR-058,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-058-PLAZO,PR-058,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-02,PR-059-COSTO,PR-059,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-059-PLAZO,PR-059,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-02,PR-060-COSTO,PR-060,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-060-PLAZO,PR-060,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-02,PR-061-COSTO,PR-061,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-061-PLAZO,PR-061,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-02,PR-063-COSTO,PR-063,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-063-PLAZO,PR-063,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-02,PR-064-COSTO,PR-064,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-064-PLAZO,PR-064,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-02,PR-065-COSTO,PR-065,P05,Costo,3,2,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-065-PLAZO,PR-065,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-02,PR-066-COSTO,PR-066,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-066-PLAZO,PR-066,P01,Plazo,5,4,20,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-02,PR-067-COSTO,PR-067,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-067-PLAZO,PR-067,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-02,PR-068-COSTO,PR-068,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-068-PLAZO,PR-068,P03,Plazo,2,2,4,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-02,PR-069-COSTO,PR-069,P04,Costo,4,4,16,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-069-PLAZO,PR-069,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-02,PR-070-COSTO,PR-070,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-070-PLAZO,PR-070,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-02,PR-071-COSTO,PR-071,P01,Costo,4,3,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-071-PLAZO,PR-071,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-02,PR-072-COSTO,PR-072,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-072-PLAZO,PR-072,P02,Plazo,5,4,20,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-02,PR-073-COSTO,PR-073,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-073-PLAZO,PR-073,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-02,PR-074-COSTO,PR-074,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-074-PLAZO,PR-074,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-02,PR-075-COSTO,PR-075,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-075-PLAZO,PR-075,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-02,PR-076-COSTO,PR-076,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-02,PR-076-PLAZO,PR-076,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-03,PR-050-COSTO,PR-050,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-050-PLAZO,PR-050,P05,Plazo,3,4,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-03,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-053-PLAZO,PR-053,P03,Plazo,3,4,12,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-03,PR-057-COSTO,PR-057,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-057-PLAZO,PR-057,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-03,PR-059-COSTO,PR-059,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-059-PLAZO,PR-059,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-03,PR-064-COSTO,PR-064,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-064-PLAZO,PR-064,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-03,PR-065-COSTO,PR-065,P05,Costo,3,2,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-065-PLAZO,PR-065,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-03,PR-066-COSTO,PR-066,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-066-PLAZO,PR-066,P01,Plazo,4,4,16,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-03,PR-067-COSTO,PR-067,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-067-PLAZO,PR-067,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-03,PR-068-COSTO,PR-068,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-068-PLAZO,PR-068,P03,Plazo,2,2,4,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-03,PR-069-COSTO,PR-069,P04,Costo,4,4,16,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-069-PLAZO,PR-069,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-03,PR-070-COSTO,PR-070,P05,Costo,2,4,8,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-070-PLAZO,PR-070,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-03,PR-071-COSTO,PR-071,P01,Costo,4,3,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-071-PLAZO,PR-071,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-03,PR-072-COSTO,PR-072,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-072-PLAZO,PR-072,P02,Plazo,5,4,20,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-03,PR-073-COSTO,PR-073,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-073-PLAZO,PR-073,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-03,PR-074-COSTO,PR-074,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-074-PLAZO,PR-074,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-03,PR-075-COSTO,PR-075,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-075-PLAZO,PR-075,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-03,PR-076-COSTO,PR-076,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-076-PLAZO,PR-076,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-03,PR-077-COSTO,PR-077,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-077-PLAZO,PR-077,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-03,PR-078-COSTO,PR-078,P03,Costo,3,2,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-03,PR-078-PLAZO,PR-078,P03,Plazo,3,2,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-04,PR-050-COSTO,PR-050,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-050-PLAZO,PR-050,P05,Plazo,3,4,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-04,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-053-PLAZO,PR-053,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-04,PR-059-COSTO,PR-059,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-059-PLAZO,PR-059,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-04,PR-064-COSTO,PR-064,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-064-PLAZO,PR-064,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-04,PR-065-COSTO,PR-065,P05,Costo,3,2,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-065-PLAZO,PR-065,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-04,PR-066-COSTO,PR-066,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-066-PLAZO,PR-066,P01,Plazo,4,4,16,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-04,PR-068-COSTO,PR-068,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-068-PLAZO,PR-068,P03,Plazo,2,2,4,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-04,PR-069-COSTO,PR-069,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-069-PLAZO,PR-069,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-04,PR-070-COSTO,PR-070,P05,Costo,2,4,8,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-070-PLAZO,PR-070,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-04,PR-071-COSTO,PR-071,P01,Costo,4,3,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-071-PLAZO,PR-071,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-04,PR-072-COSTO,PR-072,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-072-PLAZO,PR-072,P02,Plazo,5,4,20,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-04,PR-073-COSTO,PR-073,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-073-PLAZO,PR-073,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-04,PR-074-COSTO,PR-074,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-074-PLAZO,PR-074,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-04,PR-075-COSTO,PR-075,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-075-PLAZO,PR-075,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-04,PR-076-COSTO,PR-076,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-076-PLAZO,PR-076,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-04,PR-077-COSTO,PR-077,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-077-PLAZO,PR-077,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-04,PR-078-COSTO,PR-078,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-078-PLAZO,PR-078,P03,Plazo,4,2,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-04,PR-079-COSTO,PR-079,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-079-PLAZO,PR-079,P04,Plazo,5,4,20,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-04,PR-080-COSTO,PR-080,P05,Costo,3,5,15,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-04,PR-080-PLAZO,PR-080,P05,Plazo,3,5,15,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-05,PR-050-COSTO,PR-050,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-050-PLAZO,PR-050,P05,Plazo,3,4,12,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-05,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-053-PLAZO,PR-053,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-05,PR-059-COSTO,PR-059,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-059-PLAZO,PR-059,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-05,PR-065-COSTO,PR-065,P05,Costo,3,2,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-065-PLAZO,PR-065,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-05,PR-066-COSTO,PR-066,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-066-PLAZO,PR-066,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-05,PR-068-COSTO,PR-068,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-068-PLAZO,PR-068,P03,Plazo,2,2,4,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-05,PR-069-COSTO,PR-069,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-069-PLAZO,PR-069,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-05,PR-070-COSTO,PR-070,P05,Costo,2,4,8,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-070-PLAZO,PR-070,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-05,PR-071-COSTO,PR-071,P01,Costo,4,3,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-071-PLAZO,PR-071,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-05,PR-072-COSTO,PR-072,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-072-PLAZO,PR-072,P02,Plazo,5,4,20,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-05,PR-073-COSTO,PR-073,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-073-PLAZO,PR-073,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-05,PR-074-COSTO,PR-074,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-074-PLAZO,PR-074,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-05,PR-075-COSTO,PR-075,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-075-PLAZO,PR-075,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-05,PR-076-COSTO,PR-076,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-076-PLAZO,PR-076,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-05,PR-077-COSTO,PR-077,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-077-PLAZO,PR-077,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-05,PR-078-COSTO,PR-078,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-078-PLAZO,PR-078,P03,Plazo,4,2,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-05,PR-079-COSTO,PR-079,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-079-PLAZO,PR-079,P04,Plazo,5,4,20,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-05,PR-080-COSTO,PR-080,P05,Costo,3,5,15,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-080-PLAZO,PR-080,P05,Plazo,3,5,15,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-05,PR-081-COSTO,PR-081,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-081-PLAZO,PR-081,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-05,PR-082-COSTO,PR-082,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-05,PR-082-PLAZO,PR-082,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-06,PR-053-COSTO,PR-053,P03,Costo,3,4,12,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-053-PLAZO,PR-053,P03,Plazo,2,4,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-06,PR-059-COSTO,PR-059,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-059-PLAZO,PR-059,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-06,PR-065-COSTO,PR-065,P05,Costo,3,2,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-065-PLAZO,PR-065,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-06,PR-066-COSTO,PR-066,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-066-PLAZO,PR-066,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-06,PR-069-COSTO,PR-069,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-069-PLAZO,PR-069,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-06,PR-070-COSTO,PR-070,P05,Costo,2,4,8,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-070-PLAZO,PR-070,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-06,PR-071-COSTO,PR-071,P01,Costo,4,3,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-071-PLAZO,PR-071,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-06,PR-072-COSTO,PR-072,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-072-PLAZO,PR-072,P02,Plazo,5,4,20,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-06,PR-073-COSTO,PR-073,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-073-PLAZO,PR-073,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-06,PR-074-COSTO,PR-074,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-074-PLAZO,PR-074,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-06,PR-075-COSTO,PR-075,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-075-PLAZO,PR-075,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-06,PR-076-COSTO,PR-076,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-076-PLAZO,PR-076,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-06,PR-077-COSTO,PR-077,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-077-PLAZO,PR-077,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-06,PR-078-COSTO,PR-078,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-078-PLAZO,PR-078,P03,Plazo,4,2,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-06,PR-079-COSTO,PR-079,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-079-PLAZO,PR-079,P04,Plazo,5,4,20,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-06,PR-080-COSTO,PR-080,P05,Costo,3,5,15,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-080-PLAZO,PR-080,P05,Plazo,3,5,15,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-06,PR-081-COSTO,PR-081,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-081-PLAZO,PR-081,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-06,PR-082-COSTO,PR-082,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-082-PLAZO,PR-082,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-06,PR-083-COSTO,PR-083,P03,Costo,2,5,10,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-083-PLAZO,PR-083,P03,Plazo,4,5,20,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-06,PR-084-COSTO,PR-084,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-06,PR-084-PLAZO,PR-084,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-07,PR-066-COSTO,PR-066,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-066-PLAZO,PR-066,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-07,PR-069-COSTO,PR-069,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-069-PLAZO,PR-069,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-07,PR-070-COSTO,PR-070,P05,Costo,2,4,8,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-070-PLAZO,PR-070,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-07,PR-071-COSTO,PR-071,P01,Costo,4,3,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-071-PLAZO,PR-071,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-07,PR-072-COSTO,PR-072,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-072-PLAZO,PR-072,P02,Plazo,5,4,20,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-07,PR-073-COSTO,PR-073,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-073-PLAZO,PR-073,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-07,PR-074-COSTO,PR-074,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-074-PLAZO,PR-074,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-07,PR-075-COSTO,PR-075,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-075-PLAZO,PR-075,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-07,PR-076-COSTO,PR-076,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-076-PLAZO,PR-076,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-07,PR-077-COSTO,PR-077,P02,Costo,2,2,4,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-077-PLAZO,PR-077,P02,Plazo,2,2,4,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-07,PR-078-COSTO,PR-078,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-078-PLAZO,PR-078,P03,Plazo,4,2,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-07,PR-079-COSTO,PR-079,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-079-PLAZO,PR-079,P04,Plazo,5,4,20,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-07,PR-080-COSTO,PR-080,P05,Costo,3,5,15,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-080-PLAZO,PR-080,P05,Plazo,3,5,15,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-07,PR-081-COSTO,PR-081,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-081-PLAZO,PR-081,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-07,PR-082-COSTO,PR-082,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-082-PLAZO,PR-082,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-07,PR-083-COSTO,PR-083,P03,Costo,2,5,10,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-083-PLAZO,PR-083,P03,Plazo,4,5,20,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-07,PR-084-COSTO,PR-084,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-084-PLAZO,PR-084,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-07,PR-085-COSTO,PR-085,P05,Costo,4,4,16,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-085-PLAZO,PR-085,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-07,PR-086-COSTO,PR-086,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-07,PR-086-PLAZO,PR-086,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-08,PR-069-COSTO,PR-069,P04,Costo,4,4,16,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-069-PLAZO,PR-069,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-08,PR-070-COSTO,PR-070,P05,Costo,2,4,8,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-070-PLAZO,PR-070,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-08,PR-071-COSTO,PR-071,P01,Costo,4,3,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-071-PLAZO,PR-071,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-08,PR-072-COSTO,PR-072,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-072-PLAZO,PR-072,P02,Plazo,5,4,20,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-08,PR-073-COSTO,PR-073,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-073-PLAZO,PR-073,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-08,PR-074-COSTO,PR-074,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-074-PLAZO,PR-074,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-08,PR-075-COSTO,PR-075,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-075-PLAZO,PR-075,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-08,PR-076-COSTO,PR-076,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-076-PLAZO,PR-076,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-08,PR-078-COSTO,PR-078,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-078-PLAZO,PR-078,P03,Plazo,4,2,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-08,PR-079-COSTO,PR-079,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-079-PLAZO,PR-079,P04,Plazo,5,4,20,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-08,PR-080-COSTO,PR-080,P05,Costo,3,5,15,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-080-PLAZO,PR-080,P05,Plazo,3,5,15,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-08,PR-081-COSTO,PR-081,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-081-PLAZO,PR-081,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-08,PR-082-COSTO,PR-082,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-082-PLAZO,PR-082,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-08,PR-083-COSTO,PR-083,P03,Costo,2,5,10,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-083-PLAZO,PR-083,P03,Plazo,4,5,20,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-08,PR-084-COSTO,PR-084,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-084-PLAZO,PR-084,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-08,PR-085-COSTO,PR-085,P05,Costo,4,4,16,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-085-PLAZO,PR-085,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-08,PR-086-COSTO,PR-086,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-086-PLAZO,PR-086,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-08,PR-087-COSTO,PR-087,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-087-PLAZO,PR-087,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-08,PR-088-COSTO,PR-088,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-08,PR-088-PLAZO,PR-088,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-09,PR-069-COSTO,PR-069,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-069-PLAZO,PR-069,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-09,PR-070-COSTO,PR-070,P05,Costo,2,4,8,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-070-PLAZO,PR-070,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-09,PR-071-COSTO,PR-071,P01,Costo,3,3,9,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-071-PLAZO,PR-071,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-09,PR-072-COSTO,PR-072,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-072-PLAZO,PR-072,P02,Plazo,4,4,16,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-09,PR-074-COSTO,PR-074,P04,Costo,2,4,8,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-074-PLAZO,PR-074,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-09,PR-075-COSTO,PR-075,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-075-PLAZO,PR-075,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-09,PR-076-COSTO,PR-076,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-076-PLAZO,PR-076,P01,Plazo,2,4,8,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-09,PR-078-COSTO,PR-078,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-078-PLAZO,PR-078,P03,Plazo,4,2,8,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-09,PR-079-COSTO,PR-079,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-079-PLAZO,PR-079,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-09,PR-080-COSTO,PR-080,P05,Costo,2,5,10,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-080-PLAZO,PR-080,P05,Plazo,3,5,15,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-09,PR-081-COSTO,PR-081,P01,Costo,3,4,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-081-PLAZO,PR-081,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-09,PR-082-COSTO,PR-082,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-082-PLAZO,PR-082,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-09,PR-083-COSTO,PR-083,P03,Costo,2,5,10,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-083-PLAZO,PR-083,P03,Plazo,4,5,20,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-09,PR-084-COSTO,PR-084,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-084-PLAZO,PR-084,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-09,PR-085-COSTO,PR-085,P05,Costo,4,4,16,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-085-PLAZO,PR-085,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-09,PR-086-COSTO,PR-086,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-086-PLAZO,PR-086,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-09,PR-087-COSTO,PR-087,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-087-PLAZO,PR-087,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-09,PR-088-COSTO,PR-088,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-088-PLAZO,PR-088,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-09,PR-089-COSTO,PR-089,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-089-PLAZO,PR-089,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-09,PR-090-COSTO,PR-090,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-09,PR-090-PLAZO,PR-090,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-10,PR-069-COSTO,PR-069,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-069-PLAZO,PR-069,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-10,PR-071-COSTO,PR-071,P01,Costo,3,3,9,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-071-PLAZO,PR-071,P01,Plazo,3,3,9,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-10,PR-072-COSTO,PR-072,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-072-PLAZO,PR-072,P02,Plazo,4,4,16,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-10,PR-075-COSTO,PR-075,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-075-PLAZO,PR-075,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-10,PR-078-COSTO,PR-078,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-078-PLAZO,PR-078,P03,Plazo,3,2,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-10,PR-079-COSTO,PR-079,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-079-PLAZO,PR-079,P04,Plazo,4,4,16,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-10,PR-080-COSTO,PR-080,P05,Costo,2,5,10,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-080-PLAZO,PR-080,P05,Plazo,3,5,15,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-10,PR-081-COSTO,PR-081,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-081-PLAZO,PR-081,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-10,PR-082-COSTO,PR-082,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-082-PLAZO,PR-082,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-10,PR-083-COSTO,PR-083,P03,Costo,2,5,10,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-083-PLAZO,PR-083,P03,Plazo,4,5,20,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-10,PR-084-COSTO,PR-084,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-084-PLAZO,PR-084,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-10,PR-085-COSTO,PR-085,P05,Costo,4,4,16,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-085-PLAZO,PR-085,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-10,PR-086-COSTO,PR-086,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-086-PLAZO,PR-086,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-10,PR-087-COSTO,PR-087,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-087-PLAZO,PR-087,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-10,PR-088-COSTO,PR-088,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-088-PLAZO,PR-088,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-10,PR-089-COSTO,PR-089,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-089-PLAZO,PR-089,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-10,PR-090-COSTO,PR-090,P05,Costo,3,4,12,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-090-PLAZO,PR-090,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-10,PR-091-COSTO,PR-091,P01,Costo,4,3,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-091-PLAZO,PR-091,P01,Plazo,2,3,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-10,PR-092-COSTO,PR-092,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-10,PR-092-PLAZO,PR-092,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-11,PR-069-COSTO,PR-069,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-069-PLAZO,PR-069,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-11,PR-071-COSTO,PR-071,P01,Costo,3,3,9,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-071-PLAZO,PR-071,P01,Plazo,2,3,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-11,PR-072-COSTO,PR-072,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-072-PLAZO,PR-072,P02,Plazo,4,4,16,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-11,PR-075-COSTO,PR-075,P05,Costo,2,2,4,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-075-PLAZO,PR-075,P05,Plazo,2,2,4,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-11,PR-078-COSTO,PR-078,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-078-PLAZO,PR-078,P03,Plazo,3,2,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-11,PR-079-COSTO,PR-079,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-079-PLAZO,PR-079,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-11,PR-080-COSTO,PR-080,P05,Costo,2,5,10,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-080-PLAZO,PR-080,P05,Plazo,3,5,15,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-11,PR-081-COSTO,PR-081,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-081-PLAZO,PR-081,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-11,PR-082-COSTO,PR-082,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-082-PLAZO,PR-082,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-11,PR-083-COSTO,PR-083,P03,Costo,2,5,10,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-083-PLAZO,PR-083,P03,Plazo,4,5,20,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-11,PR-084-COSTO,PR-084,P04,Costo,2,2,4,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-084-PLAZO,PR-084,P04,Plazo,2,2,4,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-11,PR-085-COSTO,PR-085,P05,Costo,4,4,16,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-085-PLAZO,PR-085,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-11,PR-086-COSTO,PR-086,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-086-PLAZO,PR-086,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-11,PR-087-COSTO,PR-087,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-087-PLAZO,PR-087,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-11,PR-088-COSTO,PR-088,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-088-PLAZO,PR-088,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-11,PR-089-COSTO,PR-089,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-089-PLAZO,PR-089,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-11,PR-090-COSTO,PR-090,P05,Costo,2,4,8,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-090-PLAZO,PR-090,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-11,PR-091-COSTO,PR-091,P01,Costo,4,3,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-091-PLAZO,PR-091,P01,Plazo,2,3,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-11,PR-092-COSTO,PR-092,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-092-PLAZO,PR-092,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-11,PR-093-COSTO,PR-093,P03,Costo,3,3,9,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-093-PLAZO,PR-093,P03,Plazo,3,3,9,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-11,PR-094-COSTO,PR-094,P04,Costo,3,3,9,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-11,PR-094-PLAZO,PR-094,P04,Plazo,2,3,6,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-12,PR-069-COSTO,PR-069,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-069-PLAZO,PR-069,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-12,PR-072-COSTO,PR-072,P02,Costo,4,4,16,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-072-PLAZO,PR-072,P02,Plazo,4,4,16,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-12,PR-078-COSTO,PR-078,P03,Costo,2,2,4,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-078-PLAZO,PR-078,P03,Plazo,3,2,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-12,PR-079-COSTO,PR-079,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-079-PLAZO,PR-079,P04,Plazo,3,4,12,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-12,PR-080-COSTO,PR-080,P05,Costo,3,5,15,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-080-PLAZO,PR-080,P05,Plazo,3,5,15,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-12,PR-081-COSTO,PR-081,P01,Costo,2,4,8,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-081-PLAZO,PR-081,P01,Plazo,3,4,12,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-12,PR-082-COSTO,PR-082,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-082-PLAZO,PR-082,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-12,PR-083-COSTO,PR-083,P03,Costo,2,5,10,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-083-PLAZO,PR-083,P03,Plazo,4,5,20,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-12,PR-085-COSTO,PR-085,P05,Costo,4,4,16,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-085-PLAZO,PR-085,P05,Plazo,4,4,16,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-12,PR-086-COSTO,PR-086,P01,Costo,2,2,4,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-086-PLAZO,PR-086,P01,Plazo,3,2,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-12,PR-087-COSTO,PR-087,P02,Costo,3,4,12,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-087-PLAZO,PR-087,P02,Plazo,3,4,12,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-12,PR-088-COSTO,PR-088,P03,Costo,2,3,6,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-088-PLAZO,PR-088,P03,Plazo,2,3,6,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-12,PR-089-COSTO,PR-089,P04,Costo,3,4,12,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-089-PLAZO,PR-089,P04,Plazo,2,4,8,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-12,PR-090-COSTO,PR-090,P05,Costo,2,4,8,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-090-PLAZO,PR-090,P05,Plazo,2,4,8,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-12,PR-091-COSTO,PR-091,P01,Costo,4,3,12,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-091-PLAZO,PR-091,P01,Plazo,2,3,6,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias
+2026-12,PR-092-COSTO,PR-092,P02,Costo,2,4,8,Jefatura de operaciones,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-092-PLAZO,PR-092,P02,Plazo,2,4,8,Jefatura de operaciones,Reprogramar ruta crítica y dependencias
+2026-12,PR-093-COSTO,PR-093,P03,Costo,3,3,9,Líder de transformación,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-093-PLAZO,PR-093,P03,Plazo,3,3,9,Líder de transformación,Reprogramar ruta crítica y dependencias
+2026-12,PR-094-COSTO,PR-094,P04,Costo,3,3,9,Jefatura de mantenimiento,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-094-PLAZO,PR-094,P04,Plazo,2,3,6,Jefatura de mantenimiento,Reprogramar ruta crítica y dependencias
+2026-12,PR-095-COSTO,PR-095,P05,Costo,2,3,6,Jefatura de calidad,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-095-PLAZO,PR-095,P05,Plazo,3,3,9,Jefatura de calidad,Reprogramar ruta crítica y dependencias
+2026-12,PR-096-COSTO,PR-096,P01,Costo,5,4,20,Jefatura de ingeniería,"Revisar compromisos, variación y costos restantes"
+2026-12,PR-096-PLAZO,PR-096,P01,Plazo,5,4,20,Jefatura de ingeniería,Reprogramar ruta crítica y dependencias

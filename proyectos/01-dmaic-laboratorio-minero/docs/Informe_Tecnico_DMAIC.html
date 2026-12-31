@@ -1,0 +1,455 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Informe técnico | DMAIC</title><style>body{font:16px/1.6 system-ui,sans-serif;margin:0;color:#172e2b;background:#f3f6f4}main{max-width:1040px;margin:32px auto;background:white;padding:40px;border:1px solid #d7e0db;border-radius:14px}h1,h2{line-height:1.22;color:#165147}h2{border-bottom:1px solid #dce5e1;padding-bottom:8px;margin-top:35px}table{border-collapse:collapse;width:100%;font-size:14px}th,td{border:1px solid #dce5e1;text-align:left;padding:9px;vertical-align:top}th{background:#e9f3ef}tr:nth-child(even){background:#f8faf9}pre{overflow:auto}a{color:#167065}footer{border-top:1px solid #dce5e1;margin-top:32px;padding-top:14px;font-size:13px}@media(max-width:720px){main{padding:18px;margin:10px;overflow-x:auto}}@media print{body{background:white}main{max-width:none;margin:0;padding:0;border:none}h2{break-after:avoid}tr{break-inside:avoid}nav{display:none}}</style></head><body><main><nav><a href="../index.html">← Volver al caso DMAIC</a> · <a href="../../../index.html">Portafolio</a></nav><h1>Optimización de un laboratorio minero</h1>
+<p><strong>Caso integral de Lean Six Sigma, control de gestión y analítica operacional</strong><br />
+Isabel Antonia Romero Juica | Proyecto emblemático del portafolio | caso de estudio ficticio<br />
+<strong>Naturaleza:</strong> prototipo elaborado para el portafolio con datos totalmente simulados. No representa una mejora implementada en una empresa real ni resultados de un empleador.</p>
+<h2>Resumen ejecutivo</h2>
+<p>El laboratorio ficticio recibe lotes de muestras minerales, los prepara, inspecciona y libera contra un acuerdo de servicio de 480 minutos. Se propone estandarizar la identificación de muestras, prealistar los insumos, reducir esperas y retroalimentar la calidad mediante gestión visual. Dos líneas comparables permiten ilustrar la evaluación: A recibe la intervención desde la semana 9; B mantiene el proceso de referencia. Se utilizan 98 días, 7.176 lotes válidos y 392 turnos. Se integran DMAIC, SIPOC, VOC/CTQ, Pareto, AMEF, OEE, diseño factorial, regresión, comparación temporal con referencia, control estadístico, Balanced Scorecard y caso económico. Python, SQL, Excel y una aplicación web usan la misma base.</p>
+<p>En línea A, el tiempo medio pasa de 488,95 a 386,12 min; SLA de 45,09% a 92,40%; retrabajo de 15,20% a 6,33%; OEE de 53,47% a 65,46%. Seguimiento: SLA 90,36%, retrabajo 4,73% y OEE 66,28%. El diseño del generador incorpora deliberadamente cambios favorables a la intervención, por lo que las cifras sirven para probar el análisis, no para afirmar eficacia laboral ni causalidad en terreno.</p>
+<h2>1. Definir | Acta, estrategia y alcance</h2>
+<table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Definición</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Problema</td>
+<td>Variaciones de entrega y retrabajos consumen capacidad y dificultan planificación.</td>
+</tr>
+<tr>
+<td>Alcance</td>
+<td>Desde recepción/registro de lote hasta liberación. Dos líneas, turnos día/noche, tres clases de muestra.</td>
+</tr>
+<tr>
+<td>Fuera de alcance</td>
+<td>Muestreo en faena, análisis químico, seguridad de planta, resultados de extracción.</td>
+</tr>
+<tr>
+<td>VOC hipotética</td>
+<td>Trazabilidad, liberación oportuna y primera pasada conforme.</td>
+</tr>
+<tr>
+<td>CTQ principales</td>
+<td>Tiempo ingreso–liberación; cumplimiento SLA ≤480 min; proporción de retrabajos.</td>
+</tr>
+<tr>
+<td>Metas piloto</td>
+<td>Lead medio ≤400 min; SLA ≥90%; retrabajo ≤7%; OEE ≥65%; costo retrabajo/lote ≤CLP 1.000.</td>
+</tr>
+<tr>
+<td>Comparador</td>
+<td>Línea B sin intervención; análisis temporal y ajuste por mix.</td>
+</tr>
+<tr>
+<td>Sponsor propuesto</td>
+<td>Jefatura de operaciones; dueña del proceso: supervisión; equipo de calidad, mantenimiento, analítica y control de gestión.</td>
+</tr>
+</tbody>
+</table>
+<h3>SIPOC y mapa de proceso</h3>
+<table>
+<thead>
+<tr>
+<th>Proveedores</th>
+<th>Entradas</th>
+<th>Proceso</th>
+<th>Salidas</th>
+<th>Clientes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recepción/logística</td>
+<td>Lote, ID, prioridad</td>
+<td>Registrar y clasificar</td>
+<td>Registro único</td>
+<td>Laboratorio</td>
+</tr>
+<tr>
+<td>Preparación</td>
+<td>Equipo, insumos</td>
+<td>Cola y preparación</td>
+<td>Muestra acondicionada</td>
+<td>Calidad</td>
+</tr>
+<tr>
+<td>Calidad</td>
+<td>Especificación, checklist</td>
+<td>Inspección, retrabajo si no conforme, reinspección</td>
+<td>Primera pasada o retrabajo trazable</td>
+<td>Área analítica</td>
+</tr>
+<tr>
+<td>Control de gestión</td>
+<td>Datos de lotes/turnos</td>
+<td>Validar, consolidar y reportar</td>
+<td>KPI y plan de acción</td>
+<td>Jefatura</td>
+</tr>
+</tbody>
+</table>
+<p>Flujo: recepción → registro y prioridad → cola FIFO con urgencias explícitas → preparación → validación → liberación. Un lote no conforme retorna a preparación; sus minutos de retrabajo forman parte del lead time. No se modifica la especificación de calidad para aparentar mayor productividad.</p>
+<h3>One Page Strategy y Balanced Scorecard</h3>
+<p>Objetivo estratégico: servicio confiable y eficiencia de recursos. Iniciativas: estandarización y flujo de preparación, validación de ingreso, gestión de desviaciones. Indicadores de resultado: SLA, retrabajo, tiempo y costo; inductores: disponibilidad, prealistamiento, uso de checklist, entrenamiento. Hipótesis del mapa estratégico: aprendizaje y procedimiento → calidad y flujo → cliente oportuno → costo. Revisión semanal por dueño de proceso y mensual por control de gestión. Las relaciones son hipótesis, no causalidad garantizada.</p>
+<h2>2. Medir | Modelo de datos y línea base</h2>
+<h3>Plan de medición y aseguramiento</h3>
+<p>Ventana de 98 días a partir del 1 de julio de 2026. Semanas 1–8: baseline; semanas 9–12: piloto; semanas 13–14: seguimiento. Dos turnos y líneas por día. Se registran tipo, prioridad, defecto, costo y cuatro componentes de duración. En un proyecto real deben definirse eventos, calendario hábil, criterios de no conformidad, tolerancias de reloj y muestreo de registros para contrastar timestamps con la fuente.</p>
+<p>La extracción reproduce 7.187 filas iniciales. Se detectan siete duplicados y cuatro filas inválidas insertadas para probar ETL; quedan 7.176 lotes únicos y 392 turnos. Las excepciones se documentan en rechazos_etl.csv. Se comprueba identificador único, categorías, rangos, recálculo de duración y SLA, consistencia de causa/costo, unión a turno y reconciliación de lotes y primera pasada. No se imputan datos inválidos.</p>
+<h3>Diccionario operativo</h3>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Definición</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>batch_id</td>
+<td>Llave única de lote sintético.</td>
+</tr>
+<tr>
+<td>shift_id</td>
+<td>Llave de turno; relación N:1 desde lotes.</td>
+</tr>
+<tr>
+<td>fecha/semana/fase</td>
+<td>Fecha simulada, semana 1–14 y etapa de observación.</td>
+</tr>
+<tr>
+<td>linea/turno/tipo/prioridad</td>
+<td>Estratos y covariables observadas.</td>
+</tr>
+<tr>
+<td>cola_min, preparacion_min, validacion_min, retrabajo_min</td>
+<td>Duraciones registradas en minutos.</td>
+</tr>
+<tr>
+<td>principal_min</td>
+<td>Suma de componentes: tiempo ingreso a liberación.</td>
+</tr>
+<tr>
+<td>retrabajo/causa_res</td>
+<td>Indicador 0/1 y causa principal exclusiva.</td>
+</tr>
+<tr>
+<td>sla_ok</td>
+<td>1 si principal_min ≤480; 0 si supera límite.</td>
+</tr>
+<tr>
+<td>costo_retrabajo_clp</td>
+<td>Retrabajo × CLP 14.500, supuesto uniforme.</td>
+</tr>
+<tr>
+<td>plan_min/parada_min/run_min</td>
+<td>Tiempo programado, parada y marcha por turno.</td>
+</tr>
+<tr>
+<td>lotes/first_pass/ideal_min</td>
+<td>Lotes de turno, primera pasada conforme y ciclo ideal de equipo 17 minutos/lote.</td>
+</tr>
+</tbody>
+</table>
+<h3>Definiciones de KPI</h3>
+<ul>
+<li>Lead medio = suma de duración / lotes. P90 = percentil 90 por lote; captura colas largas.</li>
+<li>SLA = lotes con lead ≤480 / totales. Retrabajo = lotes retrabajados / totales. FPY = 1 - retrabajo.</li>
+<li>DPMO demostrativo = retrabajo/lotes × 1.000.000, una única oportunidad binaria por lote. No se estima nivel sigma con desplazamientos arbitrarios ni Cp/Cpk con una sola especificación y proceso multicomponente.</li>
+<li>Disponibilidad = Σ marcha / Σ programado. Rendimiento = Σ ideal × lotes / Σ marcha. Calidad = primera pasada/lotes. OEE = producto de las tres. El ciclo ideal del equipo no es lead end-to-end.</li>
+<li>Costo por lote = Σ costo marginal de retrabajo / lotes. Las tasas se calculan por cocientes de totales, no promedios no ponderados de porcentajes.</li>
+</ul>
+<h3>Resultados reproducibles</h3>
+<table>
+<thead>
+<tr>
+<th>Fase/línea</th>
+<th style="text-align: right;">Lotes</th>
+<th style="text-align: right;">Lead medio min</th>
+<th style="text-align: right;">P90 min</th>
+<th style="text-align: right;">SLA</th>
+<th style="text-align: right;">Retrabajo</th>
+<th style="text-align: right;">OEE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Baseline A</td>
+<td style="text-align: right;">1994</td>
+<td style="text-align: right;">488,95</td>
+<td style="text-align: right;">579,17</td>
+<td style="text-align: right;">45,09%</td>
+<td style="text-align: right;">15,20%</td>
+<td style="text-align: right;">53,47%</td>
+</tr>
+<tr>
+<td>Baseline B</td>
+<td style="text-align: right;">2026</td>
+<td style="text-align: right;">469,16</td>
+<td style="text-align: right;">559,60</td>
+<td style="text-align: right;">55,87%</td>
+<td style="text-align: right;">11,80%</td>
+<td style="text-align: right;">56,51%</td>
+</tr>
+<tr>
+<td>Piloto A</td>
+<td style="text-align: right;">1105</td>
+<td style="text-align: right;">386,12</td>
+<td style="text-align: right;">473,52</td>
+<td style="text-align: right;">92,40%</td>
+<td style="text-align: right;">6,33%</td>
+<td style="text-align: right;">65,46%</td>
+</tr>
+<tr>
+<td>Piloto B</td>
+<td style="text-align: right;">996</td>
+<td style="text-align: right;">467,40</td>
+<td style="text-align: right;">555,40</td>
+<td style="text-align: right;">58,13%</td>
+<td style="text-align: right;">13,45%</td>
+<td style="text-align: right;">54,52%</td>
+</tr>
+<tr>
+<td>Control A</td>
+<td style="text-align: right;">550</td>
+<td style="text-align: right;">390,17</td>
+<td style="text-align: right;">478,15</td>
+<td style="text-align: right;">90,36%</td>
+<td style="text-align: right;">4,73%</td>
+<td style="text-align: right;">66,28%</td>
+</tr>
+<tr>
+<td>Control B</td>
+<td style="text-align: right;">505</td>
+<td style="text-align: right;">476,00</td>
+<td style="text-align: right;">564,42</td>
+<td style="text-align: right;">54,06%</td>
+<td style="text-align: right;">14,46%</td>
+<td style="text-align: right;">54,64%</td>
+</tr>
+</tbody>
+</table>
+<h2>3. Analizar | Causa y evidencia estadística</h2>
+<h3>Pareto e hipótesis</h3>
+<p>A baseline tiene 303 retrabajos. Etiquetado (107; 35,3%), granulometría (97; 32,0%) y registro incompleto (52; 17,2%) acumulan 84,5%. Se priorizan dichas categorías para diseñar el piloto. Contaminación mantiene alta severidad pese a menor frecuencia. Pareto no prueba la causa de fondo.</p>
+<p>Ishikawa conceptual: método (criterios de prioridad y checklist), máquina (paradas y preparación tardía), materiales (variabilidad del tipo), personas (entrenamiento y traspasos), medición (identificación y reloj), entorno (esperas y capacidad variable). Los cinco porqués hipotéticos para etiquetado: identificación incorrecta → registro inconsistente → falta control de entrada → procedimiento no estandarizado → control y responsabilidad no formalizados. En terreno se requieren entrevistas, observación, registros de causa y validación de cada hipótesis.</p>
+<h3>Comparación temporal con referencia</h3>
+<p>La comparación directa A: -102,83 min lead, +47,31 puntos porcentuales SLA, -8,86 pp retrabajo, +11,98 pp OEE. Para separar cambios comunes se emplea diferencia en diferencias de promedios diarios: (A piloto − B piloto) − (A baseline − B baseline), igual ponderación por día (distinta a la ponderación por lotes en panel). Bootstrap: 3.000 remuestreos de días por fase, preservando pares A/B.</p>
+<table>
+<thead>
+<tr>
+<th>Indicador</th>
+<th style="text-align: right;">DiD diaria</th>
+<th style="text-align: right;">IC bootstrap 95%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lead medio</td>
+<td style="text-align: right;">-101,54 min</td>
+<td style="text-align: right;">[-108,60; -94,41]</td>
+</tr>
+<tr>
+<td>Retrabajo</td>
+<td style="text-align: right;">-10,54 pp</td>
+<td style="text-align: right;">[-14,13; -7,06] pp</td>
+</tr>
+<tr>
+<td>SLA</td>
+<td style="text-align: right;">+45,26 pp</td>
+<td style="text-align: right;">[+40,22; +50,12] pp</td>
+</tr>
+</tbody>
+</table>
+<p>Modelo OLS de 6.121 lotes baseline/piloto: lead = intercepto + línea A + piloto + A×piloto + turno + tipo + prioridad. Interacción -99,68 min; IC normal aproximado 95% [-106,50; -92,87]; errores sandwich agrupados por 84 días; R² 0,324. Limitaciones: solo dos líneas, sin asignación aleatoria a líneas, tendencia paralela no probada, posible autocorrelación y simulación favorable por diseño. Los intervalos describen la variación bajo supuestos simulados, no evidencia causal real. Comparaciones estratificadas por tipo/turno/prioridad deben acompañar decisiones de terreno.</p>
+<h2>4. Mejorar | Contramedidas, DOE y caso económico</h2>
+<table>
+<thead>
+<tr>
+<th>Causa</th>
+<th>Contramedida</th>
+<th>Verificación propuesta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Etiquetado</td>
+<td>Checklist y doble validación</td>
+<td>Tasa de retrabajo por etiqueta</td>
+</tr>
+<tr>
+<td>Granulometría</td>
+<td>Prealistamiento y ajuste de equipo</td>
+<td>Tiempo de preparación y conformidad</td>
+</tr>
+<tr>
+<td>Registro</td>
+<td>Campos obligatorios, devolución trazable</td>
+<td>Retrabajo por registro</td>
+</tr>
+<tr>
+<td>Cola</td>
+<td>Gestión visual, FIFO y urgencias</td>
+<td>Cola, SLA y P90</td>
+</tr>
+<tr>
+<td>Paradas</td>
+<td>Rutina 5S y mantenimiento</td>
+<td>Paradas y OEE</td>
+</tr>
+</tbody>
+</table>
+<h3>Experimento factorial 2×2</h3>
+<p>120 corridas sintéticas independientes, orden aleatorizado, 30 por celda. Factores checklist (0/1) y prealistamiento (0/1); respuesta tiempo de preparación, no lead total. El ensayo no está mezclado con datos operacionales de lotes.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Checklist</th>
+<th style="text-align: right;">Prealistamiento</th>
+<th style="text-align: right;">n</th>
+<th style="text-align: right;">Media min</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">119,50</td>
+</tr>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">101,03</td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">102,63</td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">83,44</td>
+</tr>
+</tbody>
+</table>
+<p>Modelo de factores 0/1: checklist en ausencia de staging = -16,87 min; prealistamiento sin checklist = -18,47 min; interacción -0,72 min (IC aproximado [-8,17; 6,73]). Los dos factores muestran reducción simulada; la interacción no se distingue de cero. Los efectos se generan por construcción. Para un ensayo real se debe controlar calidad, tipo de muestra, equipo, turno y bloquear o aleatorizar apropiadamente.</p>
+<h3>Caso económico y sensibilidad</h3>
+<p>Volumen baseline diario A × 250 días = 8.902 lotes/año aproximados. Reducción ajustada 10,54 pp × volumen × costo marginal CLP 14.500 = CLP 13,60 millones brutos anuales ilustrativos. Supuestos: implementación única CLP 3,50 millones, recurring CLP 0,60 millones/año. Neto operativo anual ≈ CLP 13,00 millones; primer año ≈ CLP 9,50 millones; recuperación simple ≈3,23 meses. No incluye impuestos, descuento, curva de adopción, estacionalidad o validación de costos reales. No se monetiza nuevamente el tiempo liberado. El dashboard permite modificar volumen, costo, reducción y costos de implementación/recurrentes para probar escenarios.</p>
+<h3>AMEF y recursos</h3>
+<p>Escala ilustrativa 1–10 para severidad S, ocurrencia O, detección D; NPR=S×O×D. Ejemplos: etiquetas (9×6×5=270), granulometría (7×6×5=210), registros (6×5×6=180), contaminación (10×3×6=180), cola (7×6×5=210). La severidad 10 requiere revisión aunque NPR relativo sea menor. Las puntuaciones post del Excel son estimaciones a validar, no resultados. Respuesta con acción, responsable, fecha, seguimiento y nueva valoración.</p>
+<h3>Plan de gestión del proyecto</h3>
+<table>
+<thead>
+<tr>
+<th>Semana</th>
+<th>Paquete</th>
+<th>Hito</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Definir</td>
+<td>Acta, alcance y CTQ aprobados</td>
+</tr>
+<tr>
+<td>2–3</td>
+<td>Medir</td>
+<td>Diccionario, reglas DQ, reconciliación y baseline</td>
+</tr>
+<tr>
+<td>4–5</td>
+<td>Analizar</td>
+<td>Pareto, causas verificables y análisis contrastado</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Mejorar</td>
+<td>DOE y priorización</td>
+</tr>
+<tr>
+<td>7–10</td>
+<td>Piloto</td>
+<td>Registro diario, calidad y SLA</td>
+</tr>
+<tr>
+<td>11–12</td>
+<td>Control</td>
+<td>Dueño, plan y transferencia</td>
+</tr>
+</tbody>
+</table>
+<p>Cronograma propuesto separado de las 14 semanas ficticias. RACI: sponsor aprueba recursos; supervisión ejecuta piloto; calidad valida CTQ y AMEF; mantenimiento valida equipo; analítica integra y controla datos; control de gestión revisa KPI y supuestos económicos.</p>
+<h2>5. Controlar | SPC, BSC y seguimiento</h2>
+<h3>Gráfico p</h3>
+<p>Proporción binaria de retrabajo, línea A, subgrupos diarios variables. Centro ponderado p̄ = 303/1.994 = 15,20%; UCL=min(1,p̄+3√(p̄(1−p̄)/n)); LCL=max(0,p̄−3√(p̄(1−p̄)/n)). Se conservan límites baseline para evaluar piloto/seguimiento. Los límites son límites estadísticos, no metas.</p>
+<p>Cero observaciones fuera de 3σ en A durante 98 días. El tamaño diario hace LCL frecuentemente cero y reduce sensibilidad a mejora. Racha máxima bajo centro: 5 baseline, 25 piloto, 14 seguimiento. Una regla previamente definida de ocho puntos consecutivos del mismo lado amerita investigar cambio de nivel; no se afirma estabilidad ni se recalculan límites automáticamente. En terreno revisar independencia, sobredispersión, integridad de medición y persistencia.</p>
+<h3>Tablero y plan de control</h3>
+<table>
+<thead>
+<tr>
+<th>Perspectiva</th>
+<th>KPI</th>
+<th>Meta</th>
+<th>Responsable</th>
+<th>Respuesta</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cliente</td>
+<td>SLA</td>
+<td>≥90%</td>
+<td>Supervisión</td>
+<td>Revisar cola y prioridad</td>
+</tr>
+<tr>
+<td>Procesos</td>
+<td>Lead</td>
+<td>≤400 min</td>
+<td>Operaciones</td>
+<td>Descomponer etapas</td>
+</tr>
+<tr>
+<td>Procesos</td>
+<td>Retrabajo</td>
+<td>≤7%</td>
+<td>Calidad</td>
+<td>Investigación y p-chart</td>
+</tr>
+<tr>
+<td>Procesos</td>
+<td>OEE</td>
+<td>≥65%</td>
+<td>Mantenimiento</td>
+<td>Análisis A/P/Q</td>
+</tr>
+<tr>
+<td>Finanzas</td>
+<td>Costo retrabajo/lote</td>
+<td>≤CLP 1.000</td>
+<td>Control de gestión</td>
+<td>Reconciliación mensual</td>
+</tr>
+<tr>
+<td>Aprendizaje</td>
+<td>Checklist/formación</td>
+<td>100% propuesto</td>
+<td>Calidad/capacitación</td>
+<td>Verificación semanal</td>
+</tr>
+</tbody>
+</table>
+<p>En seguimiento ficticio A los agregados cumplen metas; eso no prueba cumplimiento cada día o subgrupo. Autorizar escalamiento real solo tras evidencia, calidad y seguridad, análisis financiero validado, aceptación de dueño y actualización controlada de procedimientos.</p>
+<h2>6. Arquitectura, reproducibilidad y controles</h2>
+<p>Flujo: datos sintéticos → ETL Python → lotes limpios y turnos → KPI, Pareto, bootstrap, OLS, DOE y SPC → SQLite/vistas SQL → verificaciones → CSV y JSON → aplicación web autónoma y Excel. Relación lógica turnos.shift_id PK ← lotes.shift_id FK; lotes.batch_id llave única. SQL usa índices, CTE, JOIN, GROUP BY y ventana acumulada; la vista v_quality comprueba reconciliación por turno. Python genera los resultados con semilla 82026 y prueba concordancia con seis grupos fase/línea en SQL. El Excel ofrece resumen, BSC, SPC, AMEF, control y datos diarios; calcula KPI ponderado desde las fuentes. El notebook organiza reproducibilidad, datos, consultas y evaluación.</p>
+<p>Ejecutar desde la raíz: Python 3.10+, instalar numpy y pandas mediante requirements.txt, ejecutar python src/case_study.py. Consultar results/verificacion.json. Abrir SQLite local y explorar vistas. El prototipo web muestra un snapshot auditado, opera sin conexión y permite explorar fases/líneas y supuestos. Si se cambia la generación deben actualizarse el Excel y la vista web. El frontend demuestra desarrollo web pero no es un sistema empresarial con API remota y autenticación.</p>
+<h2>7. Fundamentos de formación y límites de divulgación</h2>
+<p>Se integra la metodología de los cuatro módulos del Diplomado de Control de Gestión UC: metodologías para el control de gestión de recursos; técnicas de gestión de calidad; análisis de estados financieros; eficacia operacional. Se conectan estrategia, mapa, BSC, KPI, calidad, 5S, SPC, eficacia, variabilidad, flujo, costo y rentabilidad, junto a los conceptos de Lean Six Sigma Green Belt y Business Intelligence.</p>
+<p>Los documentos docentes, trabajos grupales y contenido de pago permanecen reservados. Se trata de un prototipo nuevo preparado para revisión: Isabel debe revisar, comprender y aprobar el código y los supuestos antes de presentarlo como muestra de competencias. No se afirma impacto de una operación real, autoría individual de trabajos académicos grupales ni certificación determinada por este proyecto.</p><footer>Caso de estudio ficticio · Datos sintéticos. © 2026 Isabel Romero. Todos los derechos reservados.</footer></main></body></html>

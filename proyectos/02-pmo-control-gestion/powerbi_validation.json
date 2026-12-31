@@ -1,0 +1,46 @@
+{
+  "validated_on": "2026-12-31",
+  "environment": "Microsoft Power BI Desktop (user's installed desktop application)",
+  "native_project_open": true,
+  "refresh_completed": true,
+  "native_report_pages_opened": 4,
+  "native_pbix_saved": true,
+  "theme_import_success": true,
+  "observed": {
+    "control_ejecutivo": {
+      "projects": 23,
+      "bac_mm_clp": 8671.0,
+      "ac_mm_clp": 5667.3,
+      "cpi": 0.88,
+      "spi": 0.96,
+      "eac_mm_clp": 10095.9
+    },
+    "planning": {
+      "projects": 96,
+      "tasks": 768,
+      "projects_delayed": 54,
+      "open_critical": 79,
+      "open_overdue": 9,
+      "closed_tasks": 685
+    },
+    "risk": {
+      "risks_at_cut": 40,
+      "high": 9,
+      "overdue_milestones": 4,
+      "change_requests": 23,
+      "raid_open": 16
+    },
+    "forecast": {
+      "evm_mae_pp": 2.53,
+      "ridge_mae_pp": 3.03
+    }
+  },
+  "file": {
+    "name": "PMO_Intelligence.pbix",
+    "bytes": 595050,
+    "sha256": "3339c38c49485248d77dd63816a76ae64ac824733d19c347f7d001b384bf3259",
+    "zip_integrity": true,
+    "embedded_data_model": true
+  },
+  "limitations": "Synthetic scenario, native visuals and default values inspected; not all filter permutations or DAX measures exhaustively tested. PBIX is an editable local report, not published to Power BI Service."
+}

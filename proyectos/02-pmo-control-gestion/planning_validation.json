@@ -1,0 +1,26 @@
+{
+  "cutoff": "2026-12-31",
+  "projects": 96,
+  "tasks": 768,
+  "dependencies": 768,
+  "change_requests": 23,
+  "raid_items": 16,
+  "checks": {
+    "unique_tasks": true,
+    "fs_baseline": true,
+    "fs_forecast": true,
+    "critical_float": true,
+    "baseline_matches_project": true,
+    "forecast_matches_project": true,
+    "actual_no_future": true,
+    "no_negative_float": true,
+    "plan_count": true
+  },
+  "files_sha256": {
+    "fact_schedule.csv": "a64fd5e2acfefbf02669a3b0fcef14369a1044e5dce852f3e03120ace5466790",
+    "fact_dependency.csv": "4c61914157d9c0532ebcdb044ff064bd1c6791200abc8e66573dcc1953ee5ccf",
+    "fact_project_plan.csv": "b211b1bf569940f013bc9485b639f6960791bf6614668fdf42971a3e9053b443",
+    "fact_change.csv": "4ce44210d9e3a98c12390d54a5ae9010da7331842888dd3b7ace880ea8d47c89",
+    "fact_raid.csv": "87bd44b4597973833da437ef2301d55bd133e15d31642706f822973da56e24eb"
+  }
+}

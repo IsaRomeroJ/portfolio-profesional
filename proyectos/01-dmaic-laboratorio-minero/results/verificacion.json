@@ -1,0 +1,8 @@
+{
+  "id_unicos": true,
+  "reconciliacion_raw": true,
+  "reconciliacion_turnos": true,
+  "limites_oee": true,
+  "sql_python": true,
+  "raw_sha256": "79a6e84733e91a44982301d495bf52f9dbf705e1a1880c314775117b7efcb8ad"
+}

@@ -1,0 +1,12 @@
+fila_raw,batch_id,motivo
+7178,L000034,ID duplicado
+7179,L000076,ID duplicado
+7180,L000112,ID duplicado
+7181,L000261,ID duplicado
+7182,L000510,ID duplicado
+7183,L001401,ID duplicado
+7184,L001801,ID duplicado
+7185,INVALID-1,duración negativa; duración no reconcilia
+7186,INVALID-2,categoría inválida
+7187,INVALID-3,duración no reconcilia; SLA inconsistente
+7188,INVALID-4,indicador binario inválido; costo inconsistente; causa incoherente
